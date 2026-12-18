@@ -95,6 +95,18 @@ def main():
     out = os.path.join(ROOT, 'results', a.name + '.csv')
     with open(out, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=COLS); w.writeheader(); w.writerows(rows)
+    # element level (protocol 5.3): one row per JSX element of each run, with the run's design factors
+    eout = os.path.join(ROOT, 'results', a.name + '_elements.csv')
+    with open(eout, 'w', newline='') as f:
+        w = csv.writer(f); w.writerow(['run_id', 'task_id', 'system', 'stratum', 'condition', 'agent', 'rep', 'file', 'line', 'element', 'class', 'origin'])
+        for r in rows:
+            p = os.path.join(RUNS, r['run_id'] + '.elements.csv')
+            if r['usage_limit_hit'] or not os.path.exists(p):
+                continue
+            for e in csv.DictReader(open(p)):
+                w.writerow([r['run_id'], r['task_id'], r['system'], r['stratum'], r['condition'], r['agent'], r['rep'],
+                            e['file'], e['line'], e['element'], e['class'], e['origin']])
+    print(f'{eout}: SHA-256 {sha256(eout)[:16]}')
     ok = [r for r in rows if not r['usage_limit_hit']]
     print(f'{out}: {len(rows)} rows ({len(rows) - len(ok)} usage-limit hits), SHA-256 {sha256(out)[:16]}')
 

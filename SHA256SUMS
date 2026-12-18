@@ -1,5 +1,5 @@
 991141af096b7b6f242dca573d250241ac8919debad1b7e0c7ad6d4d40cdff5a  ./.zenodo.json
-9de3548b3ed0db05e33636dea9fab2cc4096f3924c628892541e4e10eb58beed  ./DEVIATIONS.md
+fd165eafbe6dda7f6ab552a8f8eeefd8440e744ad7ba1b777729e28266208e84  ./DEVIATIONS.md
 a6ca1c41c645f4ad3c400d9308d874f85296f1d5136c03118a1ec36613c724af  ./LICENSE
 ab4d45f84e0c0c60000e65828e59876618b789f6f39d801d795a9388bfaf9b80  ./PROTOCOL.md
 7ded4d6e2668b6735222c2c827573aa60ae6b49b840cf70e27cb1b9d07b8eead  ./README.md
@@ -27,12 +27,13 @@ f871831cecb51738e071e4ef98e7e3ba3fa9297355073d414982841db08e7752  ./ds-mcp/main_
 c591663fa3428d5b346686babdfc8910bc3f6de2bf53c7688888a8bc883868d5  ./ds-mcp/main_start.sh
 33844e36471f1a8df3a724bd49e85b1bb4be09871230c88cda9c64bc2ad6c0c9  ./ds-mcp/make_validation_sheets.py
 5547238167f57bd0d0ead8fd00346b13246b937dfa9ce851e0b1cb64d06e18b6  ./ds-mcp/mcp_analysis.R
+fad8bad4b20b3e73cb95317d5db49992637a04b8d1ab2530f3aefa9da3ac3b2f  ./ds-mcp/mcp_paper_analysis.R
 75d98df30f843f0a3c885fcaa7c4b73610a84b8ba99fd573a2b59202d4b3efdf  ./ds-mcp/measure/measure_ast.js
 79bfc022ff8eda95403b0bf956ef3869c21edb81345ea759482b8f2b413402e7  ./ds-mcp/measure/package-lock.json
 18dd17e81a8243cae76e0c063d8133fcb72b93801f8a20ff8adfc352489d152b  ./ds-mcp/measure/package.json
 fedf5834bac4725550005869671558684046dd70ce3318e89c7e960953dd9d87  ./ds-mcp/package.json
 bf28c4f0d391c864edcac56c21ebaa9f77251676915aadbde6480c95eb7faa71  ./ds-mcp/pilot_run.py
-8a12a4241896e0469381b84c49f970262cccc709a0b8f234937e1992c404b93e  ./ds-mcp/postprocess.py
+21ba299fe1a5bde8b992f7cb4bc7fd30836874e63147da54220e0a3447de44b4  ./ds-mcp/postprocess.py
 8c4d55e61f7a863aa088d4e27b3967a950a17c28f2d8cb8ff1bd2a1dedd46c89  ./ds-mcp/preflight_main.sh
 9d3f86df12439e09c7a8e544c38d53cfb58cded804e128c35d4b237d2ee28ba3  ./ds-mcp/render_runs.py
 ad8b9fd96ba5be8c0253e2d020f46296de14e47b2aff3dd6dfc85234d8741c21  ./ds-mcp/run_one.py
