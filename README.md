@@ -4,6 +4,8 @@ Pre-registered experiment: does a coding agent use more real components of a des
 screenshot when it gets the context of the design system through a Model Context Protocol (MCP) server?
 
 - Protocol: [`PROTOCOL.md`](PROTOCOL.md), version 1.0, frozen on 18 December 2026 before the first main run (tag `protocol-v1.0`).
+- Zenodo: version `protocol-v1.0` [10.5281/zenodo.25395366](https://doi.org/10.5281/zenodo.25395366); all versions (concept DOI)
+  [10.5281/zenodo.25395365](https://doi.org/10.5281/zenodo.25395365).
 - Design: 2 conditions (no MCP, MCP) × 2 design systems (Carbon, Helsinki Design System) × 3 agents (Claude Code, Codex CLI, opencode with a
   local open-weight model) × 36 tasks per system × 3 repeats = 1,296 runs.
 - Deviations after the freeze: [`DEVIATIONS.md`](DEVIATIONS.md).
