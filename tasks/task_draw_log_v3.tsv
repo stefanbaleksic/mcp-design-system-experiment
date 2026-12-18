@@ -1,0 +1,8 @@
+Carbon composite pool v2	14
+Carbon composite pool v3 (in v11 index)	5
+K per system	5
+HDS composites dropped	components/fieldset/Fieldset.stories.tsx:WithSelectionGroup; components/stepper/Stepper.stories.tsx:SimpleFormExample
+Carbon komponenta skipped (not in the built Storybook, or Preview/Deprecated/Hooks/Helpers/Utilities)	components/Dialog/Dialog.stories.js	DangerDialog
+Carbon komponenta skipped (not in the built Storybook, or Preview/Deprecated/Hooks/Helpers/Utilities)	components/Dialog/Dialog.stories.js	NonModal
+Carbon komponenta skipped (not in the built Storybook, or Preview/Deprecated/Hooks/Helpers/Utilities)	components/DatePicker/next/__stories__/DatePickerV2.stories.tsx	RangeWithCalendar
+Carbon komponenta skipped (not in the built Storybook, or Preview/Deprecated/Hooks/Helpers/Utilities)	components/OverflowMenuV2/OverflowMenuv2.stories.js	_OverflowMenuV2

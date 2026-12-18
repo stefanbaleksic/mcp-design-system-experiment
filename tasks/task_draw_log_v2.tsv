@@ -1,0 +1,22 @@
+Carbon example	AboutModal	True	@carbon/react react
+Carbon example	AddSelect	False	@carbon/ibm-products @carbon/icons-react @carbon/react @carbon/react/icons classnames prop-types react
+Carbon example	Carousel	False	@carbon/react @carbon/react/icons @carbon/utilities react
+Carbon example	Coachmark	False	@carbon/ibm-products @carbon/react @carbon/react/icons @carbon/utilities classnames react
+Carbon example	CreateFullPage	False	@carbon/ibm-products @carbon/react @carbon/utilities-react classnames prop-types react
+Carbon example	CreateModal	True	@carbon/react classnames react
+Carbon example	CreateSidePanel	False	@carbon/ibm-products @carbon/react react
+Carbon example	CreateTearsheet	False	@carbon/ibm-products @carbon/react @carbon/react/icons @carbon/utilities-react classnames react
+Carbon example	CreateTearsheetNarrow	False	@carbon/ibm-products @carbon/react classnames react
+Carbon example	DateTimeFormat	False	@carbon/react @carbon/utilities react
+Carbon example	DeleteAndRemove	True	@carbon/react @carbon/react/icons react
+Carbon example	EmptyState	False	@carbon/icons-react @carbon/pictograms-react @carbon/react classnames prop-types react storybook/actions
+Carbon example	ExportModal	True	@carbon/react @carbon/react/icons react
+Carbon example	GenerateAnAPIKey	True	@carbon/react @carbon/react/icons classnames react
+Carbon example	GetStartedCard	True	@carbon/react @carbon/react/icons classnames react
+Carbon example	ImportAndUpload	True	@carbon/react react
+Carbon example	Saving	True	@carbon/react @carbon/react/icons classnames react
+Carbon example	WebTerminal	True	@carbon/react @carbon/react/icons classnames react storybook/actions
+Carbon example	makeDraggable	False	@carbon/react @carbon/react/icons @carbon/utilities react
+HDS validation pick	Dynamic
+kompozicija per system	7
+Carbon composite pool size	14

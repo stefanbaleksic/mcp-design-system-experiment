@@ -1,0 +1,39 @@
+task_id,system,stratum,file,story,story_id,matches,render_ok,empty,console_errors,axe,error,opened_overlay,png_sha256
+S-H-01,HDS,kompozicija,components/cookieConsent/CookieConsent.stories.tsx,SettingsPage,components-cookieconsent--settings-page,1,True,False,0,{},,False,03ecd2fd196e48207f1ae3025e10145449fc1bce2700c9b36bdd6321998b9e94
+S-H-02,HDS,kompozicija,components/dialog/Dialog.stories.tsx,Default,components-dialog--default,1,True,False,0,{},,Open Dialog,5d52240b0ec8c757ce73b136911a27a634fc793cc8d8b2098bbcd8278a446b95
+S-H-03,HDS,kompozicija,components/header/Header.stories.tsx,WithFullFeatures,components-header--with-full-features,1,True,False,0,{},,False,26739c8a80160a1201a23381d31a282877e8c238dee5cad0451bc116c09d3f4b
+S-H-04,HDS,kompozicija,components/hero/Hero.stories.tsx,EmbeddedToPage,components-hero--embedded-to-page,1,True,False,0,{},,False,e329225e69235dd5a00835860e998ffcf7b2cfd5f938bb4786e1de710e9f3271
+S-H-05,HDS,kompozicija,examples/forms/validationDynamic.stories.tsx,Dynamic,examples-forms-validationdynamic--dynamic,1,True,False,0,{},,False,86fd4390b1000dc65722b8b9052c912444da6fca39c02aaa2c697ac60f37e878
+S-H-06,HDS,komponenta,components/dateInput/DateInput.stories.tsx,WithMinAndMaxDate,components-dateinput--with-min-and-max-date,1,True,False,0,{},,False,f21d42b260a086fbe7b7d34fe3d09eb04cf2942955ce9db068c52a64b4da82b5
+S-H-07,HDS,komponenta,components/numberInput/NumberInput.stories.tsx,Success,components-numberinput--success,1,True,False,0,{},,False,4d1077524c7b745fbd0fa6d87cd199c1a487ffe706744d74a577dec1f16476de
+S-H-08,HDS,komponenta,components/breadcrumb/Breadcrumb.stories.tsx,LastItemIsLink,components-breadcrumb--last-item-is-link,1,True,False,0,{},,False,64a618ec73cf5ac56c2bc6a5ffcd3a7733d43d1a2b1ad19baa35d6a81307904e
+S-H-09,HDS,komponenta,components/checkbox/Checkbox.stories.tsx,Indeterminate,components-checkbox--indeterminate,1,True,False,0,{},,False,2a8d0f2b8f8b77348cb4cf48779975ba01a91feeca72302dfe93fa99a8079965
+S-H-10,HDS,komponenta,components/dropdownComponents/select/Select.stories.tsx,Singleselect,components-dropdowncomponents-select--singleselect,1,True,False,0,{},,False,437bfa7ca7def38a4b3bd83e62afd1e56906548b5d335744a095197aa91077ac
+S-H-11,HDS,komponenta,components/button/Button.stories.tsx,CustomTheme,components-button--custom-theme,1,True,False,0,"{""serious"": 1}",,False,51a9cf8ba8fa0a4dacca39d23f7f4d66306a756ec3d39e2ec17753450231ed32
+S-H-12,HDS,komponenta,components/fileInput/FileInput.stories.tsx,DisabledDragAndDrop,components-fileinput--disabled-drag-and-drop,1,True,False,0,"{""serious"": 1}",,False,723f6edd3a1d2d18d74edda33b10888359bac3a03f54ee9fd2cf62d39ce9a863
+S-H-13,HDS,komponenta,components/hero/Hero.stories.tsx,WithoutImage,components-hero--without-image,1,True,False,0,{},,False,1a01b6f9b6e805df7f95f9ca3d3bb9568ef937fec83202d4fb95e2afbc0e1466
+S-H-14,HDS,komponenta,components/accordion/Accordion.stories.tsx,InitiallyOpen,components-accordion--initially-open,1,True,False,0,{},,False,cd682e241ada38b5278427a13224a1da2c1ad27a7e6392933902e9806beb31c9
+S-H-15,HDS,komponenta,components/selectionGroup/SelectionGroup.stories.tsx,WithParent,components-selectiongroup--with-parent,1,True,False,0,{},,False,7ce8f349a8ee7a93a44dd370118d790f269d4d124f85d626f32c79bbf9f6578a
+S-H-16,HDS,komponenta,components/stepByStep/StepByStep.stories.tsx,NumberedStepByStep,components-stepbystep--numbered-step-by-step,1,True,False,0,{},,False,4c69551f945b038ff823c21e56449c52b049bf5048c86ea804d5917305c566f8
+S-H-17,HDS,komponenta,components/koros/Koros.stories.tsx,RotatedInContainer,components-koros--rotated-in-container,1,True,False,0,{},,False,0a0bce0015933e61e0446a769866de8e1b92099150d25c09c770bb53772494d5
+S-H-18,HDS,komponenta,components/card/Card.stories.tsx,TextHeading,components-card--text-heading,1,True,False,0,{},,False,5b0e9df989cf63e42829fbf943d6bcc6b129cf7cae213a3ea380696154bb39ea
+S-H-19,HDS,komponenta,components/dialog/Dialog.stories.tsx,LongButtonLabels,components-dialog--long-button-labels,1,True,False,0,{},,False,f7d5b2ec014a209af91345e8ed9e5c8db99736c166b4d367efe708bf166f4f54
+S-H-20,HDS,komponenta,components/tag/Tag.stories.tsx,LongTextTagsLarge,components-tag--long-text-tags-large,1,True,False,0,"{""serious"": 3}",,False,28ace0643dd8fffc0466892a3375b26958f3c49566c12804dada31235dd3410c
+S-H-21,HDS,komponenta,components/toggleButton/ToggleButton.stories.tsx,Disabled,components-togglebutton--disabled,1,True,False,0,{},,False,6e878baec5c124e38a525be2477412926b116e62c06255b7663f5af7f8145066
+S-H-22,HDS,komponenta,components/radioButton/RadioButton.stories.tsx,WithHelperText,components-radiobutton--with-helper-text,1,True,False,0,{},,False,93093212fcf1e7355747f360457360c1550fb7bbbc6f4bfcc1af2dfa12c909db
+S-H-23,HDS,komponenta,components/notification/Notification.stories.tsx,Alert,components-notification--alert,1,True,False,0,{},,False,db812fe22f114717f474bebf89e9d0c9dbc879dbc0c025c6ea202823a69ce991
+S-H-24,HDS,komponenta,components/stepper/Stepper.stories.tsx,Default,components-stepper--default,1,True,False,0,"{""serious"": 5}",,False,9cd258558830fa4f0b5a5b5309532cbb0ce54a1e3cd7796949dc0711afeb6c1f
+S-H-25,HDS,komponenta,components/textInput/TextInput.stories.tsx,Disabled,components-textinput--disabled,1,True,False,0,{},,False,2baf2d543adc88418ce4f40dbba7a8102306e35b103315f612bd7f6ae653a81f
+S-H-26,HDS,komponenta,components/highlight/Highlight.stories.tsx,DefaultHighlight,components-highlight--default-highlight,1,True,False,0,{},,False,c88a5371caf9044a4e11dfb84afcc9edd00e399bbfdb6931bdc5dd77d0362ff9
+S-H-27,HDS,komponenta,components/pagination/Pagination.stories.tsx,CustomTheme,components-pagination--custom-theme,1,True,False,0,{},,False,0bfc8268c37e7f272550e9b8f8a1af6c3e35bbf263085014b9d2af66a2d52588
+S-H-28,HDS,komponenta,components/footer/Footer.stories.tsx,NoNav,components-footer--no-nav,1,True,False,0,{},,False,725667143ea581546827b17761c4d7d7438d976e61a02d73ebeaf7c8ba84d9de
+S-H-29,HDS,komponenta,components/fieldset/Fieldset.stories.tsx,Default,components-fieldset--default,1,True,False,0,{},,False,0fc394c16905fa1717997951b983aa07c96c7c0bd014aacafd942d68a07f18d4
+S-H-30,HDS,komponenta,components/table/TableScrollShadows.stories.tsx,ScrollShadowChecks,components-table--scroll-shadow-checks,1,True,False,0,{},,False,b67a87088a7913a875f3c3029236e339165c9f2a700a142864699d25425593cc
+S-H-31,HDS,komponenta,components/statusLabel/StatusLabel.stories.tsx,Alert,components-statuslabel--alert,1,True,False,0,{},,False,2bccf249c258a1b08154ae1ab9fd0c9d06ddbe1cbd2cce43a97148b285988133
+S-H-32,HDS,komponenta,components/link/Link.stories.tsx,Default,components-link--default,1,True,False,0,{},,False,3c35dece3456c4f068e0836a95fa6fd2348d6641b624cf622288b557471cfc70
+S-H-33,HDS,komponenta,components/section/Section.stories.tsx,Multiple,components-section--multiple,1,True,False,0,{},,False,0e57ec1be4dac926c20803ab79aa06056d21d21f701bd4246596e35fbb3c246a
+S-H-34,HDS,komponenta,components/loadingSpinner/LoadingSpinner.stories.tsx,CustomTheme,components-loadingspinner--custom-theme,1,True,False,0,{},,False,710b72aa6953d595f2ec97c6e93e8ed31326ab9a41c3fd442380a6b8009cb7fa
+S-H-35,HDS,komponenta,components/tabs/Tabs.stories.tsx,Default,components-tabs--default,1,True,False,0,{},,False,365dc656057233cd6313b42b09c45f721a5fbc800d250ff3b776ff69e5858977
+S-H-36,HDS,komponenta,components/container/Container.stories.tsx,Example,components-container--example,1,True,False,0,{},,False,6ae93b92c8da3c81309a23bc132b59853954e3b640777516124ed83f25cab374
+P-H-01,HDS,kompozicija,examples/forms/validationHybrid.stories.tsx,Hybrid,examples-forms-validationhybrid--hybrid,1,True,False,0,{},,False,68cef4f88d35d054c9b23d6d8174085ca6fe648d020af0726ea525af94a16a84
+P-H-02,HDS,komponenta,components/phoneInput/PhoneInput.stories.tsx,Invalid,components-phoneinput--invalid,1,True,False,0,{},,False,08a9dad51914f2e4560213bd77d69d0b935e764a0f7e74194307361910729b63

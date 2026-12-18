@@ -1,0 +1,80 @@
+[
+ {
+  "name": "$spacing-01",
+  "value": "0.125rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-02",
+  "value": "0.25rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-03",
+  "value": "0.5rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-04",
+  "value": "0.75rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-05",
+  "value": "1rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-06",
+  "value": "1.5rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-07",
+  "value": "2rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-08",
+  "value": "2.5rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-09",
+  "value": "3rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-10",
+  "value": "4rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-11",
+  "value": "5rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-12",
+  "value": "6rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ },
+ {
+  "name": "$spacing-13",
+  "value": "10rem",
+  "group": "spacing",
+  "note": "Carbon spacing scale (@carbon/layout); no CSS custom property in the compiled CSS"
+ }
+]

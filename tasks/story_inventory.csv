@@ -1,0 +1,1074 @@
+system,file,title,story,tags,n_inputs,stratum,excluded,excl_reason
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,Default,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,Small,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,Medium,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,Large,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,WithoutCloseButton,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,StackedAccordionCards,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,InitiallyOpen,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,CardAccordion,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,CustomTheme,Accordion,0,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,CustomAccordion,Button Card IconAngleDown IconAngleUp Select,1,komponenta,False,
+HDS,components/accordion/Accordion.stories.tsx,Components/Accordion,PlayWrightOnly,Accordion PlayWrightComponentHandler,0,komponenta,False,
+HDS,components/breadcrumb/Breadcrumb.stories.tsx,Components/Breadcrumb,Example,Breadcrumb,0,komponenta,False,
+HDS,components/breadcrumb/Breadcrumb.stories.tsx,Components/Breadcrumb,ExampleInHeader,Breadcrumb Header Link Logo,0,komponenta,True, external
+HDS,components/breadcrumb/Breadcrumb.stories.tsx,Components/Breadcrumb,LastItemIsLink,Breadcrumb,0,komponenta,False,
+HDS,components/breadcrumb/Breadcrumb.stories.tsx,Components/Breadcrumb,WithCustomTheme,Breadcrumb,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Primary,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Secondary,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Supplementary,Button IconTrash,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Small,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Danger,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Disabled,Button IconTrash,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Success,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,FullWidth,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Icons,Button IconAngleRight IconShare,0,komponenta,True,rule
+HDS,components/button/Button.stories.tsx,Components/Button,Themes,Button IconAngleRight,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,CustomTheme,Button,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Loading,Button LoadingSpinner,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,LoadingOnClick,Button HTMLButtonElement LoadingSpinner,0,komponenta,False,
+HDS,components/button/Button.stories.tsx,Components/Button,Playground,Button IconFaceSmile,0,komponenta,True,rule
+HDS,components/button/Button.stories.tsx,Components/Button,LinkButton,Button,0,komponenta,False,
+HDS,components/card/Card.stories.tsx,Components/Card,Empty,Card,0,komponenta,False,
+HDS,components/card/Card.stories.tsx,Components/Card,WithBorder,Card,0,komponenta,False,
+HDS,components/card/Card.stories.tsx,Components/Card,WithBoxShadow,Card,0,komponenta,False,
+HDS,components/card/Card.stories.tsx,Components/Card,TextHeading,Card,0,komponenta,False,
+HDS,components/card/Card.stories.tsx,Components/Card,WithOtherComponents,Button Card,0,komponenta,False,
+HDS,components/card/Card.stories.tsx,Components/Card,WithCustomTheme,Card,0,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Default,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Selected,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Indeterminate,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Disabled,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Invalid,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,WithHelperText,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,WithTooltip,Checkbox Tooltip,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,SelectedDisabled,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Custom,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,GroupWithParent,Checkbox Fieldset,1,forma,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,WithExternalLabel,Checkbox,1,komponenta,False,
+HDS,components/checkbox/Checkbox.stories.tsx,Components/Checkbox,Playground,Checkbox HTMLInputElement Record,1,komponenta,True,rule
+HDS,components/container/Container.stories.tsx,Components/Container,Example,,0,komponenta,False,
+HDS,components/container/Container.stories.tsx,Components/Container,AlignsWithHeader,Header IconUser Logo,0,komponenta,True, external
+HDS,components/container/Container.stories.tsx,Components/Container,AlignsWitCustomWidthHeader,Header IconUser Logo,0,komponenta,True, external
+HDS,components/cookieConsent/CookieConsent.stories.tsx,Components/CookieConsent,Example,Actions ConsentOutput CookieBanner CookieConsentContextProvider CookieSettingsPage Header Logo Tabs,0,ekran,True, external
+HDS,components/cookieConsent/CookieConsent.stories.tsx,Components/CookieConsent,Banner,CookieBanner CookieConsentContextProvider,0,komponenta,False,
+HDS,components/cookieConsent/CookieConsent.stories.tsx,Components/CookieConsent,SettingsPage,CookieConsentContextProvider CookieSettingsPage DummyContent,0,komponenta,False,
+HDS,components/cookieConsentCore/CookieConsentCore.stories.tsx,Components/CookieConsentCore,Banner,Actions BannerComponent DummyContent Info,0,komponenta,False,
+HDS,components/cookieConsentCore/CookieConsentCore.stories.tsx,Components/CookieConsentCore,SettingsPage,Actions DummyContent Info SettingsPageComponent,0,komponenta,False,
+HDS,components/dataProvider/DataProvider.stories.tsx,Components/DataProvider,NumericStepper,Action Button DataProvider ErrorMessage HTMLButtonElement HTMLInputElement Input NumericStepperData TextInput,1,komponenta,False,
+HDS,components/dataProvider/DataProvider.stories.tsx,Components/DataProvider,Form,Action AgeRanges Button DataProvider Errors FormData FormElements HTMLButtonElement HTMLInputElement Input Note Notification RadioButton SelectionGroup TextInput,3,forma,False,
+HDS,components/dataProvider/DataProvider.stories.tsx,Components/DataProvider,GroupedCheckBoxes,Checkbox DataProvider Fieldset Group HTMLInputElement SelectionGroupWithParentData,1,forma,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,Default,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithMinAndMaxDate,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithoutConfirmation,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,Localisation,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithoutDatePicker,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithExternalClearValueButton,Button DateInput IconCrossCircle,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithDisabledDates,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithSelectedDisabledDates,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,Invalid,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,Success,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithCustomDayStyles,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithRange,Array Date DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,WithCustomDateFormat,DateInput,1,komponenta,False,
+HDS,components/dateInput/DateInput.stories.tsx,Components/DateInput,PlayWrightOnly,DateInput PlayWrightComponentHandler,1,komponenta,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,Default,Button DateInput Dialog IconPlusCircle TextArea TextInput,3,forma,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,WithBoxShadow,Button Dialog IconPlusCircle TextArea TextInput,2,forma,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,Confirmation,Button Dialog IconAlertCircle,0,komponenta,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,Danger,Button Dialog IconAlertCircle IconTrash,0,komponenta,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,ScrollableConfirmation,Button Dialog IconAlertCircle,0,komponenta,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,LongButtonLabels,Button Dialog IconAlertCircle,0,komponenta,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,ConfirmationWithTerms,Button Dialog IconAlertCircle IconInfoCircle,0,komponenta,False,
+HDS,components/dialog/Dialog.stories.tsx,Components/Dialog,WithControlledContent,Button Dialog IconPlusCircle TextArea TextInput,2,forma,False,
+HDS,components/dropdownComponents/modularOptionList/ModularOptionList.stories.tsx,Components/DropdownComponents/ModularOptionList,Singleselect,ModularOptionList,0,komponenta,False,
+HDS,components/dropdownComponents/modularOptionList/ModularOptionList.stories.tsx,Components/DropdownComponents/ModularOptionList,SingleselectWithGroups,ModularOptionList,0,komponenta,False,
+HDS,components/dropdownComponents/modularOptionList/ModularOptionList.stories.tsx,Components/DropdownComponents/ModularOptionList,Multiselect,ModularOptionList ModularOptionListProps Option Partial,0,komponenta,False,
+HDS,components/dropdownComponents/modularOptionList/ModularOptionList.stories.tsx,Components/DropdownComponents/ModularOptionList,MultiselectWithGroups,ModularOptionList,0,komponenta,False,
+HDS,components/dropdownComponents/modularOptionList/ModularOptionList.stories.tsx,Components/DropdownComponents/ModularOptionList,WithIcons,IconDocument IconUser ModularOptionList,0,komponenta,True,rule
+HDS,components/dropdownComponents/search/Search.stories.tsx,Components/DropdownComponents/Search,Example,HTMLInputElement Notification Search,1,komponenta,False,
+HDS,components/dropdownComponents/search/Search.stories.tsx,Components/DropdownComponents/Search,WithExternalButton,Button Notification Search SearchInputHandle,1,komponenta,False,
+HDS,components/dropdownComponents/search/Search.stories.tsx,Components/DropdownComponents/Search,WithoutHistoryAndSuggestions,HTMLInputElement Notification Search,1,komponenta,False,
+HDS,components/dropdownComponents/search/Search.stories.tsx,Components/DropdownComponents/Search,WithCookieConsent,Button CookieBanner CookieConsentContextProvider HTMLInputElement Notification Search,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,Singleselect,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,SingleselectWithIcons,IconDocument IconLocation IconUser Select,1,komponenta,True,rule
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,SingleselectWithTooltip,IconLocation Select Tooltip,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,SingleselectWithGroups,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,OptionsAsHtml,Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithControls,Button HTMLButtonElement IconBell IconCogwheels IconMoneyBag Partial Select SelectProps SupportedLanguage Texts WrapperWithButtonStyles,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithValidationAndForcedSelection,Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithFilter,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithSearch,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,MultiselectWithSearch,OptionInProps Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,Multiselect,IconLocation Option Partial Select SelectProps,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,MultiselectWithGroups,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,MultiselectWithGroupsAndFilter,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,MultiselectWithGroupsAndSearch,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,MultiselectWithCustomTags,CustomOptionList Option Select Tag WrapperWithButtonStyles,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,VirtualizedMultiselectWithGroups,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,VirtualizedSingleselectWithGroups,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,VirtualizationMultiselectWithoutGroups,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,VirtualizedSingleselectWithoutGroups,Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,FocusListenerExample,Button IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithStorageControls,Button Select SupportedLanguage Texts WrapperWithButtonStyles,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithMinMax,Select Texts,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,VeryLongLabels,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,PreselectedValue,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,KeepOneSelection,IconLocation Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithCollaboration,Record Select SelectedValues Tag,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithExternalLabel,Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithEmptyStringValue,Select,1,komponenta,False,
+HDS,components/dropdownComponents/select/Select.stories.tsx,Components/DropdownComponents/Select,WithCustomTheme,IconLocation Select,1,komponenta,False,
+HDS,components/fieldset/Fieldset.stories.tsx,Components/Fieldset,Default,Fieldset TextInput,1,forma,False,
+HDS,components/fieldset/Fieldset.stories.tsx,Components/Fieldset,WithBorder,Fieldset TextInput,1,forma,False,
+HDS,components/fieldset/Fieldset.stories.tsx,Components/Fieldset,WithSelectionGroup,Fieldset RadioButton SelectionGroup TextInput,3,forma,False,
+HDS,components/fieldset/Fieldset.stories.tsx,Components/Fieldset,WithTooltip,Fieldset TextInput Tooltip,1,forma,False,
+HDS,components/fieldset/Fieldset.stories.tsx,Components/Fieldset,WithHelperText,Fieldset TextInput,1,forma,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,Single,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,Multiple,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,WithDefaultValue,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,WithDragAndDrop,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,WithTooltip,File FileInput Tooltip,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,Disabled,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,DisabledDragAndDrop,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,Required,File FileInput,1,komponenta,False,
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,Playground,FileInput,1,komponenta,True,rule
+HDS,components/fileInput/FileInput.stories.tsx,Components/FileInput,Invalid,File FileInput,1,komponenta,False,
+HDS,components/footer/Footer.stories.tsx,Components/Footer,NoNav,Base Footer Utilities,0,komponenta,False,
+HDS,components/footer/Footer.stories.tsx,Components/Footer,CustomTheme,Base Footer Utilities,0,komponenta,True, external
+HDS,components/footer/Footer.stories.tsx,Components/Footer,Sitemap,Base Footer Utilities,0,komponenta,True, external
+HDS,components/footer/Footer.stories.tsx,Components/Footer,Example,Footer IconFacebook IconInstagram IconLinkedin IconTwitter IconYoutube Logo,0,ekran,True, external
+HDS,components/footer/Footer.stories.tsx,Components/Footer,UtilityGroups,Footer IconFacebook IconInstagram IconTwitter Logo,0,ekran,True, external
+HDS,components/footer/Footer.stories.tsx,Components/Footer,CustomSection,Base Footer Utilities,0,komponenta,True, external
+HDS,components/footer/Footer.stories.tsx,Components/Footer,Minimal,Footer Logo,0,komponenta,False,
+HDS,components/header/Header.stories.tsx,Components/Header,WithFullFeatures,FullFeaturedActionBar FullFeaturedNavigationMenu Header,0,komponenta,False,
+HDS,components/header/Header.stories.tsx,Components/Header,Minimal,Header Logo,0,komponenta,True, external
+HDS,components/header/Header.stories.tsx,Components/Header,MinimalWithCustomLogo,Header Logo,0,komponenta,True, external
+HDS,components/header/Header.stories.tsx,Components/Header,ManualLanguageSorting,Header IconSignin Logo,0,komponenta,True, external
+HDS,components/header/Header.stories.tsx,Components/Header,ManualLanguageOptions,Header Logo,0,komponenta,True, external
+HDS,components/header/Header.stories.tsx,Components/Header,WithFullFeaturesCustomTheme,FullFeaturedActionBar FullFeaturedNavigationMenu Header,0,komponenta,False,
+HDS,components/header/Header.stories.tsx,Components/Header,WithUserMenu,Header IconSignout Logo,0,komponenta,True, external
+HDS,components/header/Header.stories.tsx,Components/Header,WithCustomMenu,Header Logo,0,komponenta,True, external
+HDS,components/header/Header.stories.tsx,Components/Header,WithSearch,Header Logo,0,komponenta,True, external
+HDS,components/hero/Hero.stories.tsx,Components/Hero,ImageLeft,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,ImageRight,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,WithoutImage,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,WithoutImageKorosOverlay,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,WithoutImageAndKoros,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,BackgroundImage,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,DiagonalKoros,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,ImageBottom,DefaultContent Hero,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,PlaygroundForKoros,DefaultContent Hero,0,komponenta,True,rule
+HDS,components/hero/Hero.stories.tsx,Components/Hero,EmbeddedToPage,BackgroundImage DiagonalKoros ImageBottom ImageLeft ImageRight NavigationComponent NoImage WithoutImage WithoutImageAndKoros WithoutImageKorosOverlay,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,PlaygroundForTheme,DefaultContent Hero,0,komponenta,True,rule
+HDS,components/hero/Hero.stories.tsx,Components/Hero,AllHeroes,BackgroundImage DiagonalKoros Divider ImageBottom ImageLeft ImageRight NavigationComponent WithoutImage WithoutImageAndKoros WithoutImageKorosOverlay,0,komponenta,False,
+HDS,components/hero/Hero.stories.tsx,Components/Hero,AllHeroesWithArrowIconAndInformation,BackgroundImage DiagonalKoros DummyContent HeroProps ImageBottom ImageLeft ImageRight WithoutImage WithoutImageAndKoros WithoutImageKorosOverlay,0,komponenta,True,rule
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,DefaultHighlight,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,HighlightSmall,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,HighlightLarge,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,HighlightCustomAccentColor,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,HighlightCustomTextColor,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,DefaultQuote,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,QuoteLarge,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,QuoteSmall,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,QuoteCustomAccentColor,Highlight,0,komponenta,False,
+HDS,components/highlight/Highlight.stories.tsx,Components/Highlight,QuoteCustomTextColor,Highlight,0,komponenta,False,
+HDS,components/imageWithCard/ImageWithCard.stories.tsx,Components/ImageWithCard,Default,ImageWithCard,0,komponenta,False,
+HDS,components/imageWithCard/ImageWithCard.stories.tsx,Components/ImageWithCard,Hover,ImageWithCard,0,komponenta,False,
+HDS,components/imageWithCard/ImageWithCard.stories.tsx,Components/ImageWithCard,HoverFullWidth,ImageWithCard,0,komponenta,False,
+HDS,components/imageWithCard/ImageWithCard.stories.tsx,Components/ImageWithCard,Split,ImageWithCard,0,komponenta,False,
+HDS,components/imageWithCard/ImageWithCard.stories.tsx,Components/ImageWithCard,SplitFullWidth,ImageWithCard,0,komponenta,False,
+HDS,components/imageWithCard/ImageWithCard.stories.tsx,Components/ImageWithCard,Playground,ImageWithCard,0,komponenta,True,rule
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Basic,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Beat,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Pulse,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Vibration,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Wave,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Calm,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Dense,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Flipped,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Rotated,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,RotatedInContainer,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,CustomColor,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,ExactFit,Koros,0,komponenta,False,
+HDS,components/koros/Koros.stories.tsx,Components/Koros,Playground,Koros,0,komponenta,True,rule
+HDS,components/link/Link.stories.tsx,Components/Link,Default,Link,0,komponenta,False,
+HDS,components/link/Link.stories.tsx,Components/Link,ExternalLinks,Link,0,komponenta,True, external
+HDS,components/link/Link.stories.tsx,Components/Link,inlineLinks,IconDocument Link,0,komponenta,True, external
+HDS,components/link/Link.stories.tsx,Components/Link,InternalLinks,Link,0,komponenta,False,
+HDS,components/link/Link.stories.tsx,Components/Link,OpenInNewTabLinks,IconDocument Link,0,komponenta,True, external
+HDS,components/link/Link.stories.tsx,Components/Link,visitedStylesDisabled,Link,0,komponenta,False,
+HDS,components/link/Link.stories.tsx,Components/Link,standaloneLink,Link,0,komponenta,False,
+HDS,components/link/Link.stories.tsx,Components/Link,withCustomIcon,IconDocument IconEnvelope IconPhone IconPhoto Link,0,komponenta,True,rule
+HDS,components/link/Link.stories.tsx,Components/Link,withButtonStyles,Link,0,komponenta,False,
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,Default,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,WithBorder,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,WithoutBackground,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,External,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,SmallSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,MediumSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxEmpty.stories.tsx,Components/Linkbox/Empty for custom content,LargeSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,Default,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,WithBorder,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,WithoutBackground,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,External,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,SmallSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,MediumSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithHeadingAndTitle.stories.tsx,Components/Linkbox/With text and heading,LargeSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,Default,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,WithBorder,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,WithoutBackground,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,External,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,SmallSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,MediumSize,Linkbox,0,komponenta,True, external
+HDS,components/linkbox/LinkboxWithImage.stories.tsx,Components/Linkbox/With image,LargeSize,Linkbox,0,komponenta,True, external
+HDS,components/loadingSpinner/LoadingSpinner.stories.tsx,Components/LoadingSpinner,Default,LoadingSpinner,0,komponenta,False,
+HDS,components/loadingSpinner/LoadingSpinner.stories.tsx,Components/LoadingSpinner,Small,LoadingSpinner,0,komponenta,False,
+HDS,components/loadingSpinner/LoadingSpinner.stories.tsx,Components/LoadingSpinner,CustomTheme,LoadingSpinner,0,komponenta,False,
+HDS,components/loadingSpinner/LoadingSpinner.stories.tsx,Components/LoadingSpinner,MultipleSpinners,Button LoadingSpinner,0,komponenta,False,
+HDS,components/login/Login.stories.tsx,Components/Login,ExampleApplication,AuthorizedContent ContentAligner IFrameWarning LanguageNote LoginButton LoginProvider LogoutButton Nav RenewApiTokensButton RenewUserButton SessionEndedHandler SimulateSessionEndButton StartSessionPollingButton StrictModeEmulator WithAuthentication Wrapper,0,komponenta,False,
+HDS,components/login/Login.stories.tsx,Components/Login,Callback,LoginCallbackHandler LoginProvider User,0,komponenta,False,
+HDS,components/logo/Logo.stories.tsx,Components/Logo,Default,Logo,0,komponenta,False,
+HDS,components/logo/Logo.stories.tsx,Components/Logo,Swedish,Logo,0,komponenta,False,
+HDS,components/logo/Logo.stories.tsx,Components/Logo,Small,Logo,0,komponenta,False,
+HDS,components/logo/Logo.stories.tsx,Components/Logo,Playground,Logo,0,komponenta,True,rule
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Default,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Alert,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,ErrorNotification,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Success,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Small,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Large,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,WithBoxShadow,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Invisible,Button Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Dismissible,Button HTMLButtonElement Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,AutoClose,Button HTMLButtonElement Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,WithCustomAriaLabel,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,WithCustomHeadingLevel,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,WithLink,Link Notification,0,komponenta,True, external
+HDS,components/notification/Notification.stories.tsx,Components/Notification,WithInvalidLink,Notification,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,AsErrorSummary,Notification Record,0,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,AsErrorSummaryWithForm,Button FormErrors FormFields Notification TextInput,1,komponenta,False,
+HDS,components/notification/Notification.stories.tsx,Components/Notification,Playground,Button Notification,0,komponenta,True,rule
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,Default,NumberInput,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,WithTooltip,NumberInput Tooltip,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,CustomStep,NumberInput,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,Disabled,NumberInput,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,WithMinAndMax,NumberInput,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,WithDefaultValue,NumberInput,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,Invalid,NumberInput,1,komponenta,False,
+HDS,components/numberInput/NumberInput.stories.tsx,Components/NumberInput,Success,NumberInput,1,komponenta,False,
+HDS,components/pagination/Pagination.stories.tsx,Components/Pagination,Basic,Pagination,0,komponenta,False,
+HDS,components/pagination/Pagination.stories.tsx,Components/Pagination,WithTruncation,Pagination,0,komponenta,False,
+HDS,components/pagination/Pagination.stories.tsx,Components/Pagination,WithoutPrevAndNextButtons,Pagination,0,komponenta,False,
+HDS,components/pagination/Pagination.stories.tsx,Components/Pagination,CustomTheme,Pagination,0,komponenta,False,
+HDS,components/pagination/Pagination.stories.tsx,Components/Pagination,Playground,Pagination,0,komponenta,True,rule
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,Default,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,WithTooltip,PasswordInput Tooltip,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,Disabled,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,WithDefaultValue,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,InitiallyRevealed,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,AutoCompleteOn,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,Success,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,Invalid,PasswordInput,1,komponenta,False,
+HDS,components/passwordInput/PasswordInput.stories.tsx,Components/PasswordInput,WithExternalShowPasswordButton,Button IconEye IconEyeCrossed PasswordInput,1,komponenta,False,
+HDS,components/phoneInput/PhoneInput.stories.tsx,Components/PhoneInput,Default,PhoneInput,1,komponenta,False,
+HDS,components/phoneInput/PhoneInput.stories.tsx,Components/PhoneInput,WithTooltip,PhoneInput Tooltip,1,komponenta,False,
+HDS,components/phoneInput/PhoneInput.stories.tsx,Components/PhoneInput,Disabled,PhoneInput,1,komponenta,False,
+HDS,components/phoneInput/PhoneInput.stories.tsx,Components/PhoneInput,WithDefaultValue,PhoneInput,1,komponenta,False,
+HDS,components/phoneInput/PhoneInput.stories.tsx,Components/PhoneInput,Invalid,PhoneInput,1,komponenta,False,
+HDS,components/phoneInput/PhoneInput.stories.tsx,Components/PhoneInput,Success,PhoneInput,1,komponenta,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,Default,RadioButton SelectionGroup,2,forma,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,Selected,RadioButton SelectionGroup,2,forma,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,Disabled,RadioButton SelectionGroup,2,forma,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,SelectedDisabled,RadioButton SelectionGroup,2,forma,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,Custom,RadioButton SelectionGroup,2,forma,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,WithHelperText,RadioButton SelectionGroup,2,forma,False,
+HDS,components/radioButton/RadioButton.stories.tsx,Components/RadioButton,Playground,RadioButton SelectionGroup,2,forma,True,rule
+HDS,components/section/Section.stories.tsx,Components/Section,Plain,,0,komponenta,False,
+HDS,components/section/Section.stories.tsx,Components/Section,Primary,,0,komponenta,False,
+HDS,components/section/Section.stories.tsx,Components/Section,Secondary,,0,komponenta,False,
+HDS,components/section/Section.stories.tsx,Components/Section,Tertiary,,0,komponenta,False,
+HDS,components/section/Section.stories.tsx,Components/Section,WithKoros,,0,komponenta,False,
+HDS,components/section/Section.stories.tsx,Components/Section,Multiple,,0,komponenta,False,
+HDS,components/section/Section.stories.tsx,Components/Section,Playground,,0,komponenta,True,rule
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,Default,HTMLInputElement SelectionGroup,1,komponenta,False,
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,Horizontal,HTMLInputElement SelectionGroup,1,komponenta,False,
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,Required,HTMLInputElement SelectionGroup,1,komponenta,False,
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,Invalid,HTMLInputElement SelectionGroup,1,komponenta,False,
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,WithTooltip,HTMLInputElement SelectionGroup Tooltip,1,komponenta,False,
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,WithParent,Checkbox Fieldset,1,forma,False,
+HDS,components/selectionGroup/SelectionGroup.stories.tsx,Components/SelectionGroup,WithHelperText,HTMLInputElement SelectionGroup,1,komponenta,False,
+HDS,components/sideNavigation/SideNavigation.stories.tsx,Components/SideNavigation,Default,SideNavigation,0,komponenta,False,
+HDS,components/sideNavigation/SideNavigation.stories.tsx,Components/SideNavigation,WithIcons,IconHome SideNavigation,0,komponenta,True,rule
+HDS,components/sideNavigation/SideNavigation.stories.tsx,Components/SideNavigation,WithSkipLink,SideNavigation,0,komponenta,False,
+HDS,components/sideNavigation/SideNavigation.stories.tsx,Components/SideNavigation,CustomTheme,,0,komponenta,False,
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,Neutral,StatusLabel,0,komponenta,False,
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,Info,StatusLabel,0,komponenta,False,
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,Success,StatusLabel,0,komponenta,False,
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,Alert,StatusLabel,0,komponenta,False,
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,ErrorStatus,StatusLabel,0,komponenta,False,
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,Icons,IconAlertCircle IconCheckCircle IconError IconInfoCircle StatusLabel,0,komponenta,True,rule
+HDS,components/statusLabel/StatusLabel.stories.tsx,Components/StatusLabel,Playground,StatusLabel,0,komponenta,True,rule
+HDS,components/stepByStep/StepByStep.stories.tsx,Components/StepByStep,NumberedStepByStep,StepByStep,0,komponenta,False,
+HDS,components/stepByStep/StepByStep.stories.tsx,Components/StepByStep,RegularStepByStep,StepByStep,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,Default,Button IconArrowLeft IconArrowRight Stepper,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,Small,Button IconArrowLeft IconArrowRight Stepper,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,WithStepHeading,Button IconArrowLeft IconArrowRight Stepper,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,Overflow,Button IconArrowLeft IconArrowRight Stepper,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,WithCustomTheme,Button IconArrowLeft IconArrowRight Stepper,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,SimpleFormExample,Button Card FileInput IconArrowLeft IconArrowRight Notification NumberInput Stepper TextInput,3,forma,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,States,Step,0,komponenta,False,
+HDS,components/stepper/Stepper.stories.tsx,Components/Stepper,Playground,Button IconArrowLeft IconArrowRight Stepper,0,komponenta,True,rule
+HDS,components/table/Table.stories.tsx,Components/Table,Default,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,Light,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,Dense,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,Zebra,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,VerticalLines,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,VerticalHeaders,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,Sorting,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,SortingLightVariant,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,InitiallySortedBy,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,CustomSortFunction,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,SortingSideEffects,LoadingSpinner Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,CheckboxSelection,Array Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,CheckboxSelectionDense,Array Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,InitiallySelectedRows,Array Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,WithCustomActions,Array Button IconTrash Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,CheckboxSelectionWithSorting,Array Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,CustomBackgroundColorsForDarkVariant,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,CustomBackgroundColorsForLightVariant,Table,0,komponenta,False,
+HDS,components/table/Table.stories.tsx,Components/Table,WithoutOuterBorder,Table,0,komponenta,False,
+HDS,components/table/TableScrollShadows.stories.tsx,Components/Table,ScrollShadowChecks,Check Table,0,komponenta,False,
+HDS,components/tabs/Tabs.stories.tsx,Components/Tabs,Default,Tabs,0,komponenta,False,
+HDS,components/tabs/Tabs.stories.tsx,Components/Tabs,Small,Tabs,0,komponenta,False,
+HDS,components/tabs/Tabs.stories.tsx,Components/Tabs,WithCustomTheme,Tabs,0,komponenta,False,
+HDS,components/tabs/Tabs.stories.tsx,Components/Tabs,WithCustomOnClickAction,LoadingIndicator LoadingSpinner Tabs,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,InformativeTagsSmall,IconShare IconTrash Tag TagWrapper,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,InformativeTagsLarge,InformativeTagsSmall,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,LinkTags,IconShare Tag TagWrapper,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,ActionTags,IconTrash Tag TagWrapper,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,DeletableTags,IconTrash Tag TagWrapper,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,CustomThemeTags,IconShare IconTrash Tag TagWrapper,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,LongTextTagsSmall,LongTextTags,0,komponenta,False,
+HDS,components/tag/Tag.stories.tsx,Components/Tag,LongTextTagsLarge,LongTextTags,0,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,Default,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,ReadOnly,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,Disabled,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,Invalid,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,Success,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,Info,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,WithLabelHidden,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,WithTooltip,TextInput Tooltip,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,NumberInput,TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,UsingRef,Button HTMLInputElement TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,Playground,TextInput,1,komponenta,True,rule
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,SimpleSearchInput,HTMLInputElement IconSearch TextInput,1,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,SimpleSearchInputWithDefaultValue,SimpleSearchInput,0,komponenta,False,
+HDS,components/textInput/TextInput.stories.tsx,Components/TextInput,WithCustomStyles,IconSearch TextInput,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,Default,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,Disabled,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,Invalid,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,ReadOnly,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,Success,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,Info,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,WithLabelHidden,TextArea,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,WithTooltip,TextArea Tooltip,1,komponenta,False,
+HDS,components/textarea/TextArea.stories.tsx,Components/TextArea,Playground,TextArea,1,komponenta,True,rule
+HDS,components/timeInput/TimeInput.stories.tsx,Components/TimeInput,Default,TimeInput,1,komponenta,False,
+HDS,components/timeInput/TimeInput.stories.tsx,Components/TimeInput,Invalid,TimeInput,1,komponenta,False,
+HDS,components/timeInput/TimeInput.stories.tsx,Components/TimeInput,Success,TimeInput,1,komponenta,False,
+HDS,components/timeInput/TimeInput.stories.tsx,Components/TimeInput,WithTooltip,TimeInput Tooltip,1,komponenta,False,
+HDS,components/toggleButton/ToggleButton.stories.tsx,Components/ToggleButton,Default,ToggleButton,0,komponenta,False,
+HDS,components/toggleButton/ToggleButton.stories.tsx,Components/ToggleButton,Disabled,ToggleButton,0,komponenta,False,
+HDS,components/toggleButton/ToggleButton.stories.tsx,Components/ToggleButton,WithTooltip,ToggleButton Tooltip,0,komponenta,False,
+HDS,components/toggleButton/ToggleButton.stories.tsx,Components/ToggleButton,Inline,ToggleButton Tooltip,0,komponenta,False,
+HDS,components/toggleButton/ToggleButton.stories.tsx,Components/ToggleButton,CustomTheme,ToggleButton,0,komponenta,False,
+HDS,components/toggleButton/ToggleButton.stories.tsx,Components/ToggleButton,Playground,ToggleButton,0,komponenta,True,rule
+HDS,components/tooltip/Tooltip.stories.tsx,Components/Tooltip,Default,Tooltip,0,komponenta,False,
+HDS,components/tooltip/Tooltip.stories.tsx,Components/Tooltip,Small,Tooltip,0,komponenta,False,
+HDS,components/tooltip/Tooltip.stories.tsx,Components/Tooltip,WithBoxShadow,Tooltip,0,komponenta,False,
+HDS,examples/forms/validationDynamic.stories.tsx,Examples/Forms/ValidationDynamic,Dynamic,Button Checkbox DateInput FormData PhoneInput RadioButton Select SelectionGroup TextArea TextInput Tooltip,8,ekran,False,
+HDS,examples/forms/validationHybrid.stories.tsx,Examples/Forms/ValidationHybrid,Hybrid,Button Checkbox DateInput FormData Notification PhoneInput RadioButton Select SelectionGroup TextArea TextInput Tooltip,8,ekran,False,
+HDS,examples/forms/validationStatic.stories.tsx,Examples/Forms/ValidationStatic,Static,Button Checkbox DateInput FormData Notification PhoneInput RadioButton Select SelectionGroup TextArea TextInput Tooltip,8,ekran,False,
+Carbon,components/AILabel/AILabel.stories.js,Components/AILabel,Default,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton Link View,0,komponenta,True,rule
+Carbon,components/AILabel/AILabel.stories.js,Components/AILabel,Inline,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton View,0,komponenta,True,rule
+Carbon,components/AILabel/AILabel.stories.js,Components/AILabel,InlineWithContent,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton View,0,komponenta,True,rule
+Carbon,components/AISkeleton/AISkeletonIcon.stories.js,Components/Skeleton/AISkeleton,_AISkeletonIcon,AISkeletonIcon,0,komponenta,True,rule
+Carbon,components/AISkeleton/AISkeletonPlaceholder.stories.js,Components/Skeleton/AISkeleton,_AISkeletonPlaceholder,AISkeletonPlaceholder,0,komponenta,True,rule
+Carbon,components/AISkeleton/AISkeletonText.stories.js,Components/Skeleton/AISkeleton,_AISkeletonText,AISkeletonText,0,komponenta,True,rule
+Carbon,components/Accordion/Accordion.stories.tsx,Components/Accordion,Default,Accordion AccordionItem,0,komponenta,False,
+Carbon,components/Accordion/Accordion.stories.tsx,Components/Accordion,Controlled,Accordion AccordionItem AccordionItemId Button ButtonSet,0,komponenta,False,
+Carbon,components/Accordion/Accordion.stories.tsx,Components/Accordion,_WithLayer,Accordion AccordionItem WithLayer,0,komponenta,True,rule
+Carbon,components/Accordion/Accordion.stories.tsx,Components/Accordion,Skeleton,AccordionSkeleton,0,komponenta,True,rule
+Carbon,components/ActionSet/ActionSet.stories.internal.js,Utilities/ActionSet,Default,,0,komponenta,False,
+Carbon,components/ActionSet/ActionSet.stories.internal.js,Utilities/ActionSet,TwoButtons,,0,komponenta,False,
+Carbon,components/ActionSet/ActionSet.stories.internal.js,Utilities/ActionSet,ThreeButtons,,0,komponenta,False,
+Carbon,components/ActionSet/ActionSet.stories.internal.js,Utilities/ActionSet,FourButtons,,0,komponenta,False,
+Carbon,components/ActionSet/ActionSet.stories.internal.js,Utilities/ActionSet,Stacked,,0,komponenta,False,
+Carbon,components/AddSelect/AddSelect.stories.js,Item 1,AddSelectBody,AddSelect ArrowsVertical Filter IconButton,0,komponenta,False,
+Carbon,components/AddSelect/AddSelect.stories.js,Item 1,AddSelectColumn,AddSelect Tag UserAvatar,0,komponenta,False,
+Carbon,components/AddSelect/AddSelect.stories.js,Item 1,AddSelectRow,AddSelect Filter IconButton Popup,0,komponenta,False,
+Carbon,components/AddSelect/AddSelect.stories.js,Item 1,AddSelectSelectionSummary,AddSelect Draggable Tag,0,komponenta,False,
+Carbon,components/AddSelect/AddSelect.stories.js,Item 1,AddSelectSelectionSummaryItem,AddSelect,0,komponenta,False,
+Carbon,components/AddSelect/AddSelect.stories.js,Item 1,AddSelectItemPanel,,0,komponenta,False,
+Carbon,components/AspectRatio/AspectRatio.stories.js,Components/AspectRatio,Default,AspectRatio,0,komponenta,False,
+Carbon,components/BigNumber/BigNumber.stories.js,Preview/preview__BigNumber,Default,,0,komponenta,False,
+Carbon,components/Breadcrumb/Breadcrumb.stories.js,Components/Breadcrumb,Default,Breadcrumb BreadcrumbItem,0,komponenta,False,
+Carbon,components/Breadcrumb/Breadcrumb.stories.js,Components/Breadcrumb,BreadcrumbWithOverflowMenu,Breadcrumb BreadcrumbItem MenuItem OverflowMenu OverflowMenuItem,0,ekran,False,
+Carbon,components/Breadcrumb/Breadcrumb.stories.js,Components/Breadcrumb,BreadcrumbWithOverflowMenuSizeSmall,Breadcrumb BreadcrumbItem MenuItem OverflowMenu OverflowMenuItem,0,ekran,False,
+Carbon,components/Breadcrumb/Breadcrumb.stories.js,Components/Breadcrumb,Skeleton,BreadcrumbSkeleton,0,komponenta,True,rule
+Carbon,components/Breadcrumb/Breadcrumb.stories.js,Components/Breadcrumb,BreadcrumbWithOverflowVisualSnapshots,Breadcrumb BreadcrumbItem MenuItem OverflowMenu OverflowMenuItem,0,ekran,False,
+Carbon,components/Button/Button.stories.js,Components/Button,Default,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,Radius,ButtonRadiusExamples,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,Secondary,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,Tertiary,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,Ghost,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,Danger,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,DangerTertiary,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,DangerGhost,Button,0,komponenta,False,
+Carbon,components/Button/Button.stories.js,Components/Button,IconButton,Button,0,komponenta,True,rule
+Carbon,components/Button/Button.stories.js,Components/Button,IconButtonWithBadge,Button,0,komponenta,True,rule
+Carbon,components/Button/Button.stories.js,Components/Button,Skeleton,ButtonSkeleton,0,komponenta,True,rule
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,Default,Button ButtonSet,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,Fluid,Button ButtonSet,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidOneWide,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidOneWideGhost,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidOneNarrow,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidTwoWide,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidTwoWideGhost,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidTwoNarrow,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidThreeWide,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidThreeWideGhost,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidThreeNarrow,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidFourWide,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidFourWideGhost,,0,komponenta,False,
+Carbon,components/ButtonSet/ButtonSet.stories.js,Components/Button/Set Of Buttons,FluidFourNarrow,,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,Default,AILabel AILabelContent BeeIcon Card Icon IconButton,0,komponenta,True, external
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,Clickable,Card,0,komponenta,True, external
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,Disabled,Button Card Download IconButton,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,Minimal,Card,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithDensities,Button Card,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithAILabel,AILabel AILabelContent Analytics Button Card Edit IconButton TrashCan,0,komponenta,True,rule
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithFlushBody,Card,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithHeaderActions,Analytics Button Card Copy Download Edit Favorite IconButton Notification Settings Share Tag TrashCan View,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithHeaderMedia,Analytics Card Edit IconButton IconIndicator Tag TrashCan,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithHorizontalMedia,Button Card DirectionFork IconButton Time,0,komponenta,True, external
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithIcon,Analytics Button Card Copy Download Edit Favorite IconButton Notification Renew Share TrashCan,0,komponenta,True,rule external
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithMedia,Button Card IconButton IconIndicator Share,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithTitleLeadingIcon,BeeIcon Card,0,komponenta,True,rule
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithTitleMedia,Card Edit IconButton IconIndicator TrashCan,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithTitleTrailingIcon,BeeIcon Card,0,komponenta,True,rule
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithTruncatedTitle,Card Download Icon IconButton Share,0,komponenta,False,
+Carbon,components/Card/Card.stories.js,Preview/preview__Card,WithVideo,Card,0,komponenta,True, external
+Carbon,components/ChatButton/ChatButton.stories.js,Preview/preview__ChatButton,Default,ChatButton,0,komponenta,False,
+Carbon,components/ChatButton/ChatButton.stories.js,Preview/preview__ChatButton,Skeleton,ChatButtonSkeleton,0,komponenta,True,rule
+Carbon,components/Checkbox/Checkbox.stories.js,Components/Checkbox,Default,Checkbox CheckboxGroup,2,forma,False,
+Carbon,components/Checkbox/Checkbox.stories.js,Components/Checkbox,Horizontal,Checkbox CheckboxGroup,2,forma,False,
+Carbon,components/Checkbox/Checkbox.stories.js,Components/Checkbox,Single,Checkbox,1,komponenta,False,
+Carbon,components/Checkbox/Checkbox.stories.js,Components/Checkbox,Skeleton,CheckboxSkeleton,0,komponenta,True,rule
+Carbon,components/Checkbox/Checkbox.stories.js,Components/Checkbox,withAILabel,AILabel AILabelActions AILabelContent Button Checkbox CheckboxGroup FolderOpen Folders IconButton View,2,forma,True,rule
+Carbon,components/ClassPrefix/ClassPrefix.stories.js,Components/ClassPrefix,Default,ClassPrefix ExampleComponent,0,komponenta,False,
+Carbon,components/Coachmark/Coachmark.stories.js,Components/Onboarding/Coachmark,Tooltip,Button Coachmark CoachmarkBeacon,0,komponenta,False,
+Carbon,components/Coachmark/Coachmark.stories.js,Components/Onboarding/Coachmark,Floating,Button Coachmark,0,komponenta,False,
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,Inline,CodeSnippet,0,komponenta,False,
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,Multiline,CodeSnippet,0,komponenta,False,
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,Singleline,CodeSnippet,0,komponenta,False,
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,InlineWithLayer,CodeSnippet WithLayer,0,komponenta,True,rule
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,MultilineWithLayer,CodeSnippet WithLayer,0,komponenta,True,rule
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,SinglelineWithLayer,CodeSnippet WithLayer,0,komponenta,True,rule
+Carbon,components/CodeSnippet/CodeSnippet.stories.js,Components/CodeSnippet,Skeleton,CodeSnippetSkeleton,0,komponenta,True,rule
+Carbon,components/ComboBox/ComboBox.featureflag.stories.js,Components/ComboBox/Feature Flag,FloatingStyles,ComboBox,1,komponenta,True,rule
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,Default,ComboBox,1,komponenta,False,
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,AllowCustomValue,ComboBox,1,komponenta,False,
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,AutocompleteWithTypeahead,ComboBox,1,komponenta,False,
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,ExperimentalAutoAlign,ComboBox,1,komponenta,True,rule
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,_WithLayer,ComboBox WithLayer,1,komponenta,True,rule
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,withAILabel,AILabel AILabelActions AILabelContent Button ComboBox FolderOpen Folders IconButton View,1,komponenta,True,rule
+Carbon,components/ComboBox/ComboBox.stories.js,Components/ComboBox,Controlled,Button ComboBox,1,komponenta,False,
+Carbon,components/ComboButton/ComboButton.featureflag.stories.js,Components/ComboButton/Feature Flag,FloatingStyles,ComboButton MenuItem,0,komponenta,True,rule
+Carbon,components/ComboButton/ComboButton.stories.js,Components/ComboButton,Default,ComboButton MenuItem MenuItemDivider,0,komponenta,False,
+Carbon,components/ComboButton/ComboButton.stories.js,Components/ComboButton,ExperimentalAutoAlign,ComboButton MenuItem,0,komponenta,True,rule
+Carbon,components/ComboButton/ComboButton.stories.js,Components/ComboButton,WithDanger,ComboButton MenuItem MenuItemDivider,0,komponenta,False,
+Carbon,components/ComboButton/ComboButton.stories.js,Components/ComboButton,WithIcons,ComboButton MenuItem,0,komponenta,True,rule
+Carbon,components/ComposedModal/ComposedModal.featureflag.stories.js,Components/ComposedModal/Feature Flags,EnableDialogElement,Annotation Button ComposedModal FeatureFlags LinkTo ModalBody ModalFooter ModalHeader Select SelectItem TextInput,2,forma,True,rule
+Carbon,components/ComposedModal/ComposedModal.featureflag.stories.js,Components/ComposedModal/Feature Flags,EnableFocusWrapWithoutSentinels,Annotation Button ComposedModal FeatureFlags LinkTo ModalBody ModalFooter ModalHeader Select SelectItem TextInput,2,forma,True,rule
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,Default,Button ComposedModal ModalBody ModalFooter ModalHeader Select SelectItem TextInput,2,forma,False,
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,FullWidth,Button ComposedModal ModalBody ModalFooter ModalHeader StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper,0,komponenta,False,
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,PassiveModal,Button ComposedModal ModalBody ModalHeader,0,komponenta,False,
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,WithStateManager,Button ComposedModal LauncherContent ModalBody ModalContent ModalFooter ModalHeader ModalStateManager Select SelectItem TextInput,2,forma,False,
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,WithScrollingContent,Button ComposedModal Dropdown ModalBody ModalFooter ModalHeader MultiSelect Select SelectItem TextInput,4,forma,False,
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,WithInlineLoading,AILabel AILabelActions AILabelContent Button ComposedModal FolderOpen Folders IconButton ModalBody ModalFooter ModalHeader Select SelectItem TextInput View,2,forma,False,
+Carbon,components/ComposedModal/ComposedModal.stories.js,Components/ComposedModal,_withAILabel,Button ComposedModal ModalBody ModalFooter ModalHeader Select SelectItem TextInput,2,forma,True,rule
+Carbon,components/ComposedModal/ComposedModalPresence.featureflag.stories.js,Components/ComposedModal/Feature Flags,EnablePresence,Annotation Button ClassPrefix ComposedModal FeatureFlags LinkTo ModalBody ModalFooter ModalHeader Select SelectItem TextInput,2,forma,True,rule
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,Default,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,WithDynamicOptions,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,WithInitialState,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,WithCustomStatements,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,WithCustomOperators,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,WithDisabledProperties,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,WithActions,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,Hierarchical,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,HierarchicalWithInitialState,,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,HierarchicalWithActions,Button ConditionBuilder,0,komponenta,False,
+Carbon,components/ConditionBuilder/ConditionBuilder.stories.js,Components/ConditionBuilder,ControlledHierarchical,,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,Default,,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,Disclosed,ContainedList ContainedListItem,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithInteractiveItems,ContainedList ContainedListItem,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithActions,Button ContainedList ContainedListItem,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithExpandableSearch,ContainedList ContainedListItem ExpandableSearch,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithPersistentSearch,ContainedList ContainedListItem Search,1,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithInteractiveItemsAndActions,Button ContainedList ContainedListItem,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithListTitleDecorators,ContainedList ContainedListItem Tag,0,komponenta,False,
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,WithIcons,ContainedList ContainedListItem,0,komponenta,True,rule
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,_WithLayer,ContainedList ContainedListItem WithLayer,0,komponenta,True,rule
+Carbon,components/ContainedList/ContainedList.stories.js,Components/ContainedList,UsageExamples,Button ContainedList ContainedListItem MenuItem MenuItemDivider OverflowMenu OverflowMenuItem,0,komponenta,False,
+Carbon,components/ContentSwitcher/ContentSwitcher.stories.js,Components/ContentSwitcher,Default,ContentSwitcher Switch,0,komponenta,False,
+Carbon,components/ContentSwitcher/ContentSwitcher.stories.js,Components/ContentSwitcher,_WithLayer,ContentSwitcher Switch WithLayer,0,komponenta,True,rule
+Carbon,components/ContentSwitcher/ContentSwitcher.stories.js,Components/ContentSwitcher,IconOnly,ContentSwitcher IconSwitch TableOfContents ViewMode Workspace,0,komponenta,True,rule
+Carbon,components/ContentSwitcher/ContentSwitcher.stories.js,Components/ContentSwitcher,IconOnlyWithLayer,ContentSwitcher IconSwitch TableOfContents ViewMode WithLayer Workspace,0,komponenta,True,rule
+Carbon,components/ContentSwitcher/ContentSwitcher.stories.js,Components/ContentSwitcher,lowContrast,ContentSwitcher Switch,0,komponenta,False,
+Carbon,components/ContentSwitcher/ContentSwitcher.stories.js,Components/ContentSwitcher,lowContrastIconOnly,ContentSwitcher IconSwitch TableOfContents ViewMode Workspace,0,komponenta,True,rule
+Carbon,components/ContextMenu/useContextMenu.stories.js,Hooks/useContextMenu,_useContextMenu,Menu MenuItem MenuItemDivider MenuItemRadioGroup Text,0,komponenta,False,
+Carbon,components/ContextMenu/useContextMenu.stories.js,Hooks/useContextMenu,SpecificElement,Menu MenuItem,0,komponenta,False,
+Carbon,components/CopyButton/CopyButton.stories.js,Components/CopyButton,Default,CopyButton,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,AILabelWithSelection,DataTable Table TableBody TableCell TableContainer TableDecoratorRow TableHead TableHeader TableRow TableSelectAll TableSelectRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,AILabelWithRadioSelection,DataTable Table TableBody TableCell TableContainer TableDecoratorRow TableHead TableHeader TableRow TableSelectRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,AILabelWithSelectionAndExpansion,DataTable Heading Table TableBody TableCell TableContainer TableDecoratorRow TableExpandHeader TableExpandRow TableExpandedRow TableHead TableHeader TableRow TableSelectAll TableSelectRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,AILabelWithExpansion,DataTable Heading Table TableBody TableCell TableContainer TableDecoratorRow TableExpandHeader TableExpandRow TableExpandedRow TableHead TableHeader TableRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,ColumnAILabelWithSelectionAndExpansion,DataTable Heading Table TableBody TableCell TableContainer TableExpandHeader TableExpandRow TableExpandedRow TableHead TableHeader TableRow TableSelectAll TableSelectRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,ColumnAILabelSort,DataTable Table TableBody TableCell TableContainer TableHead TableHeader TableRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-ai-label.stories.js,Components/DataTable/WithAILabel,FullTableAI,DataTable Table TableBody TableCell TableContainer TableHead TableHeader TableRow,0,komponenta,True,rule
+Carbon,components/DataTable/stories/DataTable-basic.stories.js,Components/DataTable/Basic,Default,Table TableBody TableCell TableHead TableHeader TableRow,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-basic.stories.js,Components/DataTable/Basic,XLWithTwoLines,Table TableBody TableCell TableHead TableHeader TableRow,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-batch-actions.stories.js,Components/DataTable/Batch Actions,Default,Button DataTable EmptyState Table TableBatchAction TableBatchActions TableBody TableCell TableContainer TableHead TableHeader TableRow TableSelectAll TableSelectRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-filtering.stories.js,Components/DataTable/Filtering,Default,Button DataTable EmptyState Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarFilter TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-pagination.stories.js,Components/DataTable/Pagination,Default,Button DataTable EmptyState Pagination Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-selection.stories.js,Components/DataTable/Selection,Default,DataTable Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableSelectAll TableSelectRow,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-selection.stories.js,Components/DataTable/Selection,WithRadioSelection,DataTable Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableSelectRow,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-selection.stories.js,Components/DataTable/Selection,WithSelectionAndSorting,DataTable Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableSelectAll TableSelectRow,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-sorting.stories.js,Components/DataTable/Sorting,Default,DataTable Table TableBody TableCell TableContainer TableHead TableHeader TableRow,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-toolbar.stories.js,Components/DataTable/Toolbar,Default,Button DataTable EmptyState Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-toolbar.stories.js,Components/DataTable/Toolbar,PersistentToolbar,Button DataTable EmptyState Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-toolbar.stories.js,Components/DataTable/Toolbar,SmallPersistentToolbar,Button DataTable EmptyState Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/DataTable-toolbar.stories.js,Components/DataTable/Toolbar,WithOverflowMenu,Button DataTable EmptyState MenuItem OverflowMenu OverflowMenuItem Table TableBody TableCell TableContainer TableHead TableHeader TableRow TableToolbar TableToolbarAction TableToolbarContent TableToolbarMenu TableToolbarSearch,0,komponenta,False,
+Carbon,components/DataTable/stories/dynamic-content/DataTable-dynamic-content.stories.js,Components/DataTable/Dynamic,Default,DynamicRows,0,komponenta,False,
+Carbon,components/DataTable/stories/expansion/DataTable-expansion.stories.js,Components/DataTable/Expansion,Default,DataTable Heading Table TableBody TableCell TableContainer TableExpandHeader TableExpandRow TableExpandedRow TableHead TableHeader TableRow,0,komponenta,False,
+Carbon,components/DataTable/stories/expansion/DataTable-expansion.stories.js,Components/DataTable/Expansion,StickyHeader,,0,komponenta,False,
+Carbon,components/DataTable/stories/expansion/DataTable-expansion.stories.js,Components/DataTable/Expansion,BatchExpansion,DataTable Heading Table TableBody TableCell TableContainer TableExpandHeader TableExpandRow TableExpandedRow TableHead TableHeader TableRow,0,komponenta,False,
+Carbon,components/DataTable/stories/expansion/DataTable-expansion.stories.js,Components/DataTable/Expansion,BatchExpansionMultipleTables,DataTable Heading Table TableBody TableCell TableContainer TableExpandHeader TableExpandRow TableExpandedRow TableHead TableHeader TableRow,0,komponenta,False,
+Carbon,components/DataTableSkeleton/DataTableSkeleton.stories.js,Components/DataTable/Skeleton,Skeleton,DataTableSkeleton,0,komponenta,True,rule
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,Default,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,Simple,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,SingleWithCalendar,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,RangeWithCalendar,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,SimpleWithLayer,DatePicker DatePickerInput WithLayer,2,forma,True,rule
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,SingleWithCalendarWithLayer,DatePicker DatePickerInput WithLayer,2,forma,True,rule
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,RangeWithCalendarWithLayer,DatePicker DatePickerInput WithLayer,2,forma,True,rule
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,Skeleton,DatePickerSkeleton,0,komponenta,True,rule
+Carbon,components/DatePicker/DatePicker.stories.js,Components/DatePicker,withAILabel,AILabel AILabelActions AILabelContent Button DatePicker DatePickerInput FolderOpen Folders IconButton View,2,forma,True,rule
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,Default,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,RangeWithCalendar,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,RangeWithCalendarWithLayer,DatePicker DatePickerInput WithLayer,2,forma,True,rule
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,Simple,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,SimpleWithLayer,DatePicker DatePickerInput WithLayer,2,forma,True,rule
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,SingleWithCalendar,DatePicker DatePickerInput,2,forma,False,
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,SingleWithCalendarWithLayer,DatePicker DatePickerInput WithLayer,2,forma,True,rule
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,Skeleton,DatePickerSkeleton,0,komponenta,True,rule
+Carbon,components/DatePicker/next/__stories__/DatePickerV2.stories.tsx,Preview/preview__DatePicker,withAILabel,AILabel AILabelActions AILabelContent Button DatePicker DatePickerInput FolderOpen Folders IconButton View,2,forma,True,rule
+Carbon,components/Dialog/Dialog.stories.js,Preview/preview__Dialog,Modal,Button Dialog DialogBody DialogCloseButton DialogControls DialogFooter DialogHeader DialogSubtitle DialogTitle Select SelectItem TextInput VStack,2,forma,False,
+Carbon,components/Dialog/Dialog.stories.js,Preview/preview__Dialog,NonModal,Button Dialog DialogBody DialogCloseButton DialogControls DialogFooter DialogHeader DialogSubtitle DialogTitle Select SelectItem TextInput,2,forma,False,
+Carbon,components/Dialog/Dialog.stories.js,Preview/preview__Dialog,WithScrollingContent,Button Dialog DialogBody DialogCloseButton DialogControls DialogFooter DialogHeader DialogSubtitle DialogTitle Select SelectItem TextInput VStack,2,forma,False,
+Carbon,components/Dialog/Dialog.stories.js,Preview/preview__Dialog,PassiveDialog,Button Dialog DialogBody DialogCloseButton DialogControls DialogHeader DialogTitle,0,komponenta,False,
+Carbon,components/Dialog/Dialog.stories.js,Preview/preview__Dialog,DangerDialog,Button Dialog DialogBody DialogCloseButton DialogControls DialogFooter DialogHeader DialogSubtitle DialogTitle,0,komponenta,False,
+Carbon,components/Dropdown/Dropdown.featureflag.stories.js,Components/Dropdown/Feature Flag,FloatingStyles,Dropdown,1,komponenta,True,rule
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,Default,Dropdown,1,komponenta,False,
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,ExperimentalAutoAlign,Dropdown,1,komponenta,True,rule
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,Inline,Dropdown,1,komponenta,False,
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,_WithLayer,Dropdown WithLayer,1,komponenta,True,rule
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,InlineWithLayer,Dropdown WithLayer,1,komponenta,True,rule
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,Skeleton,DropdownSkeleton,0,komponenta,True,rule
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,withAILabel,AILabel AILabelActions AILabelContent Button Dropdown FolderOpen Folders IconButton View,1,komponenta,True,rule
+Carbon,components/Dropdown/Dropdown.stories.js,Components/Dropdown,TestInvalidTextNoOverlap,Dropdown,1,komponenta,True,rule
+Carbon,components/EditInPlace/EditInPlace.stories.js,Components/EditInPlace,Default,EditInPlaceTemplate,0,komponenta,False,
+Carbon,components/EditInPlace/EditInPlace.stories.js,Components/EditInPlace,Invalid,EditInPlaceTemplate,0,komponenta,False,
+Carbon,components/EditInPlace/EditInPlace.stories.js,Components/EditInPlace,CustomBlurFunction,EditInPlaceBlurTemplate,0,komponenta,False,
+Carbon,components/EditInPlace/EditInPlace.stories.js,Components/EditInPlace,ReadOnly,EditInPlaceTemplate,0,komponenta,False,
+Carbon,components/ErrorBoundary/ErrorBoundary.stories.js,Components/ErrorBoundary,Default,DemoComponent,0,komponenta,False,
+Carbon,components/ErrorBoundary/ErrorBoundary.stories.js,Components/ErrorBoundary,WithCustomContext,DemoComponent ErrorBoundaryContext,0,komponenta,False,
+Carbon,components/FileUploader/FileUploader.featureflag.stories.js,Components/FileUploader/Feature Flag,EnhancedCallbacks,FileUploader,1,komponenta,True,rule
+Carbon,components/FileUploader/FileUploader.featureflag.stories.js,Components/FileUploader/Feature Flag,ControlledFileState,FileUploader,1,komponenta,True,rule
+Carbon,components/FileUploader/FileUploader.stories.js,Components/FileUploader,_FileUploaderItem,FileUploaderItem,0,komponenta,False,
+Carbon,components/FileUploader/FileUploader.stories.js,Components/FileUploader,_FileUploaderDropContainer,FileUploaderDropContainer,0,komponenta,False,
+Carbon,components/FileUploader/FileUploader.stories.js,Components/FileUploader,DragAndDropUploadContainerExampleApplication,,0,komponenta,False,
+Carbon,components/FileUploader/FileUploader.stories.js,Components/FileUploader,DragAndDropUploadSingleContainerExampleApplication,,0,komponenta,False,
+Carbon,components/FileUploader/FileUploader.stories.js,Components/FileUploader,Skeleton,FileUploaderSkeleton,0,komponenta,True,rule
+Carbon,components/FileUploader/FileUploader.stories.js,Components/FileUploader,Default,FileUploader,1,komponenta,False,
+Carbon,components/FluidComboBox/FluidComboBox.stories.js,Components/Fluid Components/FluidComboBox,Default,FluidComboBox,0,komponenta,False,
+Carbon,components/FluidComboBox/FluidComboBox.stories.js,Components/Fluid Components/FluidComboBox,Condensed,FluidComboBox,0,komponenta,False,
+Carbon,components/FluidComboBox/FluidComboBox.stories.js,Components/Fluid Components/FluidComboBox,withAILabel,AILabel AILabelActions AILabelContent Button FluidComboBox FolderOpen Folders IconButton View,0,komponenta,True,rule
+Carbon,components/FluidComboBox/FluidComboBox.stories.js,Components/Fluid Components/FluidComboBox,Skeleton,FluidComboBoxSkeleton,0,komponenta,True,rule
+Carbon,components/FluidDatePicker/FluidDatePicker.stories.js,Components/Fluid Components/FluidDatePicker,Simple,FluidDatePicker FluidDatePickerInput LabelToggletip,0,komponenta,False,
+Carbon,components/FluidDatePicker/FluidDatePicker.stories.js,Components/Fluid Components/FluidDatePicker,Single,FluidDatePicker FluidDatePickerInput LabelToggletip,0,komponenta,False,
+Carbon,components/FluidDatePicker/FluidDatePicker.stories.js,Components/Fluid Components/FluidDatePicker,RangeWithCalendar,FluidDatePicker FluidDatePickerInput LabelToggletip,0,komponenta,False,
+Carbon,components/FluidDatePicker/FluidDatePicker.stories.js,Components/Fluid Components/FluidDatePicker,Skeleton,FluidDatePickerSkeleton,0,komponenta,True,rule
+Carbon,components/FluidDropdown/FluidDropdown.stories.js,Components/Fluid Components/FluidDropdown,Default,FluidDropdown,0,komponenta,False,
+Carbon,components/FluidDropdown/FluidDropdown.stories.js,Components/Fluid Components/FluidDropdown,Condensed,FluidDropdown,0,komponenta,False,
+Carbon,components/FluidDropdown/FluidDropdown.stories.js,Components/Fluid Components/FluidDropdown,withAILabel,AILabel AILabelActions AILabelContent Button FluidDropdown FolderOpen Folders IconButton View,0,komponenta,True,rule
+Carbon,components/FluidDropdown/FluidDropdown.stories.js,Components/Fluid Components/FluidDropdown,Skeleton,FluidDropdownSkeleton,0,komponenta,True,rule
+Carbon,components/FluidForm/FluidForm.stories.js,Components/Fluid Components/FluidForm,Default,AILabel AILabelActions AILabelContent Button Checkbox ComposedModal FileUploader FluidComboBox FluidComboBoxSkeleton FluidDatePicker FluidDatePickerInput FluidDatePickerSkeleton FluidDropdown FluidDropdownSkeleton FluidFilterableMultiSelect FluidForm FluidMultiSelect FluidMultiSelectSkeleton FluidNumberInput FluidNumberInputSkeleton FluidPasswordInput FluidSearch FluidSearchSkeleton FluidSelect FluidSelectSkeleton FluidTextArea FluidTextAreaSkeleton FluidTextInput FluidTextInputSkeleton FolderOpen Folders FormGroup IconButton ModalBody ModalFooter ModalHeader RadioButton RadioButtonGroup SelectItem View,4,forma,True, external
+Carbon,components/FluidMultiSelect/FluidMultiSelect.stories.js,Components/Fluid Components/FluidMultiSelect,Default,FluidMultiSelect,0,komponenta,False,
+Carbon,components/FluidMultiSelect/FluidMultiSelect.stories.js,Components/Fluid Components/FluidMultiSelect,Filterable,FluidMultiSelect,0,komponenta,False,
+Carbon,components/FluidMultiSelect/FluidMultiSelect.stories.js,Components/Fluid Components/FluidMultiSelect,_FilterableWithLayer,FluidMultiSelect WithLayer,0,komponenta,True,rule
+Carbon,components/FluidMultiSelect/FluidMultiSelect.stories.js,Components/Fluid Components/FluidMultiSelect,Condensed,FluidMultiSelect,0,komponenta,False,
+Carbon,components/FluidMultiSelect/FluidMultiSelect.stories.js,Components/Fluid Components/FluidMultiSelect,withAILabel,AILabel AILabelActions AILabelContent Button FluidMultiSelect FolderOpen Folders IconButton View,0,komponenta,True,rule
+Carbon,components/FluidMultiSelect/FluidMultiSelect.stories.js,Components/Fluid Components/FluidMultiSelect,Skeleton,FluidMultiSelectSkeleton,0,komponenta,True,rule
+Carbon,components/FluidNumberInput/FluidNumberInput.stories.js,Components/Fluid Components/FluidNumberInput,Default,FluidNumberInput Information Toggletip ToggletipButton ToggletipContent,0,komponenta,False,
+Carbon,components/FluidNumberInput/FluidNumberInput.stories.js,Components/Fluid Components/FluidNumberInput,Skeleton,FluidNumberInputSkeleton,0,komponenta,True,rule
+Carbon,components/FluidSearch/FluidSearch.stories.js,Components/Fluid Components/FluidSearch,Skeleton,FluidSearchSkeleton,0,komponenta,True,rule
+Carbon,components/FluidSearch/FluidSearch.stories.js,Components/Fluid Components/FluidSearch,Default,FluidSearch,0,komponenta,False,
+Carbon,components/FluidSelect/FluidSelect.stories.js,Components/Fluid Components/FluidSelect,Default,FluidSelect Information SelectItem Toggletip ToggletipButton ToggletipContent,0,komponenta,False,
+Carbon,components/FluidSelect/FluidSelect.stories.js,Components/Fluid Components/FluidSelect,withAILabel,AILabel AILabelActions AILabelContent Button FluidSelect FolderOpen Folders IconButton SelectItem View,0,komponenta,True,rule
+Carbon,components/FluidSelect/FluidSelect.stories.js,Components/Fluid Components/FluidSelect,Skeleton,FluidSelectSkeleton,0,komponenta,True,rule
+Carbon,components/FluidTextArea/FluidTextArea.stories.js,Components/Fluid Components/FluidTextArea,Default,FluidTextArea,0,komponenta,False,
+Carbon,components/FluidTextArea/FluidTextArea.stories.js,Components/Fluid Components/FluidTextArea,DefaultWithLayers,FluidTextArea WithLayer,0,komponenta,True,rule
+Carbon,components/FluidTextArea/FluidTextArea.stories.js,Components/Fluid Components/FluidTextArea,DefaultWithToggletip,FluidTextArea Information Toggletip ToggletipButton ToggletipContent,0,komponenta,False,
+Carbon,components/FluidTextArea/FluidTextArea.stories.js,Components/Fluid Components/FluidTextArea,Skeleton,FluidTextAreaSkeleton,0,komponenta,True,rule
+Carbon,components/FluidTextInput/FluidPasswordInput.stories.js,Components/Fluid Components/FluidPasswordInput,Default,FluidPasswordInput,0,komponenta,False,
+Carbon,components/FluidTextInput/FluidTextInput.stories.js,Components/Fluid Components/FluidTextInput,Default,FluidTextInput,0,komponenta,False,
+Carbon,components/FluidTextInput/FluidTextInput.stories.js,Components/Fluid Components/FluidTextInput,DefaultWithToggletip,FluidTextInput Information Toggletip ToggletipButton ToggletipContent,0,komponenta,False,
+Carbon,components/FluidTextInput/FluidTextInput.stories.js,Components/Fluid Components/FluidTextInput,Skeleton,FluidTextInputSkeleton,0,komponenta,True,rule
+Carbon,components/FluidTimePicker/FluidTimePicker.stories.js,Components/Fluid Components/FluidTimePicker,Skeleton,FluidTimePickerSkeleton,0,komponenta,True,rule
+Carbon,components/FluidTimePicker/FluidTimePicker.stories.js,Components/Fluid Components/FluidTimePicker,Default,ClockToggletip FluidTimePicker FluidTimePickerSelect Information SelectItem Toggletip ToggletipButton ToggletipContent,0,komponenta,False,
+Carbon,components/Form/Form.stories.js,Components/Form,Default,FormDemo,0,komponenta,False,
+Carbon,components/Form/Form.stories.js,Components/Form,withAILabel,FormDemo,0,komponenta,True,rule
+Carbon,components/FormGroup/FormGroup.stories.js,Components/FormGroup,Default,Checkbox FormGroup,1,forma,False,
+Carbon,components/FormLabel/FormLabel.stories.js,Components/FormLabel,Default,FormLabel,0,komponenta,False,
+Carbon,components/FormLabel/FormLabel.stories.js,Components/FormLabel,WithToggletip,ActionableNotification FormLabel Information Toggletip ToggletipButton ToggletipContent,0,komponenta,True, external
+Carbon,components/FullPageError/FullPageError.stories.js,Components/FullPageError,Default,,0,komponenta,False,
+Carbon,components/FullPageError/FullPageError.stories.js,Components/FullPageError,Error403,,0,komponenta,False,
+Carbon,components/FullPageError/FullPageError.stories.js,Components/FullPageError,Error404,,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,AutoColumns,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,ResponsiveGrid,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,Offset,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,Condensed,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,CondensedColumns,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,Narrow,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,NarrowColumns,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,FullWidth,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,MixedGutterModes,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,Default,DemoContent,0,komponenta,False,
+Carbon,components/Grid/FlexGrid.stories.js,Elements/FlexGrid,WithRowGap,DemoContent,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,Default,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,WithRowGap,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,Narrow,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,Condensed,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,FullWidth,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,Responsive,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,Subgrid,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,SubgridWithRowGap,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,MixedGutterModes,ColumnHang,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,GridStartEnd,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,Offset,,0,komponenta,False,
+Carbon,components/Grid/Grid.stories.js,Elements/Grid,WithGridSettings,GridSettings,0,komponenta,False,
+Carbon,components/Guidebanner/Guidebanner.stories.js,Preview/Onboarding/preview__Guidebanner,Default,DefaultButtonLarge DefaultButtonSmall DefaultLink Guidebanner GuidebannerElement,0,komponenta,False,
+Carbon,components/Guidebanner/Guidebanner.stories.js,Preview/Onboarding/preview__Guidebanner,Collapsible,DefaultButtonLarge DefaultLink Guidebanner GuidebannerElement,0,komponenta,False,
+Carbon,components/Guidebanner/Guidebanner.stories.js,Preview/Onboarding/preview__Guidebanner,ManyInsights,DefaultButtonLarge DefaultButtonSmall DefaultLink Guidebanner GuidebannerElement,0,komponenta,False,
+Carbon,components/Heading/Heading.stories.js,Components/Heading,Default,Heading,0,komponenta,False,
+Carbon,components/Heading/Heading.stories.js,Components/Heading,CustomLevel,Heading,0,komponenta,False,
+Carbon,components/HideAtBreakpoint/HideAtBreakpoint.stories.js,Helpers/HideAtBreakpoint,HideAtBreakpoint,,0,komponenta,False,
+Carbon,components/IconButton/IconButton.stories.js,Components/IconButton,Default,Edit IconButton,0,komponenta,True,rule
+Carbon,components/IconButton/IconButton.stories.js,Components/IconButton,withBadgeIndicator,IconButton Notification,0,komponenta,True,rule
+Carbon,components/IconIndicator/IconIndicator.stories.js,Preview/StatusIndicators/preview__IconIndicator,Default,IconIndicator,0,komponenta,True,rule
+Carbon,components/IconIndicator/IconIndicator.stories.js,Preview/StatusIndicators/preview__IconIndicator,DefaultWithSize20,IconIndicator,0,komponenta,True,rule
+Carbon,components/Icons/Icons.stories.js,Elements/Icons,Default,Bee,0,komponenta,True,rule
+Carbon,components/Icons/Icons.stories.js,Elements/Icons,WithRelativeSize,Edit,0,komponenta,True,rule
+Carbon,components/IdPrefix/IdPrefix.stories.js,Components/IdPrefix,Default,ExampleComponent IdPrefix,0,komponenta,False,
+Carbon,components/InlineLoading/InlineLoading.stories.js,Components/InlineLoading,UxExample,Button ButtonSet InlineLoading MockSubmission,0,komponenta,False,
+Carbon,components/InlineLoading/InlineLoading.stories.js,Components/InlineLoading,Default,InlineLoading,0,komponenta,False,
+Carbon,components/InterstitialScreen/InterstitialScreen.stories.js,Components/InterstitialScreen,Modal,Button InterstitialScreen,0,komponenta,False,
+Carbon,components/InterstitialScreen/InterstitialScreen.stories.js,Components/InterstitialScreen,ModalWithMultipleSteps,Button InterstitialScreen,0,komponenta,False,
+Carbon,components/InterstitialScreen/InterstitialScreen.stories.js,Components/InterstitialScreen,WithCustomActionButtons,Button ButtonSet InterstitialScreen,0,komponenta,False,
+Carbon,components/InterstitialScreen/InterstitialScreen.stories.js,Components/InterstitialScreen,WithAsynchronousActionCallback,Button InterstitialScreen,0,komponenta,False,
+Carbon,components/InterstitialScreen/InterstitialScreen.stories.js,Components/InterstitialScreen,FullScreen,Button InterstitialScreen,0,komponenta,False,
+Carbon,components/InterstitialScreen/InterstitialScreen.stories.js,Components/InterstitialScreen,FullScreenWithMultipleSteps,Button InterstitialScreen,0,komponenta,False,
+Carbon,components/Layer/Layer.stories.js,Components/Layer,Default,TestComponent,0,komponenta,False,
+Carbon,components/Layer/Layer.stories.js,Components/Layer,withBackground,TestComponent,0,komponenta,False,
+Carbon,components/Layer/Layer.stories.js,Components/Layer,CustomLevel,TestComponent,0,komponenta,False,
+Carbon,components/Layer/Layer.stories.js,Components/Layer,UseLayer,ExampleComponent,0,komponenta,False,
+Carbon,components/Layout/Layout.stories.js,Preview/preview__Layout,Default,Demo Layout VStack,0,komponenta,False,
+Carbon,components/Link/Link.stories.js,Components/Link,Default,Link,0,komponenta,False,
+Carbon,components/Link/Link.stories.js,Components/Link,Inline,Link,0,komponenta,False,
+Carbon,components/Link/Link.stories.js,Components/Link,PairedWithIcon,ArrowRight Link,0,komponenta,True,rule
+Carbon,components/Loading/Loading.stories.js,Components/Loading,Default,Loading,0,komponenta,False,
+Carbon,components/Loading/Loading.stories.js,Components/Loading,OverlayLoading,Button Loading,0,komponenta,False,
+Carbon,components/Loading/Loading.stories.js,Components/Loading,OverlayLoadingBehindModal,Button Loading Modal,0,komponenta,False,
+Carbon,components/Menu/Menu.stories.js,Components/Menu,Default,Menu MenuItem MenuItemDivider MenuItemGroup MenuItemRadioGroup MenuItemSelectable,0,komponenta,False,
+Carbon,components/MenuButton/MenuButton.featureflag.stories.js,Components/MenuButton/Feature Flag,FloatingStyles,MenuButton MenuItem,0,komponenta,True,rule
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,Default,MenuButton MenuItem,0,komponenta,False,
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,ExperimentalAutoAlign,MenuButton MenuItem,0,komponenta,True,rule
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,WithDanger,MenuButton MenuItem MenuItemDivider,0,komponenta,False,
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,WithDividers,MenuButton MenuItem MenuItemDivider,0,komponenta,False,
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,WithIcons,MenuButton MenuItem,0,komponenta,True,rule
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,WithNestedMenu,MenuButton MenuItem MenuItemDivider,0,komponenta,False,
+Carbon,components/MenuButton/MenuButton.stories.js,Components/MenuButton,WithMenuAlignment,MenuButton MenuItem,0,komponenta,False,
+Carbon,components/Modal/Modal.featureflag.stories.js,Components/Modal/Feature Flags,EnableDialogElement,Annotation Button ClassPrefix Dropdown FeatureFlags LinkTo Modal MultiSelect Select SelectItem TextInput,4,forma,True,rule
+Carbon,components/Modal/Modal.featureflag.stories.js,Components/Modal/Feature Flags,EnableFocusWrapWithoutSentinels,Annotation Button ClassPrefix Dropdown FeatureFlags LinkTo Modal MultiSelect Select SelectItem TextInput,4,forma,True,rule
+Carbon,components/Modal/Modal.stories.js,Components/Modal,Default,Button Checkbox CheckboxGroup ComboBox Dropdown Modal MultiSelect Select SelectItem TextInput,7,forma,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,FullWidth,Button Modal StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper,0,komponenta,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,DangerModal,Button Modal,0,komponenta,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,WithScrollingContent,Button ComboBox Modal MultiSelect Select SelectItem TextInput,4,forma,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,WithStateManager,Button LauncherContent Modal ModalContent ModalStateManager Select SelectItem TextInput,2,forma,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,PassiveModal,Button Modal,0,komponenta,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,WithInlineLoading,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton Modal View,0,komponenta,False,
+Carbon,components/Modal/Modal.stories.js,Components/Modal,withAILabel,Button Modal Select SelectItem TextArea TextInput,3,forma,True,rule
+Carbon,components/Modal/ModalPresence.featureflag.stories.js,Components/Modal/Feature Flags,EnablePresence,Annotation Button ClassPrefix Dropdown FeatureFlags LinkTo Modal MultiSelect Select SelectItem TextInput,4,forma,True,rule
+Carbon,components/ModalWrapper/ ModalWrapper.stories.js,Deprecated/ModalWrapper,Default,ModalWrapper,0,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.featureflag.stories.js,Components/MultiSelect/Feature Flag,FloatingStyles,MultiSelect,1,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,Default,MultiSelect,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,WithInitialSelectedItems,MultiSelect,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,Filterable,FilterableMultiSelect,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,FilterableWithSelectAll,FilterableMultiSelect,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,FilterableWithCustomSearch,FilterableMultiSelect,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,WithLayerMultiSelect,MultiSelect WithLayer,1,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,_FilterableWithLayer,FilterableMultiSelect WithLayer,1,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,_Controlled,Button ButtonSet MultiSelect,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,SelectAll,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton MultiSelect View,1,komponenta,False,
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,withAILabel,MultiSelect,1,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,FilterableWithAILabel,FilterableMultiSelect,1,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,ExperimentalAutoAlign,MultiSelect,1,komponenta,True,rule
+Carbon,components/MultiSelect/MultiSelect.stories.js,Components/MultiSelect,SelectAllWithDynamicItems,Button MultiSelect,1,komponenta,False,
+Carbon,components/Notification/stories/ActionableNotification.featureflag.stories.js,Components/Notifications/Actionable/Feature Flag,FocusWrapWithoutSentinels,ActionableNotification,0,komponenta,True,rule
+Carbon,components/Notification/stories/ActionableNotification.stories.js,Components/Notifications/Actionable,Default,ActionableNotification,0,komponenta,False,
+Carbon,components/Notification/stories/ActionableNotification.stories.js,Components/Notifications/Actionable,Inline,,0,komponenta,False,
+Carbon,components/Notification/stories/Callout.stories.js,Components/Notifications/Callout,Default,Callout,0,komponenta,False,
+Carbon,components/Notification/stories/Callout.stories.js,Components/Notifications/Callout,WithInteractiveElements,Callout Link,0,komponenta,False,
+Carbon,components/Notification/stories/InlineNotification.stories.js,Components/Notifications/Inline,Default,InlineNotification,0,komponenta,False,
+Carbon,components/Notification/stories/StaticNotification.stories.js,Deprecated/preview__StaticNotification,Default,CodeSnippet StaticNotification,0,komponenta,True,rule
+Carbon,components/Notification/stories/ToastNotification.stories.js,Components/Notifications/Toast,Default,ToastNotification,0,komponenta,False,
+Carbon,components/NotificationsPanel/NotificationsPanel.stories.js,Components/NotificationsPanel,Default,Button Close Header HeaderGlobalAction HeaderGlobalBar HeaderName HeaderPanel Notification NotificationsPanel Switcher UnreadNotificationBell User,0,ekran,False,
+Carbon,components/NumberInput/NumberInput.stories.js,Components/NumberInput,Default,NumberInput,1,komponenta,False,
+Carbon,components/NumberInput/NumberInput.stories.js,Components/NumberInput,withAILabel,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton NumberInput View,1,komponenta,True,rule
+Carbon,components/NumberInput/NumberInput.stories.js,Components/NumberInput,WithTypeOfText,NumberInput,1,komponenta,False,
+Carbon,components/NumberInput/NumberInput.stories.js,Components/NumberInput,WithTypeOfTextControlled,NumberInput,1,komponenta,False,
+Carbon,components/NumberInput/NumberInput.stories.js,Components/NumberInput,WithTypeOfCustomValidation,NumberInput,1,komponenta,False,
+Carbon,components/NumberInput/NumberInput.stories.js,Components/NumberInput,Skeleton,NumberInputSkeleton,0,komponenta,True,rule
+Carbon,components/OptionsTile/OptionsTile.stories.js,Components/OptionsTile,Default,Dropdown OptionsTile,1,komponenta,False,
+Carbon,components/OptionsTile/OptionsTile.stories.js,Components/OptionsTile,Static,OptionsTile,0,komponenta,False,
+Carbon,components/OrderedList/OrderedList.stories.js,Components/OrderedList,Default,ListItem OrderedList,0,komponenta,False,
+Carbon,components/OrderedList/OrderedList.stories.js,Components/OrderedList,Nested,ListItem OrderedList,0,komponenta,False,
+Carbon,components/OrderedList/OrderedList.stories.js,Components/OrderedList,NativeListStyles,ListItem OrderedList,0,komponenta,False,
+Carbon,components/OverflowHandler/OverflowHandler.stories.js,Utilities/OverflowHandler,Default,OverflowInstance,0,komponenta,False,
+Carbon,components/OverflowMenu/OverflowMenu.featureflag.stories.js,Components/OverflowMenu/Feature Flag,AutoAlign,MenuItem MenuItemDivider OverflowMenu,0,komponenta,True,rule
+Carbon,components/OverflowMenu/OverflowMenu.featureflag.stories.js,Components/OverflowMenu/Feature Flag,Nested,FeatureFlags MenuItem OverflowMenu,0,komponenta,True,rule
+Carbon,components/OverflowMenu/OverflowMenu.featureflag.stories.js,Components/OverflowMenu/Feature Flag,WithMenuAlignment,MenuItem MenuItemDivider OverflowMenu,0,komponenta,True,rule
+Carbon,components/OverflowMenu/OverflowMenu.featureflag.stories.js,Components/OverflowMenu/Feature Flag,FloatingStyles,MenuItem MenuItemDivider OverflowMenu,0,komponenta,True,rule
+Carbon,components/OverflowMenu/OverflowMenu.featureflag.stories.js,Components/OverflowMenu/Feature Flag,Default,MenuItem MenuItemDivider OverflowMenu,0,komponenta,True,rule
+Carbon,components/OverflowMenu/OverflowMenu.stories.js,Components/OverflowMenu,RenderCustomIcon,MenuItem OverflowMenu OverflowMenuItem,0,komponenta,True,rule
+Carbon,components/OverflowMenu/OverflowMenu.stories.js,Components/OverflowMenu,Default,OverflowMenu OverflowMenuItem,0,komponenta,False,
+Carbon,components/OverflowMenuV2/OverflowMenuv2.stories.js,Preview/preview__OverflowMenuV2,_OverflowMenuV2,LinkTo MenuItem MenuItemDivider OverflowMenuV2 WithDeprecationNotice,0,komponenta,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,Default,BreadcrumbItem OverflowMenu OverflowMenuItem PageHeader Tab TabList TabPanel TabPanels Tabs,0,ekran,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,ContentWithIcon,BreadcrumbItem OverflowMenu OverflowMenuItem PageHeader,0,komponenta,True,rule
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,ContentWithContextualActions,BreadcrumbItem OverflowMenu OverflowMenuItem PageHeader Tag,0,komponenta,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,ContentWithHeroImage,BreadcrumbItem OverflowMenu OverflowMenuItem PageHeader,0,komponenta,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,ContentWithContextualActionsAndPageActions,BreadcrumbItem Header HeaderContainer HeaderName OperationalTag OverflowMenu OverflowMenuItem PageHeader Tag,0,ekran,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,TabBarWithTabsAndTags,BreadcrumbItem OperationalTag OverflowMenu OverflowMenuItem PageHeader Tab TabList TabPanel TabPanels Tabs TruncatedText,0,ekran,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,Compact,BreadcrumbItem OperationalTag OverflowMenu OverflowMenuItem PageHeader Tab TabList TabPanel TabPanels Tabs TruncatedText,0,ekran,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,CustomRenderWithCallbacks,BreadcrumbItem OverflowMenu OverflowMenuItem PageHeader Tab TabList TabPanel TabPanels Tabs,0,ekran,False,
+Carbon,components/PageHeader/PageHeader.stories.js,Components/PageHeader,WithDisabledStickyTabBar,BreadcrumbItem OverflowMenu OverflowMenuItem PageHeader Tab TabList TabPanel TabPanels Tabs,0,ekran,False,
+Carbon,components/PageHeaderDeprecated/PageHeader.stories.js,Deprecated/preview__PageHeader,Default,,0,komponenta,True,rule external
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,Default,Pagination,0,komponenta,False,
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,TooltipHover,,0,komponenta,False,
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,MultiplePaginationComponents,Pagination,0,komponenta,False,
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,PaginationWithCustomPageSizesLabel,Pagination,0,komponenta,False,
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,PaginationUnknownPages,Pagination,0,komponenta,False,
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,WithoutPageSizes,Pagination Select,1,komponenta,False,
+Carbon,components/Pagination/Pagination.stories.js,Components/Pagination,WithRenderPageSelect,NumberInput Pagination,1,komponenta,False,
+Carbon,components/PaginationNav/PaginationNav.stories.js,Components/PaginationNav,Default,PaginationNav,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexMono,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSansArabic,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSansDevanagari,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSansHebrew,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSansThaiLooped,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSansThai,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSans,,0,komponenta,False,
+Carbon,components/Plex/Plex.stories.js,Elements/IBM Plex,IBMPlexSerif,,0,komponenta,False,
+Carbon,components/Popover/Popover.featureflag.stories.js,Components/Popover/Feature Flag,FloatingStyles,CheckboxIcon Popover PopoverContent,0,komponenta,True,rule
+Carbon,components/Popover/Popover.stories.js,Components/Popover,Default,CheckboxIcon Popover PopoverContent,0,komponenta,False,
+Carbon,components/Popover/Popover.stories.js,Components/Popover,TabTip,Checkbox Popover PopoverContent RadioButton RadioButtonGroup Settings,3,forma,False,
+Carbon,components/Popover/Popover.stories.js,Components/Popover,ExperimentalAutoAlign,CheckboxIcon Popover PopoverContent,0,komponenta,True,rule
+Carbon,components/Popover/Popover.stories.js,Components/Popover,ExperimentalAutoAlignBoundary,CheckboxIcon Popover PopoverContent,0,komponenta,True,rule
+Carbon,components/Popover/Popover.stories.js,Components/Popover,TabTipExperimentalAutoAlign,CheckboxIcon Popover PopoverContent,0,komponenta,True,rule
+Carbon,components/ProgressBar/ProgressBar.stories.js,Components/ProgressBar,Default,ProgressBar,0,komponenta,False,
+Carbon,components/ProgressBar/ProgressBar.stories.js,Components/ProgressBar,Indeterminate,ProgressBar,0,komponenta,False,
+Carbon,components/ProgressBar/ProgressBar.stories.js,Components/ProgressBar,Determinate,ProgressBar,0,komponenta,False,
+Carbon,components/ProgressBar/ProgressBar.stories.js,Components/ProgressBar,_WithLayer,ProgressBar WithLayer,0,komponenta,True,rule
+Carbon,components/ProgressIndicator/ProgressIndicator.stories.js,Components/ProgressIndicator,Interactive,ProgressIndicator ProgressStep,0,komponenta,False,
+Carbon,components/ProgressIndicator/ProgressIndicator.stories.js,Components/ProgressIndicator,Skeleton,ProgressIndicatorSkeleton,0,komponenta,True,rule
+Carbon,components/ProgressIndicator/ProgressIndicator.stories.js,Components/ProgressIndicator,Default,ProgressIndicator ProgressStep,0,komponenta,False,
+Carbon,components/RadioButton/RadioButton.stories.js,Components/RadioButton,Vertical,RadioButton RadioButtonGroup,2,forma,False,
+Carbon,components/RadioButton/RadioButton.stories.js,Components/RadioButton,Skeleton,RadioButtonSkeleton,0,komponenta,True,rule
+Carbon,components/RadioButton/RadioButton.stories.js,Components/RadioButton,withAILabel,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton RadioButton RadioButtonGroup View,2,forma,True,rule
+Carbon,components/RadioButton/RadioButton.stories.js,Components/RadioButton,Default,RadioButton RadioButtonGroup,2,forma,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,SinglePanelNoBoundaries,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,SinglePanelBounded,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,SinglePanelOverlay,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,TwoPanelsHorizontal,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,TwoPanelsVertical,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,FourPanels,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,TwoPanelsVerticalGrid,Resizer,0,komponenta,False,
+Carbon,components/Resizer/Resizer.stories.js,Utilities/Resizer,WithCustomHandles,DragVertical Resizer,0,komponenta,False,
+Carbon,components/ScrollGradient/ScrollGradient.stories.js,Utilities/ScrollGradient,Default,ScrollGradient,0,komponenta,False,
+Carbon,components/ScrollGradient/ScrollGradient.stories.js,Utilities/ScrollGradient,WithXAndYAxis,ScrollGradient,0,komponenta,False,
+Carbon,components/Search/Search.stories.js,Components/Search,Expandable,ExpandableSearch,0,komponenta,False,
+Carbon,components/Search/Search.stories.js,Components/Search,_WithLayer,Search WithLayer,1,komponenta,True,rule
+Carbon,components/Search/Search.stories.js,Components/Search,ExpandableWithLayer,ExpandableSearch WithLayer,0,komponenta,True,rule
+Carbon,components/Search/Search.stories.js,Components/Search,Default,Search,1,komponenta,False,
+Carbon,components/Search/Search.stories.js,Components/Search,Skeleton,SearchSkeleton,0,komponenta,True,rule
+Carbon,components/Select/Select.stories.js,Components/Select,Inline,Select,1,komponenta,False,
+Carbon,components/Select/Select.stories.js,Components/Select,Skeleton,SelectSkeleton,0,komponenta,True,rule
+Carbon,components/Select/Select.stories.js,Components/Select,_WithLayer,Select WithLayer,1,komponenta,True,rule
+Carbon,components/Select/Select.stories.js,Components/Select,withAILabel,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton Select View,1,komponenta,True,rule
+Carbon,components/Select/Select.stories.js,Components/Select,Default,Select,1,komponenta,False,
+Carbon,components/ShapeIndicator/ShapeIndicator.stories.js,Preview/StatusIndicators/preview__ShapeIndicator,Default,ShapeIndicator,0,komponenta,False,
+Carbon,components/ShapeIndicator/ShapeIndicator.stories.js,Preview/StatusIndicators/preview__ShapeIndicator,DefaultWithTextSize14,ShapeIndicator,0,komponenta,False,
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",SlideOver,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",SlideIn,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",WithActionToolbar,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",PanelWithSecondStep,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",WithAILabel,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",SpecifyElementToHaveInitialFocus,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",WithStaticTitle,,0,komponenta,True,rule
+Carbon,components/SidePanel/SidePanel.stories.js,"Incident management for your application, testing a very long title to see how this behaves with a longer title",WithoutTitle,,0,komponenta,True,rule
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,Default,Button ChildrenContent SidePanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithoutTitle,Button ChildrenContent SidePanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,StaticTitle,Button ChildrenContent SidePanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithIconHeader,Button ChildrenContent Information ProgressBar SidePanel,0,komponenta,True,rule
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithTitleMedia,Button ChildrenContent Cloud SidePanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithNavBar,ArrowLeft Button ChildrenContent HTMLButtonElement IconButton SidePanel Tab TabList Tabs,0,ekran,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithMultiStepNavigation,MultiStepPanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithAILabel,Button ChildrenContent Icon IconButton SidePanel,0,komponenta,True,rule
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithHeaderActions,Button ChildrenContent SidePanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithHeaderActionsAndAILabel,Button ChildrenContent SidePanel,0,komponenta,True,rule
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,WithToolbarActions,Button ChildrenContent SidePanel,0,komponenta,False,
+Carbon,components/SidePanel/next/SidePanel.stories.tsx,Preview/preview__SidePanel,SlideInVariant,Button ChildrenContent SidePanel,0,komponenta,False,
+Carbon,components/SkeletonIcon/SkeletonIcon.stories.js,Components/Skeleton/SkeletonIcon,Default,SkeletonIcon,0,komponenta,True,rule
+Carbon,components/SkeletonPlaceholder/SkeletonPlaceholder.stories.js,Components/Skeleton/SkeletonPlaceholder,Default,SkeletonPlaceholder,0,komponenta,True,rule
+Carbon,components/SkeletonText/SkeletonText.stories.js,Components/Skeleton/SkeletonText,Default,SkeletonText,0,komponenta,True,rule
+Carbon,components/Slider/Slider.stories.js,Components/Slider,Default,Slider,1,komponenta,False,
+Carbon,components/Slider/Slider.stories.js,Components/Slider,SliderWithHiddenInputs,Slider,1,komponenta,False,
+Carbon,components/Slider/Slider.stories.js,Components/Slider,SliderWithCustomValueLabel,Slider,1,komponenta,False,
+Carbon,components/Slider/Slider.stories.js,Components/Slider,ControlledSlider,Slider,1,komponenta,False,
+Carbon,components/Slider/Slider.stories.js,Components/Slider,_WithLayer,Slider WithLayer,1,komponenta,True,rule
+Carbon,components/Slider/Slider.stories.js,Components/Slider,ControlledSliderWithLayer,Slider WithLayer,1,komponenta,True,rule
+Carbon,components/Slider/Slider.stories.js,Components/Slider,TwoHandleSlider,Slider,1,komponenta,False,
+Carbon,components/Slider/Slider.stories.js,Components/Slider,TwoHandleSliderWithHiddenInputs,Slider,1,komponenta,False,
+Carbon,components/Slider/Slider.stories.js,Components/Slider,Skeleton,SliderSkeleton,0,komponenta,True,rule
+Carbon,components/Slider/Slider.stories.js,Components/Slider,TwoHandleSkeleton,SliderSkeleton,0,komponenta,True,rule
+Carbon,components/Stack/Stack.stories.js,Layout/Stack,Horizontal,,0,komponenta,False,
+Carbon,components/Stack/Stack.stories.js,Layout/Stack,Default,,0,komponenta,False,
+Carbon,components/StructuredList/StructuredList.featureflag.stories.js,Components/StructuredList/Feature Flag,Selection,StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper,0,komponenta,True,rule
+Carbon,components/StructuredList/StructuredList.featureflag.stories.js,Components/StructuredList/Feature Flag,WithBackgroundLayer,StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper WithLayer,0,komponenta,True,rule
+Carbon,components/StructuredList/StructuredList.stories.js,Components/StructuredList,Default,CheckmarkFilled StructuredListBody StructuredListCell StructuredListHead StructuredListInput StructuredListRow StructuredListWrapper,0,komponenta,False,
+Carbon,components/StructuredList/StructuredList.stories.js,Components/StructuredList,Selection,StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper,0,komponenta,False,
+Carbon,components/StructuredList/StructuredList.stories.js,Components/StructuredList,InitialSelection,StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper,0,komponenta,False,
+Carbon,components/StructuredList/StructuredList.stories.js,Components/StructuredList,WithBackgroundLayer,StructuredListBody StructuredListCell StructuredListHead StructuredListRow StructuredListWrapper WithLayer,0,komponenta,False,
+Carbon,components/StructuredList/StructuredList.stories.js,Components/StructuredList,Skeleton,StructuredListSkeleton,0,komponenta,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Default,Tab TabList TabPanel TabPanels Tabs,0,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Dismissable,Button Tab TabList TabPanel TabPanels Tabs,0,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,DismissableContained,Button Tab TabList TabPanel TabPanels Tabs,0,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,DismissableWithIcons,Button Tab TabList TabPanel TabPanels Tabs,0,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,WithIcons,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Manual,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Icon20Only,Activity Chat IbmWatsonDiscovery IconTab Notification TabList TabPanel TabPanels Tabs,0,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,IconOnly,Activity Chat IbmWatsonDiscovery IconTab Notification TabList TabPanel TabPanels Tabs,0,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Contained,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,ContainedWithIcons,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,ContainedWithSecondaryLabels,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,ContainedWithSecondaryLabelsAndIcons,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,ContainedFullWidth,Button Checkbox Tab TabList TabPanel TabPanels Tabs TextInput,2,ekran,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Vertical,Button Checkbox RadioButton RadioButtonGroup Tab TabListVertical TabPanel TabPanels TabsVertical TextInput,4,forma,False,
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Skeleton,TabsSkeleton,0,komponenta,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,Icon20OnlyVisualSnapshots,Activity Chat IbmWatsonDiscovery IconTab Notification TabList TabPanel TabPanels Tabs,0,ekran,True,rule
+Carbon,components/Tabs/Tabs.stories.js,Components/Tabs,IconOnlyVisualSnapshots,Activity Chat IbmWatsonDiscovery IconTab Notification TabList TabPanel TabPanels Tabs,0,ekran,True,rule
+Carbon,components/Tag/InteractiveTag.stories.js,Components/Tag,Selectable,SelectableTag,0,komponenta,False,
+Carbon,components/Tag/InteractiveTag.stories.js,Components/Tag,Operational,OperationalTag Popover PopoverContent Tag,0,komponenta,False,
+Carbon,components/Tag/InteractiveTag.stories.js,Components/Tag,Dismissible,Button DismissibleTag,0,komponenta,False,
+Carbon,components/Tag/Tag.stories.js,Components/Tag,ReadOnly,Tag,0,komponenta,False,
+Carbon,components/Tag/Tag.stories.js,Components/Tag,Skeleton,TagSkeleton,0,komponenta,True,rule
+Carbon,components/Tag/Tag.stories.js,Components/Tag,withAILabel,AILabel AILabelActions AILabelContent Button DismissibleTag FolderOpen Folders IconButton Tag View,0,komponenta,True,rule
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,TagsWithOverflowCount,,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,TagsWithTruncation,,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,TagsWithOverflowModal,,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,MultilineTags,,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,UserAvatarsWithOverflowCount,,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,UserAvatarsWithOverflowModal,,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,CustomComponentsWithOverflowModal,TagOverflow,0,komponenta,False,
+Carbon,components/TagOverflow/TagOverflow.stories.js,Components/TagOverflow,InteractiveTags,,0,komponenta,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,Default,Bee Button Form FormGroup Information NumberInput RightPanelClose Tearsheet TextInput TruncatedText,2,forma,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,WithInfluencer,Button Form FormGroup NumberInput ProgressIndicator ProgressStep RightPanelClose Tearsheet TextInput,2,forma,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,WithTabs,Button RightPanelClose Tab TabList TabPanel TabPanels Tabs Tearsheet,0,ekran,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,narrowTearsheet,Button Form FormGroup NumberInput ProgressIndicator ProgressStep RightPanelClose Tabs Tearsheet TextInput,2,ekran,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,StackingTearsheet,BottomPanelOpenFilled Button Form FormGroup NumberInput StackProvider Tearsheet TextInput,2,forma,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,stackingWithDifferentSizes,,0,komponenta,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,stackingNarrowTearsheets,,0,komponenta,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,WithCustomFooterActions,Bee Button ButtonSet Form FormGroup NumberInput RightPanelClose Tearsheet TextInput,2,forma,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,withSteps,Button TearsheetWithSteps,0,komponenta,False,
+Carbon,components/Tearsheet/Tearsheet.stories.js,Title of the tearsheet,withStepsAndHorizontalProgressIndicator,Button TearsheetWithSteps,0,komponenta,False,
+Carbon,components/Text/Text.stories.js,Preview/preview_Text,Default,Text,0,komponenta,False,
+Carbon,components/Text/Text.stories.js,Preview/preview_Text,LayoutAndText,LayoutDirection Text,0,komponenta,False,
+Carbon,components/Text/Text.stories.js,Preview/preview_Text,SetTextDirection,RadioButton RadioButtonGroup TextDirection,2,forma,False,
+Carbon,components/Text/Text.stories.js,Preview/preview_Text,UsageExamples,Button ContentSwitcher Dropdown Heading Switch Text,1,komponenta,False,
+Carbon,components/TextArea/TextArea.stories.js,Components/TextArea,Default,TextArea,1,komponenta,False,
+Carbon,components/TextArea/TextArea.stories.js,Components/TextArea,_WithLayer,TextArea WithLayer,1,komponenta,True,rule
+Carbon,components/TextArea/TextArea.stories.js,Components/TextArea,withAILabel,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton TextArea View,1,komponenta,True,rule
+Carbon,components/TextArea/TextArea.stories.js,Components/TextArea,Skeleton,TextAreaSkeleton,0,komponenta,True,rule
+Carbon,components/TextInput/PasswordInput.stories.js,Components/PasswordInput,Default,PasswordInput,1,komponenta,False,
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,Default,TextInput,1,komponenta,False,
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,Inline,TextInput,1,komponenta,False,
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,ReadOnly,TextInput,1,komponenta,False,
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,_WithLayer,TextInput WithLayer,1,komponenta,True,rule
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,withAILabel,AILabel AILabelActions AILabelContent Button FolderOpen Folders IconButton TextInput View,1,komponenta,True,rule
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,Skeleton,TextInputSkeleton,0,komponenta,True,rule
+Carbon,components/TextInput/TextInput.stories.js,Components/TextInput,TestInvalidTextNoOverlap,TextInput,1,komponenta,True,rule
+Carbon,components/Theme/Theme.stories.js,Components/Theme,Default,,0,komponenta,False,
+Carbon,components/Theme/Theme.stories.js,Components/Theme,UseTheme,ThemeText,0,komponenta,False,
+Carbon,components/Theme/Theme.stories.js,Components/Theme,UsePrefersDarkScheme,ThemeText,0,komponenta,False,
+Carbon,components/Theme/Theme.stories.js,Components/Theme,_WithLayer,VStack WithLayer,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,Clickable,ClickableTile,0,komponenta,True,rule external
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,ClickableWithLayer,ClickableTile WithLayer,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,Selectable,SelectableTile,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,MultiSelect,SelectableTile,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,Radio,RadioTile TileGroup,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,RadioWithLayer,RadioTile TileGroup WithLayer,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,Expandable,ExpandableTile TileAboveTheFoldContent TileBelowTheFoldContent,0,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,ExpandableWithInteractive,Button ExpandableTile TextInput TileAboveTheFoldContent TileBelowTheFoldContent,1,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,ExpandableWithLayer,AILabel AILabelActions AILabelContent Button ExpandableTile FolderOpen Folders IconButton TextInput TileAboveTheFoldContent TileBelowTheFoldContent View WithLayer,1,komponenta,True,rule
+Carbon,components/Tile/Tile.featureflag.stories.js,Components/Tile/Feature Flag,_WithAILabel,RadioTile TileGroup,0,komponenta,True,rule
+Carbon,components/Tile/Tile.stories.js,Selectable tile,Default,Link Tile,0,komponenta,True, external
+Carbon,components/Tile/Tile.stories.js,Selectable tile,DefaultWithLayer,Link Tile WithLayer,0,komponenta,True,rule external
+Carbon,components/Tile/Tile.stories.js,Selectable tile,Clickable,ClickableTile,0,komponenta,False,
+Carbon,components/Tile/Tile.stories.js,Selectable tile,ClickableWithCustomIcon,ClickableTile,0,komponenta,True,rule
+Carbon,components/Tile/Tile.stories.js,Selectable tile,ClickableWithLayer,ClickableTile WithLayer,0,komponenta,True,rule
+Carbon,components/Tile/Tile.stories.js,Selectable tile,Selectable,SelectableTile,0,komponenta,False,
+Carbon,components/Tile/Tile.stories.js,Selectable tile,MultiSelect,SelectableTile,0,komponenta,False,
+Carbon,components/Tile/Tile.stories.js,Selectable tile,Radio,RadioTile TileGroup,0,komponenta,False,
+Carbon,components/Tile/Tile.stories.js,Selectable tile,RadioWithLayer,RadioTile TileGroup WithLayer,0,komponenta,True,rule
+Carbon,components/Tile/Tile.stories.js,Selectable tile,Expandable,ExpandableTile TileAboveTheFoldContent TileBelowTheFoldContent,0,komponenta,False,
+Carbon,components/Tile/Tile.stories.js,Selectable tile,ExpandableWithInteractive,Button ExpandableTile TextInput TileAboveTheFoldContent TileBelowTheFoldContent,1,komponenta,False,
+Carbon,components/Tile/Tile.stories.js,Selectable tile,ExpandableWithLayer,AILabel AILabelActions AILabelContent Button ExpandableTile FolderOpen Folders IconButton TileAboveTheFoldContent TileBelowTheFoldContent View WithLayer,0,komponenta,True,rule
+Carbon,components/Tile/Tile.stories.js,Selectable tile,withAILabel,ClickableTile ExpandableTile RadioTile SelectableTile Tile TileAboveTheFoldContent TileBelowTheFoldContent TileGroup,0,komponenta,True,rule external
+Carbon,components/TimePicker/TimePicker.stories.js,Components/TimePicker,Default,SelectItem TimePicker TimePickerSelect,1,komponenta,False,
+Carbon,components/TimePicker/TimePicker.stories.js,Components/TimePicker,_WithLayer,SelectItem TimePicker TimePickerSelect WithLayer,1,komponenta,True,rule
+Carbon,components/Toggle/Toggle.featureflag.stories.js,Components/Toggle/Feature Flag,_Toggle,Toggle,1,komponenta,True,rule
+Carbon,components/Toggle/Toggle.stories.js,Components/Toggle,Default,Toggle,1,komponenta,False,
+Carbon,components/Toggle/Toggle.stories.js,Components/Toggle,SmallToggle,Toggle,1,komponenta,False,
+Carbon,components/Toggle/Toggle.stories.js,Components/Toggle,WithAccessibleLabels,Toggle VStack,1,komponenta,False,
+Carbon,components/Toggle/Toggle.stories.js,Components/Toggle,Skeleton,ToggleSkeleton,0,komponenta,True,rule
+Carbon,components/Toggletip/Toggletip.featureflag.stories.js,Components/Toggletip/Feature Flag,FloatingStyles,Button Information Link Toggletip ToggletipActions ToggletipButton ToggletipContent ToggletipLabel,0,komponenta,True,rule
+Carbon,components/Toggletip/Toggletip.stories.js,Components/Toggletip,Default,Button Information Link Toggletip ToggletipActions ToggletipButton ToggletipContent ToggletipLabel,0,komponenta,False,
+Carbon,components/Toggletip/Toggletip.stories.js,Components/Toggletip,ExperimentalAutoAlign,Button Information Link Toggletip ToggletipActions ToggletipButton ToggletipContent ToggletipLabel,0,komponenta,True,rule
+Carbon,components/Tooltip/DefinitionTooltip.stories.js,Components/DefinitionTooltip,Default,DefinitionTooltip,0,komponenta,False,
+Carbon,components/Tooltip/DefinitionTooltip.stories.js,Components/DefinitionTooltip,WithLargeText,DefinitionTooltip,0,komponenta,False,
+Carbon,components/Tooltip/Tooltip.featureflag.stories.js,Components/Tooltip/Feature Flag,FloatingStyles,OverflowMenuVertical Tooltip,0,komponenta,True,rule
+Carbon,components/Tooltip/Tooltip.stories.js,Components/Tooltip,Default,OverflowMenuVertical Tooltip,0,komponenta,False,
+Carbon,components/Tooltip/Tooltip.stories.js,Components/Tooltip,Alignment,Button Tooltip,0,komponenta,False,
+Carbon,components/Tooltip/Tooltip.stories.js,Components/Tooltip,ExperimentalAutoAlign,Button Tooltip,0,komponenta,True,rule
+Carbon,components/Tooltip/Tooltip.stories.js,Components/Tooltip,Duration,Button Tooltip,0,komponenta,False,
+Carbon,components/TreeView/TreeView.featureflag.stories.js,components/TreeView/Feature Flag,Default,Button TreeView VStack,0,komponenta,True,rule
+Carbon,components/TreeView/Treeview.stories.js,components/TreeView,Default,TreeNode TreeView,0,komponenta,False,
+Carbon,components/TreeView/Treeview.stories.js,components/TreeView,WithIcons,TreeNode TreeView,0,komponenta,True,rule
+Carbon,components/TreeView/Treeview.stories.js,components/TreeView,WithLinks,TreeViewWithLinks,0,komponenta,False,
+Carbon,components/TreeView/Treeview.stories.js,components/TreeView,WithControlledExpansion,Button TreeNode TreeView,0,komponenta,False,
+Carbon,components/TreeView/Treeview.stories.js,components/TreeView,WithComplexNesting,Nested TreeNode TreeView,0,komponenta,False,
+Carbon,components/TruncatedText/TruncatedText.stories.js,Utilities/TruncatedText,WithTooltip,TruncatedText,0,komponenta,False,
+Carbon,components/TruncatedText/TruncatedText.stories.js,Utilities/TruncatedText,WithExpand,TruncatedText,0,komponenta,False,
+Carbon,components/UIShell/UIShell.HeaderBase.stories.js,Components/UI Shell/Header,HeaderWNavigation,Header HeaderContainer HeaderMenu HeaderMenuButton HeaderMenuItem HeaderName HeaderNavigation HeaderSideNavItems SideNav SideNavItems SkipToContent StoryContent,0,ekran,False,
+Carbon,components/UIShell/UIShell.HeaderBase.stories.js,Components/UI Shell/Header,HeaderWNavigationAndActions,Header HeaderContainer HeaderGlobalAction HeaderGlobalBar HeaderMenu HeaderMenuButton HeaderMenuItem HeaderName HeaderNavigation HeaderSideNavItems Notification Search SideNav SideNavItems SkipToContent StoryContent SwitcherIcon,1,ekran,False,
+Carbon,components/UIShell/UIShell.HeaderBase.stories.js,Components/UI Shell/Header,HeaderWNavigationActionsAndSideNav,Header HeaderContainer HeaderGlobalAction HeaderGlobalBar HeaderMenu HeaderMenuButton HeaderMenuItem HeaderName HeaderNavigation HeaderSideNavItems Notification Search SideNav SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent SwitcherIcon,1,ekran,True, external
+Carbon,components/UIShell/UIShell.HeaderBase.stories.js,Components/UI Shell/Header,HeaderWSideNav,Header HeaderContainer HeaderMenuButton HeaderName SideNav SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent,0,ekran,True, external
+Carbon,components/UIShell/UIShell.HeaderBase.stories.js,Components/UI Shell/Header,HeaderWActionsAndRightPanel,Header HeaderGlobalAction HeaderGlobalBar HeaderName HeaderPanel Notification Search StoryContent SwitcherIcon,1,ekran,False,
+Carbon,components/UIShell/UIShell.HeaderBase.stories.js,Components/UI Shell/Header,HeaderWActionsAndSwitcher,Header HeaderContainer HeaderGlobalAction HeaderGlobalBar HeaderName HeaderPanel Notification Search StoryContent Switcher SwitcherDivider SwitcherIcon SwitcherItem,1,ekran,False,
+Carbon,components/UIShell/UIShell.SideNav.stories.js,Components/UI Shell/SideNav,FixedSideNav,Header HeaderName SideNav SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent,0,ekran,True, external
+Carbon,components/UIShell/UIShell.SideNav.stories.js,Components/UI Shell/SideNav,FixedSideNavWIcons,Header HeaderName SideNav SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent,0,ekran,True,rule external
+Carbon,components/UIShell/UIShell.SideNav.stories.js,Components/UI Shell/SideNav,FixedSideNavWDivider,Header HeaderName SideNav SideNavDivider SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent,0,ekran,True, external
+Carbon,components/UIShell/UIShell.SideNav.stories.js,Components/UI Shell/SideNav,FixedSideNavWMixedLinksAndButtons,Header HeaderName SideNav SideNavDivider SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent,0,ekran,True, external
+Carbon,components/UIShell/UIShell.SideNav.stories.js,Components/UI Shell/SideNav,SideNavRailWHeader,Header HeaderContainer HeaderGlobalAction HeaderGlobalBar HeaderMenu HeaderMenuButton HeaderMenuItem HeaderName HeaderNavigation HeaderSideNavItems Notification Search SideNav SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent SwitcherIcon,1,ekran,True, external
+Carbon,components/UIShell/UIShell.SideNav.stories.js,Components/UI Shell/SideNav,SideNavWLargeSideNavItems,Header HeaderName SideNav SideNavItems SideNavLink SideNavMenu SideNavMenuItem SkipToContent StoryContent,0,ekran,True, external
+Carbon,components/UnorderedList/UnorderedList.stories.js,Components/UnorderedList,Default,ListItem UnorderedList,0,komponenta,False,
+Carbon,components/UnorderedList/UnorderedList.stories.js,Components/UnorderedList,Nested,ListItem UnorderedList,0,komponenta,False,
+Carbon,components/UserAvatar/UserAvatar.stories.js,Components/UserAvatar,Default,,0,komponenta,False,
+Carbon,components/UserAvatar/UserAvatar.stories.js,Components/UserAvatar,WithImage,UserAvatar,0,komponenta,False,
+Carbon,examples/AboutModal/AboutModal.stories.js,Examples/About Modal,Standard,,0,ekran,False,
+Carbon,examples/AboutModal/AboutModal.stories.js,Examples/About Modal,WithAdditionalContent,,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,Default,MultiAddSelectDefault,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithHierarchy,MultiAddSelectWithHierarchyPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithModifiers,MultiAddSelectWithModifiers,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,NonHierarchicalWithPeekInsideItem,NonHierarchicalWithPeekInsideItemPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithHierarchyNoSelectAll,MultiAddSelectWithHierarchyNoSelectAllPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithModifiersAndBulkActions,MultiSelectWithBulkActionsPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithGlobalActions,MultiAddSelectWithGlobalActionsPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithColumnActions,MultiAddSelectWithColumnActionsPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithScroll,MultiSelectWithScrollPreview,0,ekran,False,
+Carbon,examples/AddSelect/MultiAddSelect/MultiAddSelect.stories.js,Examples/Add and select/MultiAddSelect,WithDataTable,MultiAddSelectWithDataTablePreview,0,ekran,False,
+Carbon,examples/AddSelect/SingleAddSelect/SingleAddSelect.stories.js,Examples/Add and select/SingleAddSelect,Default,SingleAddSelectDefaultPreview,0,ekran,False,
+Carbon,examples/AddSelect/SingleAddSelect/SingleAddSelect.stories.js,Examples/Add and select/SingleAddSelect,WithHierarchy,SingleAddSelectWithHierarchyPreview,0,ekran,False,
+Carbon,examples/AddSelect/SingleAddSelect/SingleAddSelect.stories.js,Examples/Add and select/SingleAddSelect,WithHierarchyAndSidePanel,AddSingleItemFromHierarchyPreview,0,ekran,False,
+Carbon,examples/Carousel/Carousel.stories.js,Examples/Carousel,StandardCarousel,CarouselExample,0,ekran,False,
+Carbon,examples/Carousel/Carousel.stories.js,Examples/Carousel,ViewStack,ViewStackExample,0,ekran,False,
+Carbon,examples/Coachmark/CoachmarkFixed/CoachmarkFixed.stories.js,Examples/Coachmark/Coachmark Fixed,CoachmarkFixed,,0,ekran,False,
+Carbon,examples/Coachmark/CoachmarkOverlayElements/CoachmarkOverlayElements.stories.js,Examples/Coachmark/Coachmark Overlay Elements,CoachmarkOverlay,,0,ekran,False,
+Carbon,examples/Coachmark/CoachmarkStacked/CoachmarkStacked.stories.js,Examples/Coachmark/Coachmark Stacked,CoachmarkStack,,0,ekran,False,
+Carbon,examples/CreateFullPage/CreateFullPage.stories.js,Examples/Create flows/Create Full Page,CreateFullPage,CreateFullPageWithSectionsComponent,0,ekran,False,
+Carbon,examples/CreateFullPage/CreateFullPage.stories.js,Examples/Create flows/Create Full Page,CreateFullPageWithSections,CreateFullPageWithHeaderComponent,0,ekran,False,
+Carbon,examples/CreateFullPage/CreateFullPage.stories.js,Examples/Create flows/Create Full Page,CreateFullPageWithHeader,CreateFullPageWithStepInErrorStateComponent,0,ekran,False,
+Carbon,examples/CreateFullPage/CreateFullPage.stories.js,Examples/Create flows/Create Full Page,CreateFullPageWithStepInErrorState,CreateFullPageWithGlobalHeaderComponent,0,ekran,False,
+Carbon,examples/CreateFullPage/CreateFullPage.stories.js,Examples/Create flows/Create Full Page,CreateFullPageWithGlobalHeader,,0,ekran,False,
+Carbon,examples/CreateModal/CreateModal.stories.js,Examples/Create flows/Create Modal,CreateModal,,0,ekran,False,
+Carbon,examples/CreateModal/CreateModal.stories.js,Examples/Create flows/Create Modal,WithFormValidation,,0,ekran,False,
+Carbon,examples/CreateSidePanel/CreateSidePanel.stories.js,Examples/Create flows/Create Side Panel,createSidePanel,Button Default PageShell,0,ekran,False,
+Carbon,examples/CreateSidePanel/CreateSidePanel.stories.js,Examples/Create flows/Create Side Panel,withFormValidation,Button PageShell WithValidation,0,ekran,False,
+Carbon,examples/CreateTearsheet/CreateTearsheet.stories.js,Examples/Create flows/Create Tearsheet,multiStepTearsheet,Button MultiStepTearsheet,0,ekran,False,
+Carbon,examples/CreateTearsheet/CreateTearsheet.stories.js,Examples/Create flows/Create Tearsheet,withIntroStep,Button MultiStepWithIntro,0,ekran,False,
+Carbon,examples/CreateTearsheet/CreateTearsheet.stories.js,Examples/Create flows/Create Tearsheet,withErrorState,Button MultiStepWithStepInErrorState,0,ekran,False,
+Carbon,examples/CreateTearsheetNarrow/CreateTearsheet.stories.js,Examples/Create flows/Create Tearsheet Narrow,createTearsheetNarrow,Button Default,0,ekran,False,
+Carbon,examples/CreateTearsheetNarrow/CreateTearsheet.stories.js,Examples/Create flows/Create Tearsheet Narrow,withFormValidation,Button WithValidation,0,ekran,False,
+Carbon,examples/DateTimeFormat/DateTimeFormat.stories.js,Examples/Date Time Format,DateTimeFormat,DateTimeFormatDemo,0,ekran,False,
+Carbon,examples/DeleteAndRemove/DeleteAndRemove.stories.js,Examples/Delete and remove,highImpactDeletion,HighImpactDeletionWithConnectedItems,0,ekran,False,
+Carbon,examples/DeleteAndRemove/DeleteAndRemove.stories.js,Examples/Delete and remove,highImpactDeletionWithConnectedItems,HighImpactBatchDeletion,0,ekran,False,
+Carbon,examples/DeleteAndRemove/DeleteAndRemove.stories.js,Examples/Delete and remove,highImpactBatchDeletion,MediumImpactDeletion,0,ekran,False,
+Carbon,examples/DeleteAndRemove/DeleteAndRemove.stories.js,Examples/Delete and remove,mediumImpactDeletion,LowImpactDeletion,0,ekran,False,
+Carbon,examples/DeleteAndRemove/DeleteAndRemove.stories.js,Examples/Delete and remove,lowImpactDeletion,,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,Default,EmptyStateVariantsPreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,ErrorEmptyState,ErrorEmptyStatePreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,NoDataEmptyState,NoDataEmptyStatePreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,NoTagsEmptyState,NoTagsEmptyStatePreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,NotFoundEmptyState,NotFoundEmptyStatePreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,NotificationsEmptyState,NotificationsEmptyStatePreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,UnauthorizedEmptyState,UnauthorizedEmptyStatePreview,0,ekran,False,
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,emptyStateIsometric,EmptyStateWithIsometricIllustration,0,ekran,True, external
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,emptyStatePictogram,EmptyStateWithPictogramIllustration,0,ekran,True, external
+Carbon,examples/EmptyState/EmptyState.stories.js,Examples/EmptyState,emptyStateInUI,EmptyStateUnit,0,ekran,False,
+Carbon,examples/ExportModal/ExportModal.stories.js,Examples/ExportModal,Standard,,0,ekran,False,
+Carbon,examples/ExportModal/ExportModal.stories.js,Examples/ExportModal,WithExtensionValidation,,0,ekran,False,
+Carbon,examples/ExportModal/ExportModal.stories.js,Examples/ExportModal,WithPreformattedExtensions,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,generate,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,generateWithError,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,instantGenerate,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,customGenerate,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,edit,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,editWithError,,0,ekran,False,
+Carbon,examples/GenerateAnAPIKey/GenerateAnAPIKey.stories.js,Examples/Generate an API Key,customEdit,,0,ekran,False,
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,defaultCard,WithSequence,0,ekran,False,
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,withSequence,WithMediaAndPictogram,0,ekran,False,
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,withMediaAndPictogram,WithMediaAndSequence,0,ekran,False,
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,withMediaAndSequence,WithHorizontalMedia,0,ekran,False,
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,withHorizontalMedia,WithAILabelAndActions,0,ekran,False,
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,withAILabelAndActions,WithDisabled,0,ekran,True,rule
+Carbon,examples/GetStartedCard/GetStartedCard.stories.js,Examples/GetStartedCard,withDisabled,,0,ekran,False,
+Carbon,examples/ImportAndUpload/ImportAndUpload.stories.js,Examples/Import and upload,Standard,,0,ekran,False,
+Carbon,examples/Saving/Saving.stories.js,Examples/Saving,autoSaving,ManualSaving,0,ekran,False,
+Carbon,examples/Saving/Saving.stories.js,Examples/Saving,manualSaving,,0,ekran,False,
+Carbon,examples/WebTerminal/WebTerminal.stories.js,Examples/Web Terminal,defaultWebTerminal,Default,0,ekran,False,
+Carbon,examples/WebTerminal/WebTerminal.stories.js,Examples/Web Terminal,withDocumentationLinks,WithDocumentationLinks,0,ekran,False,
+Carbon,examples/WebTerminal/WebTerminal.stories.js,Examples/Web Terminal,withActions,WithActions,0,ekran,False,
+Carbon,examples/makeDraggable/makeDraggable.stories.js,Utilities/makeDraggable,DraggableCustomDiv,,0,ekran,False,
+Carbon,examples/makeDraggable/makeDraggable.stories.js,Utilities/makeDraggable,DraggablePopover,,0,ekran,False,

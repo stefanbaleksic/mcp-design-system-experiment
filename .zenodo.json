@@ -1,0 +1,12 @@
+{
+  "title": "Protocol and Materials: Design-System Context through MCP and Component Use in Agent-Generated React Code",
+  "description": "<p>Pre-registered protocol (version 1.0, frozen on 18 December 2026 before the first main run) and materials of a factorial experiment: does a coding agent use more real components of a design system in the React code that it makes from a screenshot when it gets the context of the design system through a Model Context Protocol (MCP) server? 2 conditions x 2 design systems (Carbon, Helsinki Design System) x 3 agents (Claude Code, Codex CLI, opencode with a local open-weight model) x 36 tasks per system x 3 repeats = 1,296 runs. The package has the MCP server, the harness, the measures (AST classification of JSX elements, LPIPS, axe-core), the task samples and the analysis code. The outputs of the runs are published in a separate replication package.</p>",
+  "upload_type": "other",
+  "license": "cc-by-4.0",
+  "version": "protocol-v1.0",
+  "creators": [
+    {"name": "Aleksić, Stefan B.", "orcid": "0009-0009-1537-296X", "affiliation": "Faculty of Technical Sciences, University \"Privredna Akademija\" Brčko"}
+  ],
+  "keywords": ["design systems", "Model Context Protocol", "coding agents", "design-to-code", "pre-registration", "component reuse", "LPIPS", "accessibility"],
+  "access_right": "open"
+}
