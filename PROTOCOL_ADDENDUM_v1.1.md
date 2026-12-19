@@ -1,0 +1,83 @@
+# Protocol addendum v1.1: exploratory open-weight agent A4
+
+Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
+Status: DRAFT 0.1, 19 December 2026 (written by Claude for the author). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
+Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
+Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
+`DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
+Writing rules: ASD-STE100 writing rules (Issue 9, without the dictionary), then C7.
+
+## 1. Reason
+
+On 19 December 2026, agent A3 (opencode 2.3.0 with qwen4:35b-a3b) stopped by the rule of v1.0 section 3.1: 9 of its first 36 runs
+reached the 900 s limit, and 3 of its 14 MCP runs made more than 25 MCP calls (`runs/A3_STOP_RULE.json`). v1.0 says that qwen4 stays A3,
+so no model replaces A3. The paper claims an open-weight agent that runs locally as one of its extensions of earlier work. With 36 runs of
+A3 only, that claim rests on little data. This addendum adds a separate, exploratory agent A4 to give descriptive evidence for that claim.
+
+What was known when this addendum was written: the outcome of the A3 stop rule; the run counts, times and build results of all agents.
+No analysis of the primary outcome (share of real components) by condition had been done for any agent. The model of A4 was chosen by the
+rule of section 2 before any A4 run and before the model was downloaded.
+
+## 2. Choice of the A4 model (rule set before the download)
+
+Source: Ollama library, category "tools", read on 19 December 2026.
+Criteria, all required:
+1. Open weights with an open licence stated on the model page (Apache 2.0, MIT or similar).
+2. Tool calling in Ollama (tag "tools").
+3. A model family different from Qwen, so that A4 is not a second Qwen agent.
+4. Mixture of experts with at most 3B active parameters, or a model page that states a throughput claim of this order, because A3 failed
+   mainly on time (median about 10 minutes for each run on this Mac).
+5. A 4-bit build of at most 25 GB, so that it runs with a 65,536-token context in the 48 GB of the Mac, next to the other processes.
+6. Released or updated in 2026, with a stated result on an MCP or agentic-coding benchmark.
+
+Candidates that meet all criteria, in order of preference (fewer active parameters first, then the stated MCP benchmark):
+1. `flint-1.1:40b-a2b-q4_K_M` (Recursive; Apache 2.0; 39.8B total, about 2.5B active; 24 GB; context 262,144; tools, thinking;
+   stated MCP-Atlas 66.8).
+2. `muse-glimmer:30b` (Meta; Apache 2.0; 30B; 18 GB; context 128K; tools, thinking; stated MCP-Atlas 75.5). Its page does not state the
+   active parameters, so it is second.
+Not eligible: `nemotron-3.5-lightning` (licence not stated on the page); Qwen models (criterion 3); cloud-only models (criterion 1 and local).
+
+A4 is the first candidate that passes the pilot (section 5). If no candidate passes, there is no A4, and the paper reports this.
+The vendor benchmark values above are claims of the model pages, not results of this study.
+
+## 3. Agent A4
+
+- Tool: opencode 2.3.0, the same tool, configuration, permissions, isolation and prompt as A3 (v1.0 sections 2.2, 2.3). Only the model
+  differs, so A3 and A4 differ only in the model.
+- Model: the chosen candidate through Ollama 0.40.24, with an Ollama Modelfile that sets `num_ctx` 65536 (as for A3), thinking at the model
+  default. The run pins the model by its digest, as for A3; the digest is recorded at the freeze.
+- Time limit: 900 s, as for all agents.
+- Harness: `run_one.py` gets a fourth agent key, `opencode-a4`, with its own model name and digest. No other code changes.
+
+## 4. Design of A4
+
+- Tasks: the same 36 tasks of each system (v1.0 section 3).
+- Conditions: no MCP and MCP (v1.0 section 4).
+- Repeats: 1 (repeat r1 only).
+- Runs: 36 × 2 systems × 2 conditions × 1 = 144.
+- Order: the order of v1.0 (`random.Random(42).shuffle` of the sorted combinations) restricted to A4 and r1.
+- Stop rule: the rule of v1.0 section 3.1, applied to the first 36 A4 runs (time-limit share above 20%, or more than 20% of MCP runs with
+  more than 25 MCP calls). If it is met, A4 stops, and the paper reports A4 like A3.
+- A4 runs in parallel with the remaining A2 runs. A2 does not use the GPU.
+
+## 5. Pilot of A4 (before the freeze of this addendum)
+
+- Tasks: the 5 pilot tasks of v1.0 section 3.1 (not analysed), both conditions, 1 run each: 10 runs.
+- Pass criteria, all required: at most 1 of the 10 runs reaches the time limit; every run writes code that parses; every MCP run makes
+  at least 1 MCP call and at most 25; median agent time at most 600 s.
+- The pilot outputs are not analysed. The pilot sets only the model choice, the digest and the Modelfile.
+
+## 6. Analysis of A4 (exploratory)
+
+- Run flow as in v1.0 section 6.2.
+- Descriptive: share of real components by condition and system (number of runs, mean, median), manipulation check (share of MCP runs with
+  no MCP call; median MCP calls), agent time and tokens.
+- Exploratory model: binomial GLMM of v1.0 section 6.1 for A4 alone, without the agent term (condition × system + stratum; random intercept
+  and condition slope by task; observation-level random effect; beta-binomial if it does not converge). The paper reports the estimate of
+  the condition effect with its 95% interval and no test of H1 or H2. With 1 repeat, the power of this model is lower than in v1.0 section 6.5.
+- Comparison of A3 and A4: descriptive only (time-limit share, MCP calls, share of real components).
+
+## 7. Deviations and materials
+
+Changes after the freeze of this addendum go into `DEVIATIONS.md` before the affected runs. Materials added at the tag: this file, the A4
+Modelfile, the changed `run_one.py`, `main_run.py`, `preflight_main.sh` and the A4 pilot index. The A4 outputs go into the replication package.
