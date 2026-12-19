@@ -51,3 +51,7 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 
 ## 2026-12-19 16:01 CET: A2 (Codex) runs started again (no change of method)
 - The A2 runs were stopped by hand at 10:05 CET (before the author was offline) and started again at 16:01 CET. The first runs record `plan_type` = plus: the ChatGPT plan has not changed. A later change of plan will be recorded here with its date (protocol 3, capacity decision).
+
+## 2026-12-19 16:10 CET: addendum v1.1 draft 0.6: all eligible open-weight candidates, all results reported
+- At the author's decision, the rule "A4 is the first candidate that passes the pilot" is replaced by: every candidate that meets the criteria is piloted (gemma4:26b, then bonsai-2, then inkling-2-mini, after muse-glimmer), every pilot result is reported, and each candidate that passes gets its own 144 main runs, one model at a time.
+- Written while the gemma4 pilot was running (started 16:00 CET) and before its result (`runs/A4_PILOT.json`) existed.

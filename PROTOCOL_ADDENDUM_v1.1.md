@@ -1,11 +1,12 @@
 # Protocol addendum v1.1: exploratory open-weight agent A4
 
 Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
-Status: DRAFT 0.5, 19 December 2026 (written by Claude for the author).
+Status: DRAFT 0.6, 19 December 2026 (written by Claude for the author).
 History: 0.1 first draft; 0.2 harness and order made exact; 0.3 criterion 7 (image input) added and criterion 4 moved to the order of
 preference; 0.4 the model without image input that was tried first is removed from this addendum at the author's decision (the record of
 that attempt stays in `DEVIATIONS.md`, 19 December 2026); 0.5 muse-glimmer did not pass the pilot (`DEVIATIONS.md`, 19 December 2026,
-15:10), and gemma4:26b was checked against the criteria and added as the next candidate. It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
+15:10), and gemma4:26b was checked against the criteria and added as the next candidate; 0.6 (16:10 CET, during the gemma4 pilot, before its
+result was known) the rule "first candidate that passes" is replaced by "all eligible candidates, all results reported" (section 2b). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
 Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
 Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
 `DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
@@ -38,7 +39,8 @@ Order of preference among eligible models: mixture of experts with at most 3B ac
 Candidates that meet all required criteria, in the order in which they were tried:
 1. `muse-glimmer:30b` (Meta; Apache 2.0; 30B; 18 GB; context 128K; vision, tools, thinking; stated MCP-Atlas 75.5). Its page does not
    state the active parameters. Pilot not passed: 3 of 10 runs at the time limit, median 746.7 s (`pilot-a4/`).
-2. `gemma4:26b` (Google; Apache 2.0; mixture of experts, 25.8B total, 3.8B active; Q4_K_M, 18 GB; context 256K; vision, tools,
+2. `gemma4:26b` (Google; Apache 2.0; mixture of experts, 26.2B total, 3.8B active; tag as pulled on 19 December 2026: NVFP4, 16 GB,
+   digest 48eb98ec778c, local model `gemma4-26b-64k` digest 5466daf89901; context 256K; vision, tools,
    thinking; released 2026; stated Tau2 68.2% and LiveCodeBench v6 77.1%). Checked on 19 December 2026 (Ollama library page and the
    Gemma 4 announcement) after muse-glimmer failed the pilot.
 Not eligible: models without image input (criterion 6); `nemotron-3.5-lightning` (licence not stated on the page; text input
@@ -46,7 +48,15 @@ only); Qwen models (criterion 3); cloud-only models (criterion 1 and local).
 Not yet checked against all criteria (model pages not read in full): `bonsai-2`, `inkling-2-mini`. They are checked in this order only
 if gemma4:26b fails the pilot.
 
-A4 is the first candidate that passes the pilot (section 5). If no candidate passes, there is no A4, and the paper reports this.
+### 2b. All eligible candidates, all results (rule of draft 0.6)
+
+Every candidate that meets the required criteria gets the pilot of section 5, in this order: muse-glimmer:30b (done), gemma4:26b,
+bonsai-2, inkling-2-mini. bonsai-2 and inkling-2-mini are first checked against the criteria; a model that fails a criterion is not
+piloted, and the reason is reported. The paper reports the pilot result of every candidate (time-limit share, median agent time, parsable
+code, MCP calls), whether it passes or not. Each candidate that passes gets its own 144 main runs (section 4), one model at a time, in the
+order above; each such model is a separate exploratory agent (A4, A5, ...) with its own agent key and run folder names. No model is left
+out of the report because of its result. The digests and pilot results of candidates piloted after the freeze of v1.1 go into a further
+addendum (v1.2) before their main runs.
 The vendor benchmark values above are claims of the model pages, not results of this study.
 
 ## 3. Agent A4
