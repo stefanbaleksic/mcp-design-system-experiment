@@ -37,3 +37,9 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 ## 2026-12-19 09:35 CET: A4 model set to muse-glimmer:30b (addendum v1.1 draft 0.4)
 - At the author's decision, the model without image input that was tried first is removed from the Mac and from the addendum text. The record of that attempt stays in this file (entries above) and in `runs/_a4_flint_invalid/`.
 - `run_one.py`, `a4_run.py` and `progress.py` now name muse-glimmer (`muse-glimmer-64k`, Modelfile `ollama/Modelfile.muse-glimmer-64k`, num_ctx 65536). The A1 and A2 commands do not change.
+
+## 2026-12-19 15:10 CET: A4 pilot with muse-glimmer:30b not passed (addendum v1.1 section 5)
+- 10 pilot runs (`muse-glimmer-64k`, digest 702d2d4f9501), result in `pilot-a4/A4_PILOT_muse-glimmer.json` (copy of `runs/A4_PILOT.json`): 3 of 10 runs reached the 900 s limit (criterion: at most 1); median agent time 746.7 s (criterion: at most 600 s); all runs gave parsable code and built; the 5 MCP runs made 16, 7, 11, 3 and 10 MCP calls (criterion met).
+- Two criteria failed, so muse-glimmer is not A4. No A4 main run was made. The addendum stays a draft.
+- The pilot was paused from 10:05 to 13:44 CET at the author's request; the run cut off at the pause is in `runs/_interrupted/` and was run again from the start.
+- Next step decided by the author: the remaining candidates (gemma4, bonsai-2, inkling-2-mini) are not yet checked against the criteria.

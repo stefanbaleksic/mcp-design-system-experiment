@@ -1,0 +1,33 @@
+  Model
+    architecture        muse-glimmer       
+    parameters          27.9B              
+    context length      131072             
+    embedding length    6656               
+    quantization        Q4_K_M             
+    requires            0.32.8             
+    renderer            glimmer            
+    parser              glimmer            
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, none, minimal, low,        
+                     medium, high, xhigh, ultra,       
+                     max                               
+        default    high                              
+
+  Projector
+    architecture        clip    
+    parameters          1.9B    
+    embedding length    1536    
+    dimensions          6656    
+
+  Parameters
+    temperature    1        
+    top_k          64       
+    top_p          0.95     
+    num_ctx        65536    
+
