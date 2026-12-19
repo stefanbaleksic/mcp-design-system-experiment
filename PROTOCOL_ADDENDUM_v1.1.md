@@ -45,8 +45,8 @@ Candidates that meet all required criteria, in the order in which they were trie
    Gemma 4 announcement) after muse-glimmer failed the pilot.
 Not eligible: models without image input (criterion 6); `nemotron-3.5-lightning` (licence not stated on the page; text input
 only); Qwen models (criterion 3); cloud-only models (criterion 1 and local).
-Not yet checked against all criteria (model pages not read in full): `bonsai-2`, `inkling-2-mini`. They are checked in this order only
-if gemma4:26b fails the pilot.
+Not yet checked against all criteria (model pages not read in full): `bonsai-2`, `inkling-2-mini`. They are checked in this order after
+the gemma4:26b pilot, whatever its result (section 2b).
 
 ### 2b. All eligible candidates, all results (rule of draft 0.6)
 
