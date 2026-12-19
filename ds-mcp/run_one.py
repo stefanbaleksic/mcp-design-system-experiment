@@ -24,6 +24,11 @@ CLEAN_HOMES = os.path.join(ROOT, 'agent-homes')
 LABEL = {'carbon': 'the Carbon Design System (@carbon/react)', 'hds': 'the Helsinki Design System (hds-react)'}
 OPEN_MODEL = os.environ.get('OPEN_MODEL', 'qwen4-35b-a3b-64k')  # qwen4:35b-a3b with num_ctx 65536 (ollama/Modelfile.qwen4-35b-a3b-64k; SMOKE7: 32768 cut the context)   # open agent's Ollama model (decision point 1)
 MODELS = {'claude': 'claude-sonnet-5-5', 'codex': 'gpt-6.2-sol', 'opencode': 'ollama/' + OPEN_MODEL}
+# Protocol addendum v1.1 (19 Dec 2026): exploratory agent A4 = opencode 2.3.0 with flint-1.1:40b-a2b-q4_K_M, num_ctx 65536
+# (ollama/Modelfile.flint-1.1-64k). Same configuration as A3; only the model differs. A1 and A2 are not affected.
+A4_MODEL = os.environ.get('A4_MODEL', 'flint-1.1-64k')
+A4_DIGEST = os.environ.get('A4_DIGEST', 'PENDING')   # first 12 hex digits; set at the freeze of addendum v1.1
+MODELS['opencode-a4'] = 'ollama/' + A4_MODEL
 CODEX_EFFORT = 'low'   # author's choice, 18 Dec 2026: fixed model and reasoning effort for Codex (not the account default)
 CLAUDE_EFFORT = 'medium'   # 18 Dec 2026: rule "the model's default effort, set explicitly"; Sonnet 5.5 default is medium
 
@@ -103,7 +108,7 @@ def agent_command(a, d, prompt, mcp_log):
                               'bash': {'*': 'deny', 'npm run build': 'allow', 'npm run typecheck': 'allow'},
                               'shell': {'*': 'deny', 'npm run build': 'allow', 'npm run typecheck': 'allow'}},   # no network or user skills (smoke test 18 Dec: skill and webfetch were used)   # no one answers questions in a scripted run (smoke test 18 Dec: the agent stopped on a question)
                'provider': {'ollama': {'npm': '@ai-sdk/openai-compatible', 'options': {'baseURL': 'http://localhost:11434/v1'},
-                                       'models': {OPEN_MODEL: {'limit': {'context': 65536, 'output': 16384}}}}},  # opencode compacts before the Ollama context is full (pilot P-C-03: 112k tokens sent to a 65,536 context)
+                                       'models': {(A4_MODEL if a.agent == 'opencode-a4' else OPEN_MODEL): {'limit': {'context': 65536, 'output': 16384}}}}},  # opencode compacts before the Ollama context is full (pilot P-C-03: 112k tokens sent to a 65,536 context)
                'mcp': ({'ds': {'type': 'local', 'command': ['node', SERVER, a.system, mcp_log], 'environment': {'DS_MCP_LOG': mcp_log}}}
                        if a.condition == 'mcp' else {})}
         cfgp = os.path.join(d, '..', f'{os.path.basename(d)}.opencode.json')
@@ -111,7 +116,7 @@ def agent_command(a, d, prompt, mcp_log):
         env['OPENCODE_CONFIG'] = cfgp
         env['OPENCODE_CONFIG_DIR'] = os.path.join(CLEAN_HOMES, 'opencode')  # no user agents, commands or plugins
         env['HOME'] = os.path.join(CLEAN_HOMES, 'opencode-home')  # opencode 2.3.0 reads ~/.config/opencode whatever OPENCODE_CONFIG_DIR says (SMOKE7: the user's 'browse' MCP server)
-        cmd = ['opencode', 'run', '--standalone', '--format', 'json', '-m', MODELS['opencode'], '-f', os.path.join(d, 'reference.png'), '--auto', prompt]
+        cmd = ['opencode', 'run', '--standalone', '--format', 'json', '-m', MODELS[a.agent], '-f', os.path.join(d, 'reference.png'), '--auto', prompt]
     return cmd, env
 
 def agent_record(a, log_path, env):
@@ -184,7 +189,7 @@ def run_tokens(agent, lines, out):
             t.update(new_input=u.get('input_tokens', 0) - u.get('cached_input_tokens', 0), cached_input=u.get('cached_input_tokens', 0),
                      output=u.get('output_tokens', 0), reasoning=u.get('reasoning_output_tokens', 0), turns=None)
             return t
-        if agent == 'opencode':
+        if agent in ('opencode', 'opencode-a4'):
             seen = False
             for l in lines:
                 if '"step_finish"' not in l:
@@ -203,7 +208,7 @@ def run_tokens(agent, lines, out):
 OPEN_MODEL_DIGEST = os.environ.get('OPEN_MODEL_DIGEST', '2bc49ac25b16')   # first 12 hex digits, as `ollama list` shows them
 GPU_LIMIT_MB = 43008
 
-def open_model_checks():
+def open_model_checks(OPEN_MODEL=OPEN_MODEL, OPEN_MODEL_DIGEST=OPEN_MODEL_DIGEST):   # A4 passes its own model and digest
     import urllib.request, hashlib
     lim = subprocess.run(['sysctl', '-n', 'iogpu.wired_limit_mb'], capture_output=True, text=True).stdout.strip()
     if not lim.isdigit() or int(lim) < GPU_LIMIT_MB:
@@ -235,10 +240,12 @@ def main():
     cmd, env = agent_command(a, d, prompt, mcp_log)
     rec = {'run_id': run_id, 'task_id': a.task_id, 'system': a.system, 'condition': a.condition, 'agent': a.agent, 'rep': a.rep,
            'prompt': prompt, 'reference_sha256': sha256(a.reference), 'command': cmd,
-           'tool_version': tool_version([{'claude': 'claude', 'codex': 'codex', 'opencode': 'opencode'}[a.agent], '--version']),
+           'tool_version': tool_version([{'claude': 'claude', 'codex': 'codex', 'opencode': 'opencode', 'opencode-a4': 'opencode'}[a.agent], '--version']),
            'server_sha256': sha256(SERVER), 'started': datetime.now(timezone.utc).isoformat()}
     if a.agent == 'opencode':
         rec.update(open_model_checks())
+    elif a.agent == 'opencode-a4':
+        rec.update(open_model_checks(A4_MODEL, A4_DIGEST))
     if a.dry_run:
         print(json.dumps(rec, indent=1)); return
     t0 = time.monotonic()

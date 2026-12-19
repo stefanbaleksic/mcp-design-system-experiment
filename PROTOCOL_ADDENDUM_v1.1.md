@@ -1,7 +1,7 @@
 # Protocol addendum v1.1: exploratory open-weight agent A4
 
 Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
-Status: DRAFT 0.1, 19 December 2026 (written by Claude for the author). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
+Status: DRAFT 0.2, 19 December 2026 (0.2: harness and order made exact; model downloaded after the author's choice of flint-1.1) (written by Claude for the author). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
 Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
 Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
 `DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
@@ -47,7 +47,9 @@ The vendor benchmark values above are claims of the model pages, not results of 
 - Model: the chosen candidate through Ollama 0.40.24, with an Ollama Modelfile that sets `num_ctx` 65536 (as for A3), thinking at the model
   default. The run pins the model by its digest, as for A3; the digest is recorded at the freeze.
 - Time limit: 900 s, as for all agents.
-- Harness: `run_one.py` gets a fourth agent key, `opencode-a4`, with its own model name and digest. No other code changes.
+- Harness: `run_one.py` gets a fourth agent key, `opencode-a4`, with its own model name and digest (additive change; the A1 and A2
+  commands do not change). `ds-mcp/a4_run.py` runs the pilot and the main A4 runs; `main_run.py` does not change, so the order of the A1 and
+  A2 runs does not change. `progress.py` shows A4.
 
 ## 4. Design of A4
 
@@ -55,7 +57,8 @@ The vendor benchmark values above are claims of the model pages, not results of 
 - Conditions: no MCP and MCP (v1.0 section 4).
 - Repeats: 1 (repeat r1 only).
 - Runs: 36 × 2 systems × 2 conditions × 1 = 144.
-- Order: the order of v1.0 (`random.Random(42).shuffle` of the sorted combinations) restricted to A4 and r1.
+- Order: the global order of v1.0 (`random.Random(42).shuffle` of the sorted combinations) restricted to A3 and r1, with A3 replaced by
+  A4. Thus A4 gets the same task and condition sequence that A3 had.
 - Stop rule: the rule of v1.0 section 3.1, applied to the first 36 A4 runs (time-limit share above 20%, or more than 20% of MCP runs with
   more than 25 MCP calls). If it is met, A4 stops, and the paper reports A4 like A3.
 - A4 runs in parallel with the remaining A2 runs. A2 does not use the GPU.

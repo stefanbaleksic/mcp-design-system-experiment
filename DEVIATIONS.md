@@ -22,3 +22,9 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - Reason: A3 stopped by the rule of protocol 3.1 (entry above), so no further A3 run is made. The author decided to free the disk space (about 35 GB) for the remaining runs; no backup copy of the weights is kept.
 - Provenance kept in `ollama/qwen4-provenance/`: the Ollama tags with full digests, the output of `ollama show` and the Modelfile of both tags, and the Ollama manifests. The A3 runs stay identified by the digest (2bc49ac25b16…) as in protocol 2.2 and 8.
 - Code change, made before the next start of the harness: `ds-mcp/preflight_main.sh` skips the checks of the Ollama version, the GPU memory limit and the A3 model digest when `runs/A3_STOP_RULE.json` says stop = true. No other check changes. `run_one.py` still refuses an A3 run if the model is missing, and `main_run.py` does not start the A3 worker after the stop.
+
+## 2026-12-19 09:40 CET: harness additions for the exploratory agent A4 (protocol addendum v1.1, draft); A1 and A2 unchanged
+- `ds-mcp/run_one.py`: new agent key `opencode-a4` (model `flint-1.1-64k`, digest set at the freeze of addendum v1.1). The change is additive. Check made before any A4 run: for one no-MCP and one MCP task, the Codex command that the changed script builds is identical to the command recorded in an earlier Codex run (run id parts ignored).
+- `ds-mcp/a4_run.py` (new): A4 pilot and A4 main runs. `main_run.py` is not changed, so the order of the A1 and A2 runs does not change.
+- `ds-mcp/progress.py`: the page shows A3 as 36 of 36 (stopped) and A4 as 0 of 144. It reads only run.json files.
+- Dry runs of `run_one.py` made run folders with repeat 9 (outside the design); they are moved to `runs/_dryrun/` and are not analysed.
