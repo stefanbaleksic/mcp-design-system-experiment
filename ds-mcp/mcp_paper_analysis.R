@@ -13,6 +13,16 @@ AGENT_LAB <- c(claude = "A1 Claude Code", codex = "A2 Codex CLI", opencode = "A3
 SYS_LAB <- c(carbon = "Carbon", hds = "HDS")
 COND_LAB <- c(none = "No MCP", mcp = "MCP")
 DENOM_CLASSES <- c("ds", "ds_invalid", "native_ui", "local", "other_lib", "unknown")
+# DEVIATIONS.md, 19 Dec 2026: A3 stopped by the rule of protocol 3.1 after 36 runs. Confirmatory models use A1 and A2 only;
+# the A3 runs are reported descriptively (a3_descriptive) and in the run flow, manipulation check and cost.
+CONFIRM_AGENTS <- c("claude", "codex")
+a3_descriptive <- function(d) {
+  x <- primary_set(d[d$agent == "opencode", ])
+  if (!nrow(x)) return(NULL)
+  x$share <- x$ds / x$denom
+  s <- aggregate(share ~ condition + system, x, function(v) c(n = length(v), mean = mean(v), median = median(v)))
+  do.call(data.frame, s)
+}
 
 # ---------- data ----------
 read_runs <- function(path) {
@@ -94,7 +104,7 @@ sensitivity <- function(d) {                         # 6.2
        repeat1_only = h1_test(fit_primary(d[d$rep == 1, ]))$contrast)
 }
 
-# ---------- figures (IEEE: 3.5 in one column, 7.16 in two columns; text >= 7 pt) ----------
+# ---------- quick-check figures only (the paper figures come from figstyle/make_figures.py) ----------
 theme_paper <- function(base = 8) theme_bw(base_size = base, base_family = "serif") +
   theme(panel.grid.minor = element_blank(), panel.grid.major.x = element_blank(), strip.background = element_rect(fill = "grey92", colour = NA),
         legend.position = "top", legend.title = element_blank(), plot.margin = margin(2, 4, 2, 2))
@@ -139,15 +149,17 @@ fig_elements <- function(x, path, top = 12) {        # Fig. 4: share of ds by el
 run_all <- function(runs_csv, elements_csv, out) {
   dir.create(out, showWarnings = FALSE, recursive = TRUE)
   fl <- flow(runs_csv); write.csv(fl, file.path(out, "flow.csv"))
-  d <- read_runs(runs_csv); p <- primary_set(d)
+  d_all <- read_runs(runs_csv); d <- d_all[d_all$agent %in% CONFIRM_AGENTS, ]; p <- primary_set(d)
   m <- fit_primary(p); h1 <- h1_test(m); h2 <- h2_test(m, p); cm <- cell_means(m)
   res <- list(fallback = attr(m, "fallback"), n_primary = nrow(p), usage_limit_runs = attr(fl, "usage_limit_runs"),
               h1 = h1$contrast, h1_by_system = h1$by_system, h1_by_agent = h1$by_agent, h2 = h2[c("chisq", "df", "p")])
   write.csv(cm, file.path(out, "cell_means.csv"), row.names = FALSE)
-  res$sensitivity <- sensitivity(p); res$manipulation <- manipulation(d); res$cost <- cost(d)
+  res$sensitivity <- sensitivity(p); res$manipulation <- manipulation(d_all); res$cost <- cost(d_all)
+  res$a3_descriptive <- a3_descriptive(d_all); if (!is.null(res$a3_descriptive)) write.csv(res$a3_descriptive, file.path(out, "a3_descriptive.csv"), row.names = FALSE)
   res$lpips <- lpips_model(d); res$axe <- axe_model(d)
-  e <- read.csv(elements_csv, stringsAsFactors = FALSE); el <- element_model(e); res$element <- el[c("n_elements", "n_runs", "contrast")]
-  fig_main(cm, file.path(out, "fig_main.pdf")); fig_cost(d, file.path(out, "fig_cost.pdf")); fig_elements(el$data, file.path(out, "fig_elements.pdf"))
+  e <- read.csv(elements_csv, stringsAsFactors = FALSE); e <- e[e$agent %in% CONFIRM_AGENTS, ]; el <- element_model(e); res$element <- el[c("n_elements", "n_runs", "contrast")]
+  # Figures: drawn by ~/design-systems-t2/figstyle/make_figures.py from cell_means.csv, the run table and the element table
+  # (WRITING-RULES.md: Inter, one size 7 pt, colour variant B). The ggplot functions above stay only as a quick check.
   saveRDS(res, file.path(out, "results.rds")); capture.output(print(res), file = file.path(out, "results.txt"))
   invisible(res)
 }
