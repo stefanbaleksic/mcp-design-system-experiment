@@ -17,3 +17,8 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - Result, computed by `main_run.py` and saved in `runs/A3_STOP_RULE.json`: 9 of 36 runs reached the 900 s limit (25.0%); 3 of 14 MCP runs made more than 25 calls (21.4%). Both criteria are above the threshold.
 - Action: A3 (opencode 2.3.0 with qwen4:35b-a3b) stops after 36 runs. The 36 runs are kept and reported descriptively. The confirmatory analyses use agents A1 and A2 only; the paper reports the stop of A3 as a limitation. qwen4 stays A3; no other model replaces it.
 - No other change. A1 and A2 continue as planned.
+
+## 2026-12-19 09:20 CET: qwen4 removed from the Mac; preflight skips the A3 checks after the A3 stop (no change of method)
+- Reason: A3 stopped by the rule of protocol 3.1 (entry above), so no further A3 run is made. The author decided to free the disk space (about 35 GB) for the remaining runs; no backup copy of the weights is kept.
+- Provenance kept in `ollama/qwen4-provenance/`: the Ollama tags with full digests, the output of `ollama show` and the Modelfile of both tags, and the Ollama manifests. The A3 runs stay identified by the digest (2bc49ac25b16…) as in protocol 2.2 and 8.
+- Code change, made before the next start of the harness: `ds-mcp/preflight_main.sh` skips the checks of the Ollama version, the GPU memory limit and the A3 model digest when `runs/A3_STOP_RULE.json` says stop = true. No other check changes. `run_one.py` still refuses an A3 run if the model is missing, and `main_run.py` does not start the A3 worker after the stop.

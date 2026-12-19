@@ -1,0 +1,39 @@
+  Model
+    architecture        qwen4_moe          
+    parameters          57.2B              
+    context length      1048576            
+    embedding length    2048               
+    quantization        nvfp4              
+    requires            0.40.22            
+    renderer            qwen4              
+    parser              qwen4              
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, off, low, high, xhigh    
+        default    high                            
+
+  Parameters
+    presence_penalty    0        
+    repeat_penalty      1        
+    temperature         1        
+    top_k               20       
+    top_p               0.95     
+    min_p               0        
+    num_ctx             65536    
+
+  License
+    Apache License                                                                                          
+    Notice: Qwen4-35B-A3B (base model) is provided by Qwen and licensed under the Apache License            
+      2.0, as declared by the publisher at https://huggingface.co/Qwen/Qwen4-35B-A3B (revision                
+      849378c8db0d4537b7c6731738147378729d8920).                                                              
+    Apache License                                                                                          
+    Notice: Qwen4-35B-A3B-Dflash2 (DFlash2 speculative draft model) is provided                             
+      by RadixArk and licensed under the Apache License 2.0, as declared by the                               
+      publisher at https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2 (revision                            
+      162f0a55c9d0649a91eaf7d4514df15f6c5c95c8).                                                              
+

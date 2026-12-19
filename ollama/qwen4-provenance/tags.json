@@ -1,0 +1,46 @@
+[
+ {
+  "name": "qwen4-35b-a3b-64k:latest",
+  "model": "qwen4-35b-a3b-64k:latest",
+  "modified_at": "2026-12-18T15:01:48.069835491+01:00",
+  "size": 36682127744,
+  "digest": "2bc49ac25b16549a40f09b822dbf7d9adfd7b01d1102e7ecbdf3293e0a9a8252",
+  "details": {
+   "parent_model": "",
+   "format": "safetensors",
+   "family": "",
+   "families": null,
+   "parameter_size": "",
+   "quantization_level": "",
+   "runner": "mlx"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ },
+ {
+  "name": "qwen4:35b-a3b",
+  "model": "qwen4:35b-a3b",
+  "modified_at": "2026-12-18T14:53:27.297213522+01:00",
+  "size": 36682127728,
+  "digest": "a6ea9e374c39046922154cfe03772610b8b22ad245155809f066b0467efb9a65",
+  "details": {
+   "parent_model": "",
+   "format": "safetensors",
+   "family": "",
+   "families": null,
+   "parameter_size": "",
+   "quantization_level": "",
+   "runner": "mlx"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ }
+]
