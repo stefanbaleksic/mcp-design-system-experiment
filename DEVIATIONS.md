@@ -64,3 +64,4 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 ## 2026-12-19 17:55 CET: A4 pilot with gemma4:26b passed; addendum v1.1 frozen
 - 10 pilot runs (`gemma4-26b-64k`, digest 5466daf89901): 1 of 10 at the time limit, median 198.75 s, all code parsable, MCP calls 14, 8, 8, 7, 7. All pass criteria met (`pilot-a4/A4_PILOT_gemma4-26b.json`).
 - gemma4:26b is A4. `run_one.py` pins digest 5466daf89901. The addendum is frozen as v1.1 (tag `protocol-v1.1`) before the first A4 main run.
+- 18:05 CET: the Zenodo record of the v1.1 release (DOI 10.5281/zenodo.25423444) holds the files of tag `protocol-v1.1`, but its version field says "protocol-v1.0", because `.zenodo.json` at the tag still had that value. `.zenodo.json` is corrected for later releases; the version field of the record is corrected by hand on Zenodo (metadata only, same DOI and files).
