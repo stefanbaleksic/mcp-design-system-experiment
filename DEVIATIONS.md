@@ -11,3 +11,9 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - Effect: two runs were cut off in progress (S-C-07 carbon mcp codex r3, S-C-02 carbon mcp opencode r3). They have no run.json, are moved to runs/_interrupted/ and are not analysed. `main_run.py` runs them again from the start with a new run id, in the same random order (seed 42). No completed run is changed.
 - Change: none in the protocol, the tasks or the code. The harness is started again in its own process session, so a restart of the desktop app does not stop it.
 - Gap: about 5.5 hours with no runs (01:00 to 06:40 CET). Codex and qwen4 runs were not affected otherwise; Claude runs were complete before the interruption.
+
+## 2026-12-19 07:28 CET: agent A3 stopped by the pre-specified rule (protocol 3.1)
+- Rule (set before the freeze): stop A3 if, in its first 36 main runs, more than 20% reach the time limit, or more than 20% of its MCP runs make more than 25 MCP calls.
+- Result, computed by `main_run.py` and saved in `runs/A3_STOP_RULE.json`: 9 of 36 runs reached the 900 s limit (25.0%); 3 of 14 MCP runs made more than 25 calls (21.4%). Both criteria are above the threshold.
+- Action: A3 (opencode 2.3.0 with qwen4:35b-a3b) stops after 36 runs. The 36 runs are kept and reported descriptively. The confirmatory analyses use agents A1 and A2 only; the paper reports the stop of A3 as a limitation. qwen4 stays A3; no other model replaces it.
+- No other change. A1 and A2 continue as planned.
