@@ -145,6 +145,49 @@ fig_elements <- function(x, path, top = 12) {        # Fig. 4: share of ds by el
   ggsave(path, p, width = 3.5, height = 3.2, device = cairo_pdf); p
 }
 
+# ---------- addendum v1.1 section 8: pre-specified secondary analyses of A1 and A2 (written 19 Dec 2026, before any analysis by condition) ----------
+contrast_two_sided <- function(m, level = 0.95) {
+  ct <- contrast(emmeans(m, ~ condition), method = list("mcp - none" = c(-1, 1)))
+  summary(ct, infer = c(TRUE, TRUE), level = level)
+}
+invented_components <- function(p) {                 # 8.1: ds_invalid / (ds + ds_invalid)
+  x <- p; x$ds_invalid <- as.numeric(x$ds_invalid); n_left_out <- sum(x$ds + x$ds_invalid == 0, na.rm = TRUE)
+  x <- x[!is.na(x$ds_invalid) & x$ds + x$ds_invalid > 0, ]
+  y <- x; y$ds <- x$ds_invalid; y$denom <- x$ds + x$ds_invalid   # reuse the primary model structure on (invented, real)
+  m <- fit_primary(y); ct <- contrast_two_sided(m)
+  list(n = nrow(x), n_left_out = n_left_out, fallback = attr(m, "fallback"), contrast = ct, p = ct$p.value[1],
+       share_runs_with_invented = aggregate(I(ds_invalid > 0) ~ condition + system + agent, x, mean),
+       means = summary(emmeans(m, ~ condition | system * agent, type = "response")))
+}
+dose_response <- function(p) {                       # 8.2b: MCP runs only, slope of log(1 + calls)
+  x <- p[p$condition == "mcp" & !is.na(p$mcp_calls), ]
+  x <- within(x, { system <- factor(system); agent <- factor(agent); stratum <- factor(stratum); task_id <- factor(task_id); run_id <- factor(run_id) })
+  f <- cbind(ds, denom - ds) ~ log1p(mcp_calls) + system + agent + stratum + (1 | task_id) + (1 | run_id)
+  m <- try(glmmTMB(f, family = binomial, data = x), silent = TRUE); fb <- "binomial + OLRE"
+  if (inherits(m, "try-error") || !isTRUE(m$sdr$pdHess)) {
+    m <- glmmTMB(update(f, . ~ . - (1 | run_id)), family = betabinomial, data = x); fb <- "beta-binomial"
+  }
+  co <- summary(m)$coefficients$cond["log1p(mcp_calls)", ]
+  ci <- co["Estimate"] + c(-1, 1) * qnorm(0.975) * co["Std. Error"]
+  list(n = nrow(x), fallback = fb, slope = unname(co["Estimate"]), se = unname(co["Std. Error"]), ci = unname(ci), p = unname(co["Pr(>|z|)"]))
+}
+used_server <- function(p) {                         # 8.2c: MCP runs with at least 1 call against all no-MCP runs (descriptive)
+  x <- p[p$condition == "none" | (p$condition == "mcp" & p$mcp_calls >= 1), ]
+  m <- fit_primary(x); list(n = nrow(x), n_mcp_no_call = sum(p$condition == "mcp" & p$mcp_calls == 0), contrast = contrast_two_sided(m))
+}
+equivalence_h1 <- function(m, delta = 0.30) {        # 8.3: TOST at +/- 0.30 log odds, 90% interval
+  ct <- contrast(emmeans(m, ~ condition), method = list("mcp - none" = c(-1, 1)))
+  ci90 <- summary(ct, infer = c(TRUE, FALSE), level = 0.90)
+  tost <- summary(test(ct, delta = delta, side = "equivalence"))
+  lo <- ci90[[grep("LCL$", names(ci90))[1]]]; hi <- ci90[[grep("UCL$", names(ci90))[1]]]
+  list(ci90 = ci90, tost = tost, inside = lo > -delta & hi < delta)
+}
+secondary_all <- function(p, m) {
+  inv <- invented_components(p); dr <- dose_response(p)
+  holm <- p.adjust(c(invented = inv$p, dose_response = dr$p), method = "holm")
+  list(invented = inv, dose_response = dr, holm = holm, used_server = used_server(p), equivalence = equivalence_h1(m))
+}
+
 # ---------- run all ----------
 run_all <- function(runs_csv, elements_csv, out) {
   dir.create(out, showWarnings = FALSE, recursive = TRUE)
@@ -157,6 +200,7 @@ run_all <- function(runs_csv, elements_csv, out) {
   res$sensitivity <- sensitivity(p); res$manipulation <- manipulation(d_all); res$cost <- cost(d_all)
   res$a3_descriptive <- a3_descriptive(d_all); if (!is.null(res$a3_descriptive)) write.csv(res$a3_descriptive, file.path(out, "a3_descriptive.csv"), row.names = FALSE)
   res$lpips <- lpips_model(d); res$axe <- axe_model(d)
+  res$secondary <- secondary_all(p, m)   # addendum v1.1 section 8
   e <- read.csv(elements_csv, stringsAsFactors = FALSE); e <- e[e$agent %in% CONFIRM_AGENTS, ]; el <- element_model(e); res$element <- el[c("n_elements", "n_runs", "contrast")]
   # Figures: drawn by ~/design-systems-t2/figstyle/make_figures.py from cell_means.csv, the run table and the element table
   # (WRITING-RULES.md: Inter, one size 7 pt, colour variant B). The ggplot functions above stay only as a quick check.
@@ -172,6 +216,7 @@ simulate_main <- function(out, seed = 42) {
   n <- nrow(d); d$usage_limit_hit <- FALSE; d$build_ok <- runif(n) > 0.05; d$parse_ok <- runif(n) > 0.02; d$timeout <- runif(n) < 0.03
   d$agent_seconds <- round(exp(c(claude = 2.7, codex = 3.4, opencode = 5.7)[d$agent] + rnorm(n, 0, 0.5) + 0.1 * (d$condition == "mcp")), 1)
   d$tok_new_input <- round(exp(rnorm(n, 9, 0.4))); d$tok_cached_input <- round(exp(rnorm(n, 10.5, 0.6))); d$tok_output <- round(exp(rnorm(n, 7, 0.5)))
+  d$ds_invalid <- rbinom(n, pmax(d$denom - d$ds, 0), ifelse(d$condition == "mcp", 0.05, 0.12))
   d$mcp_calls <- ifelse(d$condition == "mcp", rpois(n, c(claude = 1.5, codex = 3, opencode = 8)[d$agent]), 0)
   d$lpips_alex <- pmin(pmax(rnorm(n, 0.35 - 0.03 * (d$condition == "mcp"), 0.1), 0), 1)
   d$axe_critical <- rpois(n, 0.3); d$axe_serious <- rpois(n, 0.5)
