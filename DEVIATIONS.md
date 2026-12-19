@@ -65,3 +65,8 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - 10 pilot runs (`gemma4-26b-64k`, digest 5466daf89901): 1 of 10 at the time limit, median 198.75 s, all code parsable, MCP calls 14, 8, 8, 7, 7. All pass criteria met (`pilot-a4/A4_PILOT_gemma4-26b.json`).
 - gemma4:26b is A4. `run_one.py` pins digest 5466daf89901. The addendum is frozen as v1.1 (tag `protocol-v1.1`) before the first A4 main run.
 - 18:05 CET: the Zenodo record of the v1.1 release (DOI 10.5281/zenodo.25423444) holds the files of tag `protocol-v1.1`, but its version field says "protocol-v1.0", because `.zenodo.json` at the tag still had that value. `.zenodo.json` is corrected for later releases; the version field of the record is corrected by hand on Zenodo (metadata only, same DOI and files).
+
+## 2026-12-19 18:15 CET: criteria check of the next candidates (addendum v1.1 section 2b; result goes into addendum v1.2)
+- bonsai-2 (Prism ML): NOT eligible. The Ollama library build has the architecture qwen35, and the model is a ternary build of a Qwen base model (Qwen3.8-27B), so it fails criterion 3 (model family different from Qwen). Not piloted.
+- inkling-2-mini (Thinking Machines): Apache 2.0; image input; mixture of experts with 26B total parameters and about 3.4B (base) to 5.4B (effective, looped) active parameters; library tag 26b-a5b about 19 GB; needs Ollama 0.40.18 or later (installed 0.40.24). The tag "tools" on the official library page and a stated MCP or agentic-coding benchmark (criterion 5) are still to be checked on the model page before any pilot.
+- Pilot of inkling-2-mini only after the 144 A4 main runs of gemma4 (one model at a time on the GPU).
