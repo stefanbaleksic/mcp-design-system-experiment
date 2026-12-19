@@ -1,12 +1,13 @@
-# Protocol addendum v1.1: exploratory open-weight agent A4
+# Protocol addendum v1.1: exploratory open-weight agent A4 and added pre-specified secondary analyses
 
 Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
-Status: DRAFT 0.6, 19 December 2026 (written by Claude for the author).
+Status: DRAFT 0.7, 19 December 2026 (written by Claude for the author).
 History: 0.1 first draft; 0.2 harness and order made exact; 0.3 criterion 7 (image input) added and criterion 4 moved to the order of
 preference; 0.4 the model without image input that was tried first is removed from this addendum at the author's decision (the record of
 that attempt stays in `DEVIATIONS.md`, 19 December 2026); 0.5 muse-glimmer did not pass the pilot (`DEVIATIONS.md`, 19 December 2026,
 15:10), and gemma4:26b was checked against the criteria and added as the next candidate; 0.6 (16:10 CET, during the gemma4 pilot, before its
-result was known) the rule "first candidate that passes" is replaced by "all eligible candidates, all results reported" (section 2b). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
+result was known) the rule "first candidate that passes" is replaced by "all eligible candidates, all results reported" (section 2b);
+0.7 (16:20 CET) section 8 adds pre-specified secondary analyses of A1 and A2 and a second rater, at the author's decision. It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
 Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
 Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
 `DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
@@ -103,3 +104,48 @@ The vendor benchmark values above are claims of the model pages, not results of 
 
 Changes after the freeze of this addendum go into `DEVIATIONS.md` before the affected runs. Materials added at the tag: this file, the A4
 Modelfile, the changed `run_one.py` and `progress.py`, the new `a4_run.py`, and the A4 pilot result (`runs/A4_PILOT.json`). The A4 outputs go into the replication package.
+
+## 8. Added pre-specified secondary analyses of A1 and A2 (draft 0.7, 19 December 2026, 16:20 CET)
+
+When this section was written, no outcome of any main run had been analysed by condition. `postprocess.py` had been run only on pilot runs
+(`results/pilot_runs.csv`, `results/smoke_postprocess.csv`), and no table or model of the primary or secondary outcomes of the main runs
+existed. The progress page shows only counts, times, time-limit hits and build results by agent. The analyses below use the confirmatory agents A1 and A2
+(v1.0 and `DEVIATIONS.md`, 19 December 2026). They do not change H1, H2 or the primary analysis of v1.0 section 6.1. They are secondary:
+the tests of 8.1 and 8.2b form one family, and the paper reports Holm-adjusted p values for them (two-sided, alpha 0.05).
+
+### 8.1 Invented components
+
+- Outcome: for each run, the share of invented names among the elements imported from the system package:
+  `ds_invalid / (ds + ds_invalid)` (v1.0 section 5.1: `ds_invalid` is a name that the code imports from the system package but that the
+  package does not export). Runs with `ds + ds_invalid = 0` are left out and counted.
+- Model: binomial GLMM with the structure of v1.0 section 6.1 (condition × system × agent + stratum; random intercept and condition slope
+  by task; observation-level random effect; beta-binomial if it does not converge). Test: main effect of the condition, averaged over
+  systems and agents.
+- Descriptive: share of runs with at least one invented name, by condition, system and agent.
+- Reason: a recent survey names invented or omitted elements as an open problem of image-to-code generation.
+
+### 8.2 Use of the MCP server
+
+- 8.2a Descriptive: share of MCP runs with no MCP call, and median calls, by agent and system (as v1.0 section 6.3), and the calls by tool.
+- 8.2b Dose-response, MCP runs only: primary outcome (v1.0 section 5.1) with log(1 + number of MCP calls) as a fixed effect, plus
+  system, agent and stratum; random intercept by task; observation-level random effect. Test: the slope of log(1 + calls).
+- 8.2c Runs that used the server: the H1 contrast repeated with only the MCP runs that made at least one call, against all no-MCP runs.
+  This comparison is not randomised (the agent chooses to call), so it is reported as a description with its interval and no test.
+
+### 8.3 Smallest effect of interest for H1
+
+- The H1 contrast (v1.0 section 6.1) is also read against an equivalence region of plus or minus 0.30 on the log-odds scale (odds ratio
+  1/1.35 to 1.35). The bound is the effect for which the power simulation gave a power of 0.855 (0.770 with the larger run variance; v1.0 section 6.5). It is set by
+  the sensitivity of the design, not by a practical threshold, and the paper says so.
+- Two one-sided tests at alpha 0.05 (90% interval). If the 90% interval lies inside the region, the paper states that the effect is
+  smaller than the design can resolve. If H1 is significant, this reading is not needed. This reading does not replace the test of H1.
+
+### 8.4 Second rater for the check of the element classes
+
+- v1.0 section 5.1 has the author check the class of each element in 30 random outputs (seed 42). A second rater, JOHN DOE (placeholder:
+  the name is set before the second rater starts), classifies the same elements independently, with no knowledge of the condition, of the
+  agent or of the class that the script gave, and with the same codebook as the author.
+- Reported: Cohen's kappa between the two raters, and accuracy and kappa of each rater against the script (8 classes, and real component
+  yes or no), with 95% bootstrap intervals over runs. The raters resolve disagreements only after the kappas are computed; the resolved
+  classes give a third accuracy of the script.
+

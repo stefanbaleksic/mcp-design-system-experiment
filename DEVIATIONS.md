@@ -55,3 +55,7 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 ## 2026-12-19 16:10 CET: addendum v1.1 draft 0.6: all eligible open-weight candidates, all results reported
 - At the author's decision, the rule "A4 is the first candidate that passes the pilot" is replaced by: every candidate that meets the criteria is piloted (gemma4:26b, then bonsai-2, then inkling-2-mini, after muse-glimmer), every pilot result is reported, and each candidate that passes gets its own 144 main runs, one model at a time.
 - Written while the gemma4 pilot was running (started 16:00 CET) and before its result (`runs/A4_PILOT.json`) existed.
+
+## 2026-12-19 16:25 CET: addendum v1.1 draft 0.7: added pre-specified secondary analyses of A1 and A2, and a second rater
+- At the author's decision, section 8 of the addendum adds: invented components (8.1), use of the MCP server with a dose-response test (8.2), an equivalence reading of the H1 contrast at plus or minus 0.30 log odds (8.3), and a second rater for the check of the element classes (8.4; name to be set, placeholder JOHN DOE).
+- Written before any analysis of the main runs by condition: `results/` holds only `pilot_runs.csv` and `smoke_postprocess.csv` (pilot runs). H1, H2 and the primary analysis do not change.
