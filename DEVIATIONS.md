@@ -28,3 +28,8 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - `ds-mcp/a4_run.py` (new): A4 pilot and A4 main runs. `main_run.py` is not changed, so the order of the A1 and A2 runs does not change.
 - `ds-mcp/progress.py`: the page shows A3 as 36 of 36 (stopped) and A4 as 0 of 144. It reads only run.json files.
 - Dry runs of `run_one.py` made run folders with repeat 9 (outside the design); they are moved to `runs/_dryrun/` and are not analysed.
+
+## 2026-12-19 09:25 CET: A4 pilot with flint-1.1 stopped; flint-1.1 cannot read images (addendum v1.1 draft 0.3)
+- The first 5 A4 pilot runs with flint-1.1 (`flint-1.1-64k`, digest 6b1a105660e7) ended after 5 to 9 s with the Ollama error "Multimodal data provided, but model does not support multimodal requests" (HTTP 400). The pilot was stopped by hand during the sixth run (only the A4 pilot process was stopped; the A2 runs continued).
+- The 6 run folders are moved to `runs/_a4_flint_invalid/` and are not analysed. `runs/main_index.csv` keeps their 5 lines.
+- Addendum v1.1 draft 0.3 adds criterion 7 (image input) and names muse-glimmer:30b as the candidate. The addendum is not frozen yet; no A4 main run exists.
