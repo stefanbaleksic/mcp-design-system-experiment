@@ -1,10 +1,11 @@
 # Protocol addendum v1.1: exploratory open-weight agent A4
 
 Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
-Status: DRAFT 0.4, 19 December 2026 (written by Claude for the author).
+Status: DRAFT 0.5, 19 December 2026 (written by Claude for the author).
 History: 0.1 first draft; 0.2 harness and order made exact; 0.3 criterion 7 (image input) added and criterion 4 moved to the order of
 preference; 0.4 the model without image input that was tried first is removed from this addendum at the author's decision (the record of
-that attempt stays in `DEVIATIONS.md`, 19 December 2026). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
+that attempt stays in `DEVIATIONS.md`, 19 December 2026); 0.5 muse-glimmer did not pass the pilot (`DEVIATIONS.md`, 19 December 2026,
+15:10), and gemma4:26b was checked against the criteria and added as the next candidate. It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
 Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
 Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
 `DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
@@ -34,13 +35,16 @@ Criteria, all required:
 Order of preference among eligible models: mixture of experts with at most 3B active parameters first, because A3 failed mainly on time
 (median about 10 minutes for each run on this Mac). The pilot criterion on time (section 5) tests the speed of the chosen model.
 
-Candidate that meets all required criteria (draft 0.3):
+Candidates that meet all required criteria, in the order in which they were tried:
 1. `muse-glimmer:30b` (Meta; Apache 2.0; 30B; 18 GB; context 128K; vision, tools, thinking; stated MCP-Atlas 75.5). Its page does not
-   state the active parameters.
+   state the active parameters. Pilot not passed: 3 of 10 runs at the time limit, median 746.7 s (`pilot-a4/`).
+2. `gemma4:26b` (Google; Apache 2.0; mixture of experts, 25.8B total, 3.8B active; Q4_K_M, 18 GB; context 256K; vision, tools,
+   thinking; released 2026; stated Tau2 68.2% and LiveCodeBench v6 77.1%). Checked on 19 December 2026 (Ollama library page and the
+   Gemma 4 announcement) after muse-glimmer failed the pilot.
 Not eligible: models without image input (criterion 6); `nemotron-3.5-lightning` (licence not stated on the page; text input
 only); Qwen models (criterion 3); cloud-only models (criterion 1 and local).
-Not yet checked against all criteria (model pages not read in full): `gemma4`, `bonsai-2`, `inkling-2-mini`. They are checked in this
-order only if muse-glimmer fails the pilot.
+Not yet checked against all criteria (model pages not read in full): `bonsai-2`, `inkling-2-mini`. They are checked in this order only
+if gemma4:26b fails the pilot.
 
 A4 is the first candidate that passes the pilot (section 5). If no candidate passes, there is no A4, and the paper reports this.
 The vendor benchmark values above are claims of the model pages, not results of this study.

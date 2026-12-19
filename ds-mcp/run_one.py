@@ -24,9 +24,9 @@ CLEAN_HOMES = os.path.join(ROOT, 'agent-homes')
 LABEL = {'carbon': 'the Carbon Design System (@carbon/react)', 'hds': 'the Helsinki Design System (hds-react)'}
 OPEN_MODEL = os.environ.get('OPEN_MODEL', 'qwen4-35b-a3b-64k')  # qwen4:35b-a3b with num_ctx 65536 (ollama/Modelfile.qwen4-35b-a3b-64k; SMOKE7: 32768 cut the context)   # open agent's Ollama model (decision point 1)
 MODELS = {'claude': 'claude-sonnet-5-5', 'codex': 'gpt-6.2-sol', 'opencode': 'ollama/' + OPEN_MODEL}
-# Protocol addendum v1.1 (19 Dec 2026): exploratory agent A4 = opencode 2.3.0 with muse-glimmer:30b, num_ctx 65536
-# (ollama/Modelfile.muse-glimmer-64k). Same configuration as A3; only the model differs. A1 and A2 are not affected.
-A4_MODEL = os.environ.get('A4_MODEL', 'muse-glimmer-64k')
+# Protocol addendum v1.1 (19 Dec 2026): exploratory agent A4 = opencode 2.3.0 with gemma4:26b, num_ctx 65536
+# (ollama/Modelfile.gemma4-26b-64k). Same configuration as A3; only the model differs. A1 and A2 are not affected.
+A4_MODEL = os.environ.get('A4_MODEL', 'gemma4-26b-64k')
 A4_DIGEST = os.environ.get('A4_DIGEST', 'PENDING')   # first 12 hex digits; set at the freeze of addendum v1.1
 MODELS['opencode-a4'] = 'ollama/' + A4_MODEL
 CODEX_EFFORT = 'low'   # author's choice, 18 Dec 2026: fixed model and reasoning effort for Codex (not the account default)

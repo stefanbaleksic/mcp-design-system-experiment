@@ -43,3 +43,8 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - Two criteria failed, so muse-glimmer is not A4. No A4 main run was made. The addendum stays a draft.
 - The pilot was paused from 10:05 to 13:44 CET at the author's request; the run cut off at the pause is in `runs/_interrupted/` and was run again from the start.
 - Next step decided by the author: the remaining candidates (gemma4, bonsai-2, inkling-2-mini) are not yet checked against the criteria.
+
+## 2026-12-19 16:05 CET: next A4 candidate gemma4:26b (addendum v1.1 draft 0.5)
+- At the author's decision: muse-glimmer removed from the Mac; its 10 pilot runs and pilot result moved to `runs/_a4_muse_pilot/` (copy of the result in `pilot-a4/`), so the new pilot starts from zero.
+- gemma4:26b checked against the criteria of addendum section 2 (Apache 2.0; vision and tools; mixture of experts with 3.8B active parameters; 18 GB at Q4_K_M; released 2026 with stated agentic and coding benchmark results) and set as the next candidate. Same pilot and pass criteria (section 5).
+- `run_one.py`, `a4_run.py`, `progress.py` name gemma4 (`gemma4-26b-64k`, num_ctx 65536). The A1 and A2 commands do not change.
