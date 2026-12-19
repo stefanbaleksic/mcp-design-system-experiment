@@ -4,7 +4,7 @@ usage: progress.py [--loop 60]"""
 import glob, json, os, statistics, sys, time
 from datetime import datetime, timezone, timedelta
 ROOT = os.path.expanduser('~/design-systems-t2/mcp-experiment'); RUNS = os.path.join(ROOT, 'runs')
-NAMES = {'claude': 'A1 Claude Code (Sonnet 5.5)', 'codex': 'A2 Codex CLI (gpt-6.2-sol)', 'opencode': 'A3 opencode + qwen4 (stopped, 36 runs)', 'opencode-a4': 'A4 opencode + flint-1.1 (addendum v1.1)'}
+NAMES = {'claude': 'A1 Claude Code (Sonnet 5.5)', 'codex': 'A2 Codex CLI (gpt-6.2-sol)', 'opencode': 'A3 opencode + qwen4 (stopped, 36 runs)', 'opencode-a4': 'A4 opencode + muse-glimmer (addendum v1.1)'}
 COL = {'claude': '#2A9D90', 'codex': '#274754', 'opencode': '#E76E50', 'opencode-a4': '#A1A1AA'}
 TOTAL = {'claude': 432, 'codex': 432, 'opencode': 36, 'opencode-a4': 144}   # A3 stopped at 36 (DEVIATIONS 19 Dec 2026)
 

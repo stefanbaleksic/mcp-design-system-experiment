@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Runs of the exploratory agent A4 (protocol addendum v1.1). DRAFT 0.1, 19 Dec 2026 (Claude).
 
-A4 = opencode 2.3.0 with flint-1.1 (run_one.py agent key 'opencode-a4'). This script does not change main_run.py,
+A4 = opencode 2.3.0 with muse-glimmer:30b (run_one.py agent key 'opencode-a4'). This script does not change main_run.py,
 so the order and the runs of A1 and A2 do not change.
 
 --pilot  the 5 pilot tasks (P-*) x 2 conditions x 1 run = 10 runs, random order (seed 42); then the pass criteria of

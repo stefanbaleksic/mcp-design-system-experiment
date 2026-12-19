@@ -1,9 +1,10 @@
 # Protocol addendum v1.1: exploratory open-weight agent A4
 
 Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
-Status: DRAFT 0.3, 19 December 2026 (written by Claude for the author).
-History: 0.1 first draft; 0.2 harness and order made exact, flint-1.1 downloaded after the author's choice; 0.3 criterion 7 (image
-input) added after flint-1.1 failed at its first pilot runs (section 2a), and criterion 4 moved from "required" to "order of preference". It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
+Status: DRAFT 0.4, 19 December 2026 (written by Claude for the author).
+History: 0.1 first draft; 0.2 harness and order made exact; 0.3 criterion 7 (image input) added and criterion 4 moved to the order of
+preference; 0.4 the model without image input that was tried first is removed from this addendum at the author's decision (the record of
+that attempt stays in `DEVIATIONS.md`, 19 December 2026). It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
 Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
 Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
 `DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
@@ -18,36 +19,28 @@ A3 only, that claim rests on little data. This addendum adds a separate, explora
 
 What was known when this addendum was written: the outcome of the A3 stop rule; the run counts, times and build results of all agents.
 No analysis of the primary outcome (share of real components) by condition had been done for any agent. The model of A4 is chosen by the
-rule of section 2 before any A4 main run. Section 2a reports the first choice (flint-1.1), which failed at the pilot.
+rule of section 2 before any A4 main run.
 
-## 2. Choice of the A4 model (rule set before the download)
+## 2. Choice of the A4 model (rule set before any A4 main run)
 
 Source: Ollama library, category "tools", read on 19 December 2026.
 Criteria, all required:
 1. Open weights with an open licence stated on the model page (Apache 2.0, MIT or similar).
 2. Tool calling in Ollama (tag "tools").
 3. A model family different from Qwen, so that A4 is not a second Qwen agent.
-4. (Moved in draft 0.3 to the order of preference below.)
-5. A 4-bit build of at most 25 GB, so that it runs with a 65,536-token context in the 48 GB of the Mac, next to the other processes.
-6. Released or updated in 2026, with a stated result on an MCP or agentic-coding benchmark.
-7. Image input (tag "vision"), because the input of each task is a screenshot (v1.0 section 3). Added in draft 0.3 (section 2a).
+4. A 4-bit build of at most 25 GB, so that it runs with a 65,536-token context in the 48 GB of the Mac, next to the other processes.
+5. Released or updated in 2026, with a stated result on an MCP or agentic-coding benchmark.
+6. Image input (tag "vision"), because the input of each task is a screenshot (v1.0 section 3).
 Order of preference among eligible models: mixture of experts with at most 3B active parameters first, because A3 failed mainly on time
 (median about 10 minutes for each run on this Mac). The pilot criterion on time (section 5) tests the speed of the chosen model.
 
 Candidate that meets all required criteria (draft 0.3):
 1. `muse-glimmer:30b` (Meta; Apache 2.0; 30B; 18 GB; context 128K; vision, tools, thinking; stated MCP-Atlas 75.5). Its page does not
    state the active parameters.
-Not eligible: `flint-1.1` (no image input, criterion 7; see 2a); `nemotron-3.5-lightning` (licence not stated on the page; text input
+Not eligible: models without image input (criterion 6); `nemotron-3.5-lightning` (licence not stated on the page; text input
 only); Qwen models (criterion 3); cloud-only models (criterion 1 and local).
 Not yet checked against all criteria (model pages not read in full): `gemma4`, `bonsai-2`, `inkling-2-mini`. They are checked in this
 order only if muse-glimmer fails the pilot.
-
-### 2a. Failed first choice: flint-1.1 (19 December 2026)
-
-Draft 0.2 had no criterion on image input. flint-1.1 (`flint-1.1-64k`, digest 6b1a105660e7) was chosen by the author and downloaded.
-In the first 5 pilot runs, opencode stopped after 5 to 9 s with the Ollama error "Multimodal data provided, but model does not support
-multimodal requests" (HTTP 400): the model cannot read the screenshot. The pilot was stopped by hand during the sixth run. The 6 run
-folders are kept in `runs/_a4_flint_invalid/` and are not analysed. No A4 result exists from flint-1.1. Criterion 7 was then added.
 
 A4 is the first candidate that passes the pilot (section 5). If no candidate passes, there is no A4, and the paper reports this.
 The vendor benchmark values above are claims of the model pages, not results of this study.

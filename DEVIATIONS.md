@@ -33,3 +33,7 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - The first 5 A4 pilot runs with flint-1.1 (`flint-1.1-64k`, digest 6b1a105660e7) ended after 5 to 9 s with the Ollama error "Multimodal data provided, but model does not support multimodal requests" (HTTP 400). The pilot was stopped by hand during the sixth run (only the A4 pilot process was stopped; the A2 runs continued).
 - The 6 run folders are moved to `runs/_a4_flint_invalid/` and are not analysed. `runs/main_index.csv` keeps their 5 lines.
 - Addendum v1.1 draft 0.3 adds criterion 7 (image input) and names muse-glimmer:30b as the candidate. The addendum is not frozen yet; no A4 main run exists.
+
+## 2026-12-19 09:35 CET: A4 model set to muse-glimmer:30b (addendum v1.1 draft 0.4)
+- At the author's decision, the model without image input that was tried first is removed from the Mac and from the addendum text. The record of that attempt stays in this file (entries above) and in `runs/_a4_flint_invalid/`.
+- `run_one.py`, `a4_run.py` and `progress.py` now name muse-glimmer (`muse-glimmer-64k`, Modelfile `ollama/Modelfile.muse-glimmer-64k`, num_ctx 65536). The A1 and A2 commands do not change.
