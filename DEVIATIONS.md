@@ -60,3 +60,7 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - At the author's decision, section 8 of the addendum adds: invented components (8.1), use of the MCP server with a dose-response test (8.2), an equivalence reading of the H1 contrast at plus or minus 0.30 log odds (8.3), and a second rater for the check of the element classes (8.4; name to be set, placeholder JOHN DOE).
 - Written before any analysis of the main runs by condition: `results/` holds only `pilot_runs.csv` and `smoke_postprocess.csv` (pilot runs). H1, H2 and the primary analysis do not change.
 - 16:40 CET: `ds-mcp/mcp_paper_analysis.R` implements addendum section 8 (`invented_components`, `dose_response`, `used_server`, `equivalence_h1`, `secondary_all`, called from `run_all`). Tested on simulated data only; it recovered the simulated reduction of invented names. No real data was used.
+
+## 2026-12-19 17:55 CET: A4 pilot with gemma4:26b passed; addendum v1.1 frozen
+- 10 pilot runs (`gemma4-26b-64k`, digest 5466daf89901): 1 of 10 at the time limit, median 198.75 s, all code parsable, MCP calls 14, 8, 8, 7, 7. All pass criteria met (`pilot-a4/A4_PILOT_gemma4-26b.json`).
+- gemma4:26b is A4. `run_one.py` pins digest 5466daf89901. The addendum is frozen as v1.1 (tag `protocol-v1.1`) before the first A4 main run.

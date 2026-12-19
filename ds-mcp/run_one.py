@@ -27,7 +27,7 @@ MODELS = {'claude': 'claude-sonnet-5-5', 'codex': 'gpt-6.2-sol', 'opencode': 'ol
 # Protocol addendum v1.1 (19 Dec 2026): exploratory agent A4 = opencode 2.3.0 with gemma4:26b, num_ctx 65536
 # (ollama/Modelfile.gemma4-26b-64k). Same configuration as A3; only the model differs. A1 and A2 are not affected.
 A4_MODEL = os.environ.get('A4_MODEL', 'gemma4-26b-64k')
-A4_DIGEST = os.environ.get('A4_DIGEST', 'PENDING')   # first 12 hex digits; set at the freeze of addendum v1.1
+A4_DIGEST = os.environ.get('A4_DIGEST', '5466daf89901')   # gemma4-26b-64k; set at the freeze of addendum v1.1 (19 Dec 2026)
 MODELS['opencode-a4'] = 'ollama/' + A4_MODEL
 CODEX_EFFORT = 'low'   # author's choice, 18 Dec 2026: fixed model and reasoning effort for Codex (not the account default)
 CLAUDE_EFFORT = 'medium'   # 18 Dec 2026: rule "the model's default effort, set explicitly"; Sonnet 5.5 default is medium

@@ -1,14 +1,15 @@
 # Protocol addendum v1.1: exploratory open-weight agent A4 and added pre-specified secondary analyses
 
 Author: Stefan B. Aleksić (ORCID 0009-0009-1537-296X).
-Status: DRAFT 0.7, 19 December 2026 (written by Claude for the author).
+Status: VERSION 1.1, frozen on 19 December 2026 after the gemma4:26b pilot and before the first A4 main run (git tag `protocol-v1.1`;
+Zenodo DOI from the GitHub release). Written by Claude for the author.
 History: 0.1 first draft; 0.2 harness and order made exact; 0.3 criterion 7 (image input) added and criterion 4 moved to the order of
 preference; 0.4 the model without image input that was tried first is removed from this addendum at the author's decision (the record of
 that attempt stays in `DEVIATIONS.md`, 19 December 2026); 0.5 muse-glimmer did not pass the pilot (`DEVIATIONS.md`, 19 December 2026,
 15:10), and gemma4:26b was checked against the criteria and added as the next candidate; 0.6 (16:10 CET, during the gemma4 pilot, before its
 result was known) the rule "first candidate that passes" is replaced by "all eligible candidates, all results reported" (section 2b);
-0.7 (16:20 CET) section 8 adds pre-specified secondary analyses of A1 and A2 and a second rater, at the author's decision. It becomes v1.1 when it is frozen (git tag `protocol-v1.1`,
-Zenodo DOI) after the A4 pilot (section 5) and before the first A4 main run.
+0.7 (16:20 CET) section 8 adds pre-specified secondary analyses of A1 and A2 and a second rater, at the author's decision; 1.1 (17:55 CET)
+the gemma4:26b pilot passed (section 5a), and the addendum is frozen.
 Relation to v1.0: this addendum does not change v1.0. H1, H2, the primary model and the confirmatory agents (A1, A2) stay as in v1.0 and
 `DEVIATIONS.md` (19 December 2026). A4 is EXPLORATORY. No result of A4 enters the tests of H1 or H2.
 Writing rules: ASD-STE100 writing rules (Issue 9, without the dictionary), then C7.
@@ -43,7 +44,7 @@ Candidates that meet all required criteria, in the order in which they were trie
 2. `gemma4:26b` (Google; Apache 2.0; mixture of experts, 26.2B total, 3.8B active; tag as pulled on 19 December 2026: NVFP4, 16 GB,
    digest 48eb98ec778c, local model `gemma4-26b-64k` digest 5466daf89901; context 256K; vision, tools,
    thinking; released 2026; stated Tau2 68.2% and LiveCodeBench v6 77.1%). Checked on 19 December 2026 (Ollama library page and the
-   Gemma 4 announcement) after muse-glimmer failed the pilot.
+   Gemma 4 announcement) after muse-glimmer failed the pilot. Pilot passed (section 5a): gemma4:26b is A4.
 Not eligible: models without image input (criterion 6); `nemotron-3.5-lightning` (licence not stated on the page; text input
 only); Qwen models (criterion 3); cloud-only models (criterion 1 and local).
 Not yet checked against all criteria (model pages not read in full): `bonsai-2`, `inkling-2-mini`. They are checked in this order after
@@ -90,6 +91,17 @@ The vendor benchmark values above are claims of the model pages, not results of 
   at least 1 MCP call and at most 25; median agent time at most 600 s.
 - The pilot outputs are not analysed. The pilot sets only the model choice, the digest and the Modelfile.
 
+### 5a. Pilot results
+
+| Model | Runs | At the time limit | Median agent time | Parsable code | MCP calls (MCP runs) | Result |
+|---|---|---|---|---|---|---|
+| muse-glimmer:30b (digest 702d2d4f9501) | 10 | 3 | 746.7 s | 10 of 10 | 16, 7, 11, 3, 10 | not passed |
+| gemma4:26b (`gemma4-26b-64k`, digest 5466daf89901) | 10 | 1 | 198.75 s | 10 of 10 | 14, 8, 8, 7, 7 | passed |
+
+Sources: `pilot-a4/A4_PILOT_muse-glimmer.json`, `pilot-a4/A4_PILOT_gemma4-26b.json` (copies of `runs/A4_PILOT.json`). The gemma4 pilot ran
+from 15:58 to 16:46 CET on 19 December 2026. A4 = opencode 2.3.0 with `gemma4-26b-64k` (Modelfile `pilot-a4/Modelfile.gemma4-26b-64k`:
+FROM gemma4:26b, num_ctx 65536; `ollama show` in `pilot-a4/show_gemma4-26b-64k.txt`); `run_one.py` pins digest 5466daf89901.
+
 ## 6. Analysis of A4 (exploratory)
 
 - Run flow as in v1.0 section 6.2.
@@ -103,7 +115,8 @@ The vendor benchmark values above are claims of the model pages, not results of 
 ## 7. Deviations and materials
 
 Changes after the freeze of this addendum go into `DEVIATIONS.md` before the affected runs. Materials added at the tag: this file, the A4
-Modelfile, the changed `run_one.py` and `progress.py`, the new `a4_run.py`, and the A4 pilot result (`runs/A4_PILOT.json`). The A4 outputs go into the replication package.
+Modelfile, the changed `run_one.py` and `progress.py`, the new `a4_run.py`, the changed `mcp_paper_analysis.R` (section 8), and the pilot results
+(`pilot-a4/`). The A4 outputs go into the replication package. Pilots and main runs of later candidates (section 2b) go into addendum v1.2.
 
 ## 8. Added pre-specified secondary analyses of A1 and A2 (draft 0.7, 19 December 2026, 16:20 CET)
 
