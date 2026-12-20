@@ -32,6 +32,16 @@ def collect():
                    'median_s': round(statistics.median(secs), 1) if secs else None,
                    'eta': (datetime.now(timezone.utc) + timedelta(seconds=rate * left)).astimezone().strftime('%d.%m. %H:%M') if rate and left else ('done' if not left else '—'),
                    'last': ends[-1][11:16] + ' UTC' if ends else '—'}
+    # pilots of the addendum agents (P-* runs, 10 each) and their result files
+    out['_pilots'] = {}
+    for ag, res in (('opencode-a4', 'A4_PILOT.json'), ('opencode-a5', 'A5_PILOT.json')):
+        n = len(glob.glob(os.path.join(RUNS, f'P-*__{ag}__*.run.json')))
+        rp = os.path.join(RUNS, res)
+        out['_pilots'][ag] = {'runs': min(n, 10), 'result': json.load(open(rp)) if os.path.exists(rp) else None}
+    # A2 stopped at the weekly usage limit (codex_limit_watch.py); no estimated end while it waits
+    cs = os.path.join(RUNS, 'CODEX_LIMIT_STOP.json')
+    if os.path.exists(cs) and out['codex']['done'] < TOTAL['codex']:
+        out['codex']['eta'] = 'stopped at the usage limit, waits for the reset'
     stop = os.path.join(RUNS, 'A3_STOP_RULE.json')
     out['_a3_rule'] = json.load(open(stop)) if os.path.exists(stop) else None
     out['_updated'] = datetime.now().strftime('%d.%m.%Y %H:%M:%S')
@@ -48,11 +58,21 @@ def page(d):
 last run {x['last']} · estimated end {x['eta']}</div></div>'''
     a3 = d['_a3_rule']; a3t = ('A3 stop rule: not evaluated yet (after the first 36 A3 runs)' if not a3 else
                               f"A3 stop rule: {a3['timeouts']}/{a3['runs']} time-outs, {a3['mcp_runs_over_25_calls']}/{a3['mcp_runs']} MCP runs over 25 calls → {'STOP' if a3['stop'] else 'continue'}")
+    pil = ''
+    for ag, x in d['_pilots'].items():
+        r = x['result']
+        if r is None and x['runs'] == 0:
+            continue
+        st = ('running' if r is None else ('passed' if r['pass'] else 'not passed') +
+              f" · {r['timeouts']} time-outs · median {r['median_seconds']} s · MCP calls {r['mcp_calls']}")
+        pil += f'''<div class=card><div class=h><b>Pilot {NAMES[ag].split(' (')[0]}</b><span>{x['runs']} / 10</span></div>
+<div class=track><div class=fill style="width:{10 * x['runs']}%;background:{COL[ag]}"></div></div><div class=m>{st}</div></div>'''
+    pil = f'<h3>Pilots of the addendum agents</h3>{pil}' if pil else ''
     return f'''<!DOCTYPE html><html><head><meta charset=utf-8><meta http-equiv=refresh content=60><title>MCP runs</title><style>
 body{{font:14px -apple-system,Helvetica,sans-serif;max-width:760px;margin:32px auto;color:#18181B}} .card{{margin:18px 0}}
 .h{{display:flex;justify-content:space-between;margin-bottom:6px}} .track{{height:18px;background:#F4F4F5;border-radius:9px;overflow:hidden}}
 .fill{{height:100%;border-radius:9px}} .m{{color:#71717A;font-size:12px;margin-top:5px}}</style></head><body>
-<h2>Main runs of the MCP experiment</h2>{bars}<p class=m>{a3t}</p><p class=m>Updated {d['_updated']} · this page reloads every minute</p></body></html>'''
+<h2>Main runs of the MCP experiment</h2>{bars}<p class=m>{a3t}</p>{pil}<p class=m>Updated {d['_updated']} · this page reloads every minute</p></body></html>'''
 
 
 def once():
