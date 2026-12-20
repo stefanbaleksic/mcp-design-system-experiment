@@ -1,0 +1,3 @@
+NAME                             ID              SIZE     MODIFIED    
+inkling-2-mini-64k:latest        4159fc10e69e    19 GB    2 hours ago    
+inkling-2-mini:26b-a5b-iq4_NL    7a228e6f7e55    19 GB    2 hours ago    

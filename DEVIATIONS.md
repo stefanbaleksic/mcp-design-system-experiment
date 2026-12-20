@@ -92,3 +92,6 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
   5 of 10 runs at the 900 s limit (allowed: at most 1); one MCP run with 34 calls (allowed: 1 to 25; the other MCP runs: 5, 17, 8, 7); median 893 s (allowed: at most 600). All code parses, and all 10 builds pass.
 - As pre-specified, A5 gets no main runs and addendum v1.2 is not frozen. The thinking level and the time limit are not changed after the pilot. The paper reports A5 as a failed pilot, with the reason (time).
 - No other candidate is added before the main analysis. The pilot runs stay in the replication package.
+
+## 2026-12-20 12:35 CET: inkling-2-mini removed from the Mac (A5 pilot failed)
+- At the author's decision, after the failed A5 pilot: the model data was saved first in `pilot-a5/` (`ollama show --verbose` and Modelfile of `inkling-2-mini:26b-a5b-iq4_NL`, its registry manifest, `ollama list` with digests 7a228e6f7e55 and 4159fc10e69e), then both models were removed. The pilot runs and their records are not changed.
