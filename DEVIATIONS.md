@@ -75,7 +75,7 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - 144 of 144 runs. 5 runs ended at the 900 s time limit (a protocol outcome, not an error). Build passed in 143 of 144 runs. Of the 72 MCP runs, 1 made no call to the server and none made more than 25 calls.
 - The stop rule (addendum v1.1 section 4) was evaluated after the first 36 runs: 2/36 at the time limit, 0/17 MCP runs over 25 calls, stop = false (`runs/A4_STOP_RULE.json`).
 
-## 2026-12-20 10:30 CET: candidate A5 = inkling-2-mini (addendum v1.2, draft): criteria met, pilot starts
+## 2026-12-20 10:04 CET: candidate A5 = inkling-2-mini (addendum v1.2, draft): criteria met, pilot starts
 - Criteria of addendum section 2, checked on 20 Dec 2026: (1) Apache 2.0 (licence in `ollama show`); (2) capability "tools" on the official Ollama library page and in `ollama show`; (3) family Thinking Machines, not Qwen (architecture inkling2_loop); (4) library tag 26b-a5b-iq4_NL is 19 GB (4-bit, at most 25 GB); (5) released 20 Nov 2026, the lab reports MCP Atlas (public split) 82.7 %; (6) image input ("vision"). Order of preference: about 5.4B active parameters, so it is not a model with at most 3B active parameters; this is a preference, not a criterion.
 - Author's decision (20 Dec 2026, 09:58 CET): download the model and run the pilot.
 - Model: `inkling-2-mini:26b-a5b-iq4_NL` (digest 7a228e6f7e55), local model `inkling-2-mini-64k` (digest 4159fc10e69e) with num_ctx 65536, as for A3 and A4 (`pilot-a5/Modelfile.inkling-2-mini-64k`, `pilot-a5/show_inkling-2-mini-64k.txt`). Ollama 0.40.24.
