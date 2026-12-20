@@ -29,6 +29,12 @@ MODELS = {'claude': 'claude-sonnet-5-5', 'codex': 'gpt-6.2-sol', 'opencode': 'ol
 A4_MODEL = os.environ.get('A4_MODEL', 'gemma4-26b-64k')
 A4_DIGEST = os.environ.get('A4_DIGEST', '5466daf89901')   # gemma4-26b-64k; set at the freeze of addendum v1.1 (19 Dec 2026)
 MODELS['opencode-a4'] = 'ollama/' + A4_MODEL
+# Protocol addendum v1.2 (draft, 20 Dec 2026): exploratory agent A5 = opencode 2.3.0 with inkling-2-mini:26b-a5b-iq4_NL,
+# num_ctx 65536 (ollama/Modelfile.inkling-2-mini-64k). Same configuration as A3 and A4; only the model differs.
+A5_MODEL = os.environ.get('A5_MODEL', 'inkling-2-mini-64k')
+A5_DIGEST = os.environ.get('A5_DIGEST', '4159fc10e69e')   # inkling-2-mini-64k; set before the pilot (DEVIATIONS 20 Dec 2026)
+MODELS['opencode-a5'] = 'ollama/' + A5_MODEL
+OPEN_AGENT_MODEL = {'opencode': OPEN_MODEL, 'opencode-a4': A4_MODEL, 'opencode-a5': A5_MODEL}
 CODEX_EFFORT = 'low'   # author's choice, 18 Dec 2026: fixed model and reasoning effort for Codex (not the account default)
 CLAUDE_EFFORT = 'medium'   # 18 Dec 2026: rule "the model's default effort, set explicitly"; Sonnet 5.5 default is medium
 
@@ -108,7 +114,7 @@ def agent_command(a, d, prompt, mcp_log):
                               'bash': {'*': 'deny', 'npm run build': 'allow', 'npm run typecheck': 'allow'},
                               'shell': {'*': 'deny', 'npm run build': 'allow', 'npm run typecheck': 'allow'}},   # no network or user skills (smoke test 18 Dec: skill and webfetch were used)   # no one answers questions in a scripted run (smoke test 18 Dec: the agent stopped on a question)
                'provider': {'ollama': {'npm': '@ai-sdk/openai-compatible', 'options': {'baseURL': 'http://localhost:11434/v1'},
-                                       'models': {(A4_MODEL if a.agent == 'opencode-a4' else OPEN_MODEL): {'limit': {'context': 65536, 'output': 16384}}}}},  # opencode compacts before the Ollama context is full (pilot P-C-03: 112k tokens sent to a 65,536 context)
+                                       'models': {OPEN_AGENT_MODEL[a.agent]: {'limit': {'context': 65536, 'output': 16384}}}}},  # opencode compacts before the Ollama context is full (pilot P-C-03: 112k tokens sent to a 65,536 context)
                'mcp': ({'ds': {'type': 'local', 'command': ['node', SERVER, a.system, mcp_log], 'environment': {'DS_MCP_LOG': mcp_log}}}
                        if a.condition == 'mcp' else {})}
         cfgp = os.path.join(d, '..', f'{os.path.basename(d)}.opencode.json')
@@ -189,7 +195,7 @@ def run_tokens(agent, lines, out):
             t.update(new_input=u.get('input_tokens', 0) - u.get('cached_input_tokens', 0), cached_input=u.get('cached_input_tokens', 0),
                      output=u.get('output_tokens', 0), reasoning=u.get('reasoning_output_tokens', 0), turns=None)
             return t
-        if agent in ('opencode', 'opencode-a4'):
+        if agent in ('opencode', 'opencode-a4', 'opencode-a5'):
             seen = False
             for l in lines:
                 if '"step_finish"' not in l:
@@ -240,12 +246,14 @@ def main():
     cmd, env = agent_command(a, d, prompt, mcp_log)
     rec = {'run_id': run_id, 'task_id': a.task_id, 'system': a.system, 'condition': a.condition, 'agent': a.agent, 'rep': a.rep,
            'prompt': prompt, 'reference_sha256': sha256(a.reference), 'command': cmd,
-           'tool_version': tool_version([{'claude': 'claude', 'codex': 'codex', 'opencode': 'opencode', 'opencode-a4': 'opencode'}[a.agent], '--version']),
+           'tool_version': tool_version([{'claude': 'claude', 'codex': 'codex', 'opencode': 'opencode', 'opencode-a4': 'opencode', 'opencode-a5': 'opencode'}[a.agent], '--version']),
            'server_sha256': sha256(SERVER), 'started': datetime.now(timezone.utc).isoformat()}
     if a.agent == 'opencode':
         rec.update(open_model_checks())
     elif a.agent == 'opencode-a4':
         rec.update(open_model_checks(A4_MODEL, A4_DIGEST))
+    elif a.agent == 'opencode-a5':
+        rec.update(open_model_checks(A5_MODEL, A5_DIGEST))
     if a.dry_run:
         print(json.dumps(rec, indent=1)); return
     t0 = time.monotonic()

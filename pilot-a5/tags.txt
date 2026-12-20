@@ -1,0 +1,5 @@
+NAME                             ID              SIZE     MODIFIED       
+inkling-2-mini-64k:latest        4159fc10e69e    19 GB    25 seconds ago    
+inkling-2-mini:26b-a5b-iq4_NL    7a228e6f7e55    19 GB    37 seconds ago    
+gemma4-26b-64k:latest            5466daf89901    16 GB    18 hours ago      
+gemma4:26b                       48eb98ec778c    16 GB    18 hours ago      

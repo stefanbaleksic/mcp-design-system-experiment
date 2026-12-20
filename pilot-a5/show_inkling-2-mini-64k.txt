@@ -1,0 +1,35 @@
+  Model
+    architecture        inkling2_loop      
+    parameters          26.1B              
+    context length      1048576            
+    embedding length    2304               
+    quantization        IQ4_NL             
+    requires            0.40.18            
+    renderer            inkling2           
+    parser              inkling2           
+    template source     renderer_parser    
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, none, minimal, low,        
+                     medium, high, xhigh, max          
+        default    high                              
+
+  Projector
+    architecture        clip       
+    parameters          318.26M    
+    embedding length    1024       
+    dimensions          2304       
+
+  Parameters
+    num_ctx              65536    
+    draft_num_predict    4        
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
