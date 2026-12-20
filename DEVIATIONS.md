@@ -83,3 +83,6 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - Code: `run_one.py` adds agent key `opencode-a5` (model and digest pinned; same opencode configuration as A3 and A4); `a5_run.py` is a copy of `a4_run.py` with A4 replaced by A5 (same pilot criteria of section 5, same order and stop rule). The A1, A2, A3 and A4 commands do not change. `progress.py` shows A5.
 - Pilot: 10 runs (5 pilot tasks x 2 conditions, seed 42), pass criteria of section 5. If it passes, A5 gets 144 main runs and the addendum is frozen as v1.2 before the first A5 main run.
 - gemma4 stays on the Mac until the author decides to remove it (its digests are recorded above).
+
+## 2026-12-20 10:10 CET: gemma4 removed from the Mac (A4 finished)
+- At the author's decision, after the 144 A4 main runs: the model data was saved first in `ollama/gemma4-provenance/` (`ollama show` and Modelfile of `gemma4:26b` and `gemma4-26b-64k`, the registry manifest of `gemma4:26b`, `tags.json` with digests 48eb98ec778c and 5466daf89901), then both models were removed. The A4 runs and their records are not changed.

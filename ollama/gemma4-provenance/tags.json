@@ -1,0 +1,46 @@
+[
+ {
+  "name": "gemma4-26b-64k:latest",
+  "model": "gemma4-26b-64k:latest",
+  "modified_at": "2026-12-19T15:59:18.123046661+01:00",
+  "size": 16146867499,
+  "digest": "5466daf899012b6911db89cf5816ccc0fff15f349e139e95a11942d426d8321d",
+  "details": {
+   "parent_model": "",
+   "format": "safetensors",
+   "family": "",
+   "families": null,
+   "parameter_size": "",
+   "quantization_level": "",
+   "runner": "mlx"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ },
+ {
+  "name": "gemma4:26b",
+  "model": "gemma4:26b",
+  "modified_at": "2026-12-19T15:59:13.123663442+01:00",
+  "size": 16146867483,
+  "digest": "48eb98ec778c163d87f69d735fcdd79e345063af9af4685613fd018ae5debf5e",
+  "details": {
+   "parent_model": "",
+   "format": "safetensors",
+   "family": "",
+   "families": null,
+   "parameter_size": "",
+   "quantization_level": "",
+   "runner": "mlx"
+  },
+  "capabilities": [
+   "completion",
+   "vision",
+   "tools",
+   "thinking"
+  ]
+ }
+]
