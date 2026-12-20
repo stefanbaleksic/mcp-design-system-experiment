@@ -1,0 +1,28 @@
+{
+ "evaluated_utc": "2026-12-20T10:47:05+00:00",
+ "runs": 10,
+ "timeouts": 5,
+ "parse_fail": 0,
+ "mcp_runs": 5,
+ "mcp_calls": [
+  34,
+  5,
+  17,
+  8,
+  7
+ ],
+ "median_seconds": 893.0,
+ "run_ids": [
+  "P-H-01__hds__mcp__opencode-a5__r1__ad2c2b",
+  "P-C-02__carbon__mcp__opencode-a5__r1__2100e5",
+  "P-C-02__carbon__none__opencode-a5__r1__7ad707",
+  "P-H-02__hds__none__opencode-a5__r1__fd767b",
+  "P-C-03__carbon__mcp__opencode-a5__r1__be37b9",
+  "P-H-01__hds__none__opencode-a5__r1__08a935",
+  "P-H-02__hds__mcp__opencode-a5__r1__135c1b",
+  "P-C-03__carbon__none__opencode-a5__r1__17d54b",
+  "P-C-01__carbon__none__opencode-a5__r1__bbfd96",
+  "P-C-01__carbon__mcp__opencode-a5__r1__d6f6f5"
+ ],
+ "pass": false
+}

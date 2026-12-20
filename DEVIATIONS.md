@@ -86,3 +86,9 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 
 ## 2026-12-20 10:10 CET: gemma4 removed from the Mac (A4 finished)
 - At the author's decision, after the 144 A4 main runs: the model data was saved first in `ollama/gemma4-provenance/` (`ollama show` and Modelfile of `gemma4:26b` and `gemma4-26b-64k`, the registry manifest of `gemma4:26b`, `tags.json` with digests 48eb98ec778c and 5466daf89901), then both models were removed. The A4 runs and their records are not changed.
+
+## 2026-12-20 12:25 CET: A5 pilot with inkling-2-mini failed; A5 has no main runs
+- 10 pilot runs ended at 11:47 CET (`pilot-a5/A5_PILOT_inkling-2-mini.json`). Three of the four pass criteria of addendum section 5 are not met:
+  5 of 10 runs at the 900 s limit (allowed: at most 1); one MCP run with 34 calls (allowed: 1 to 25; the other MCP runs: 5, 17, 8, 7); median 893 s (allowed: at most 600). All code parses, and all 10 builds pass.
+- As pre-specified, A5 gets no main runs and addendum v1.2 is not frozen. The thinking level and the time limit are not changed after the pilot. The paper reports A5 as a failed pilot, with the reason (time).
+- No other candidate is added before the main analysis. The pilot runs stay in the replication package.
