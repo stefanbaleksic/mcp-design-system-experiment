@@ -112,3 +112,7 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - Addition 1: runs with at least one invented component: 6 of 426 (no MCP) and 4 of 428 (MCP); Fisher exact test odds ratio 0.66, p = 0.55.
 - Addition 2: `lme4::glmer` refit of the primary model gives the H1 contrast 0.688 (SE 0.272), against 0.688 (SE 0.273) with glmmTMB. The difference is below 0.05, so the paper reports the glmmTMB fit only.
 - Outputs: `results/analysis/` (results.txt, cell_means.csv, flow.csv, a3_descriptive.csv, observed_shares.csv, results.rds).
+
+## 2026-12-23 08:40 CET: added model check (not pre-specified), written before it is run
+- Residual check of the primary model with DHARMa (1,000 simulations, seed 20261223): uniformity (Kolmogorov-Smirnov), dispersion and outlier tests on the simulated residuals.
+- This is a check of the model, not a new analysis. If a test fails at alpha 0.05, the paper reports it, and the beta-binomial fallback is fitted as a sensitivity analysis and reported beside the primary result. The primary result does not change.
