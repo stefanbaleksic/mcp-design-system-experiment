@@ -1,0 +1,27 @@
+
+	Asymptotic one-sample Kolmogorov-Smirnov test
+
+data:  simulationOutput$scaledResiduals
+D = 0.047628, p-value = 0.04153
+alternative hypothesis: two-sided
+
+
+	DHARMa nonparametric dispersion test via sd of residuals fitted vs.
+	simulated
+
+data:  simulationOutput
+dispersion = 1.039, p-value = 0.426
+alternative hypothesis: two.sided
+
+
+	DHARMa bootstrapped outlier test
+
+data:  sim
+outliers at both margin(s) = 0, observations = 854, p-value = 1
+alternative hypothesis: two.sided
+95 percent confidence interval:
+ 0.00000000 0.00234192
+sample estimates:
+outlier frequency (expected: 0.000491803278688525 ) 
+                                                  0 
+

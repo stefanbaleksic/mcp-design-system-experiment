@@ -1,0 +1,33 @@
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.629 0.236 Inf      0.24       Inf   2.662  0.0039
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+P values are right-tailed 
+Data: q
+Models:
+red: cbind(ds, denom - ds) ~ condition + system + agent + stratum + , zi=~0, disp=~1
+red:     (1 + condition | task_id) + condition:agent + system:agent, zi=~0, disp=~1
+mb: cbind(ds, denom - ds) ~ condition * system * agent + stratum + , zi=~0, disp=~1
+mb:     (1 + condition | task_id), zi=~0, disp=~1
+    Df    AIC    BIC  logLik deviance  Chisq Chi Df Pr(>Chisq)   
+red 11 1083.1 1135.3 -530.53   1061.1                            
+mb  13 1076.7 1138.5 -525.37   1050.7 10.329      2   0.005714 **
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+	Asymptotic one-sample Kolmogorov-Smirnov test
+
+data:  simulationOutput$scaledResiduals
+D = 0.02497, p-value = 0.6614
+alternative hypothesis: two-sided
+
+
+	DHARMa nonparametric dispersion test via sd of residuals fitted vs.
+	simulated
+
+data:  simulationOutput
+dispersion = 1.0011, p-value = 0.996
+alternative hypothesis: two.sided
+
