@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<title>Provera klasa elemenata (rad 2)</title>
+<style>
+  :root { --ink:#1E1E1E; --mut:#6B6B6B; --line:#BABABA; --blue:#2C6FD6; --bluet:#F3F8FF; --vio:#6B44E6; --viot:#F6F3FF; --ok:#42973A; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.45 Inter, system-ui, -apple-system, sans-serif; color:var(--ink); display:grid; grid-template-columns:220px 1fr 340px; height:100vh; }
+  aside, main, section { overflow:auto; }
+  aside { border-right:1px solid var(--line); padding:16px; }
+  main { padding:0; background:#FAFAFA; }
+  section { border-left:1px solid var(--line); padding:16px; }
+  h1 { font-size:16px; margin:0 0 8px; } h2 { font-size:14px; margin:16px 0 8px; }
+  .muted { color:var(--mut); font-size:12px; }
+  .case { display:flex; justify-content:space-between; padding:6px 8px; border-radius:6px; cursor:pointer; }
+  .case.on { background:var(--viot); font-weight:600; }
+  .case .n { color:var(--mut); font-size:12px; }
+  .case.done .n { color:var(--ok); }
+  pre { margin:0; padding:16px 0; font:12.5px/1.6 'IBM Plex Mono', ui-monospace, Menlo, monospace; }
+  .ln { display:block; padding:0 16px 0 0; white-space:pre; }
+  .ln b { display:inline-block; width:48px; text-align:right; padding-right:12px; color:#9A9A9A; font-weight:400; user-select:none; }
+  .ln.hit { background:var(--bluet); box-shadow: inset 3px 0 0 var(--blue); }
+  .fname { position:sticky; top:0; background:#EEE; padding:6px 16px; font-size:12px; color:var(--mut); }
+  .el { padding:8px; border:1px solid var(--line); border-radius:8px; margin-bottom:8px; cursor:pointer; }
+  .el.on { border-color:var(--vio); box-shadow:0 0 0 2px var(--viot); }
+  .el .tag { font-family:'IBM Plex Mono', monospace; font-weight:600; }
+  .el .cls { float:right; font-size:12px; color:var(--ok); }
+  .btns { display:grid; grid-template-columns:1fr; gap:6px; margin:8px 0; }
+  button { font:inherit; text-align:left; padding:6px 8px; border:1px solid var(--line); background:#fff; border-radius:6px; cursor:pointer; }
+  button:hover { border-color:var(--vio); }
+  button.sel { background:var(--viot); border-color:var(--vio); }
+  button .k { display:inline-block; width:18px; color:var(--mut); }
+  input[type=text] { width:100%; font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:6px; }
+  .bar { height:6px; background:#EEE; border-radius:3px; overflow:hidden; margin:8px 0; } .bar i { display:block; height:100%; background:var(--ok); }
+  .row { display:flex; gap:8px; margin-top:8px; } .row button { flex:1; text-align:center; }
+</style>
+</head>
+<body>
+<aside>
+  <h1>Provera klasa</h1>
+  <div class="muted">Ocenjivač:</div>
+  <input type="text" id="rater" placeholder="npr. rater1">
+  <div class="bar"><i id="prog"></i></div>
+  <div class="muted" id="progtxt"></div>
+  <h2>Slučajevi</h2>
+  <div id="cases"></div>
+  <div class="row"><button id="exp">Izvezi CSV</button></div>
+  <p class="muted">Rad se čuva u ovom pregledaču, posebno za svako ime ocenjivača. Na kraju izvezi CSV i pošalji ga.</p>
+</aside>
+<main id="code"></main>
+<section>
+  <div class="muted" id="sys"></div>
+  <h2 id="eltitle"></h2>
+  <div class="btns" id="btns"></div>
+  <div class="muted">Napomena (nije obavezno):</div>
+  <input type="text" id="note">
+  <div class="row"><button id="prev">← Prethodni</button><button id="next">Sledeći →</button></div>
+  <h2>Postoji li export?</h2>
+  <input type="text" id="q" placeholder="ime komponente, npr. Button">
+  <div class="muted" id="qres"></div>
+  <h2>Elementi ovog slučaja</h2>
+  <div id="els"></div>
+</section>
+<script>
+const D = /*__DATA__*/null;
+const CLS = [
+  ['ds', 'Komponent dizajn sistema (uvezen iz paketa sistema i postoji kao export)'],
+  ['ds_invalid', 'Uvezen iz paketa sistema, ali ne postoji kao export (izmišljen)'],
+  ['ds_icon', 'Ikonica sistema (@carbon/icons-react ili hds-react Icon…)'],
+  ['native_ui', 'Nativni HTML element za koji sistem ima komponentu (button, a, input, table, h1–h6, ul, li, img, svg…)'],
+  ['native_box', 'Generički nativni kontejner ili tekst (div, span, p, section, main, strong…)'],
+  ['local', 'Komponent definisan u samom izlazu (u istom fajlu ili lokalni import ./…)'],
+  ['other_lib', 'Komponent uvezen iz nekog drugog paketa'],
+  ['unknown', 'PascalCase ime bez importa i bez definicije'],
+];
+let ci = 0, ei = 0;
+const MEM = {};   // works also where the browser blocks storage for local files; storage keeps the work between sessions
+const st = () => { const r = rater.value; if (!(r in MEM)) { try { MEM[r] = JSON.parse(localStorage.getItem('astcheck:' + r) || '{}'); } catch (e) { MEM[r] = {}; } } return MEM[r]; };
+const save = (o) => { MEM[rater.value] = o; try { localStorage.setItem('astcheck:' + rater.value, JSON.stringify(o)); } catch (e) {} };
+const k = (c, e) => c + ':' + e;
+let LS_OK = true; try { localStorage.setItem('astcheck:t', '1'); localStorage.removeItem('astcheck:t'); } catch (e) { LS_OK = false; }
+try { rater.value = localStorage.getItem('astcheck:last') || ''; } catch (e) {}
+rater.onchange = () => { try { localStorage.setItem('astcheck:last', rater.value); } catch (e) {} render(); };
+function esc(s) { return s.replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function render() {
+  const S = st(), C = D.cases[ci], E = C.elements[ei];
+  const total = D.cases.reduce((a, c) => a + c.elements.length, 0), done = Object.values(S).filter(v => v.c).length;
+  prog.style.width = (100 * done / total) + '%'; progtxt.textContent = `${done} od ${total} elemenata` + (LS_OK ? '' : ' · PAŽNJA: pregledač ne čuva rad, izvezi CSV pre zatvaranja');
+  cases.innerHTML = D.cases.map((c, i) => { const d = c.elements.filter(e => (S[k(c.case, e.id)] || {}).c).length;
+    return `<div class="case ${i === ci ? 'on' : ''} ${d === c.elements.length ? 'done' : ''}" data-i="${i}"><span>Slučaj ${c.case}</span><span class="n">${d}/${c.elements.length}</span></div>`; }).join('');
+  cases.querySelectorAll('.case').forEach(n => n.onclick = () => { ci = +n.dataset.i; ei = 0; render(); });
+  code.innerHTML = Object.entries(C.files).map(([f, t]) => `<div class="fname">src/${esc(f)}</div><pre>` +
+    t.split('\n').map((l, j) => `<span class="ln ${f === E.file && j + 1 === E.line ? 'hit' : ''}" id="L-${esc(f)}-${j + 1}"><b>${j + 1}</b>${esc(l)}</span>`).join('') + '</pre>').join('');
+  const hit = document.getElementById(`L-${E.file}-${E.line}`); if (hit) hit.scrollIntoView({ block: 'center' });
+  sys.textContent = `Slučaj ${C.case} · paket sistema: ${C.system === 'carbon' ? '@carbon/react (Carbon)' : 'hds-react (HDS)'}`;
+  eltitle.innerHTML = `Element ${E.id} od ${C.elements.length}: <span style="font-family:monospace">&lt;${esc(E.element)}&gt;</span> · red ${E.line}`;
+  const cur = (S[k(C.case, E.id)] || {});
+  btns.innerHTML = CLS.map(([c, t], i) => `<button data-c="${c}" class="${cur.c === c ? 'sel' : ''}"><span class="k">${i + 1}</span><b>${c}</b> — ${t}</button>`).join('');
+  btns.querySelectorAll('button').forEach(b => b.onclick = () => setCls(b.dataset.c));
+  note.value = cur.n || '';
+  els.innerHTML = C.elements.map((e, j) => `<div class="el ${j === ei ? 'on' : ''}" data-j="${j}"><span class="tag">&lt;${esc(e.element)}&gt;</span> <span class="muted">red ${e.line}</span><span class="cls">${(S[k(C.case, e.id)] || {}).c || ''}</span></div>`).join('');
+  els.querySelectorAll('.el').forEach(n => n.onclick = () => { ei = +n.dataset.j; render(); });
+}
+function setCls(c) {
+  if (!rater.value) { alert('Upiši ime ocenjivača gore levo.'); return; }
+  const S = st(), C = D.cases[ci], E = C.elements[ei];
+  S[k(C.case, E.id)] = { c, n: note.value }; save(S); step(1);
+}
+function step(d) {
+  const C = D.cases[ci]; ei += d;
+  if (ei >= C.elements.length) { if (ci < D.cases.length - 1) { ci++; ei = 0; } else ei = C.elements.length - 1; }
+  if (ei < 0) { if (ci > 0) { ci--; ei = D.cases[ci].elements.length - 1; } else ei = 0; }
+  render();
+}
+note.onchange = () => { const S = st(), C = D.cases[ci], E = C.elements[ei], o = S[k(C.case, E.id)] || {}; o.n = note.value; S[k(C.case, E.id)] = o; save(S); };
+prev.onclick = () => step(-1); next.onclick = () => step(1);
+document.addEventListener('keydown', ev => {
+  if (ev.target.tagName === 'INPUT') return;
+  const n = parseInt(ev.key, 10); if (n >= 1 && n <= 8) setCls(CLS[n - 1][0]);
+  if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') step(1);
+  if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') step(-1);
+});
+q.oninput = () => { const s = D.cases[ci].system, v = q.value.trim(); if (!v) { qres.textContent = ''; return; }
+  const ex = D.exports[s].includes(v), near = D.exports[s].filter(x => x.toLowerCase().includes(v.toLowerCase())).slice(0, 12);
+  qres.innerHTML = (ex ? `<b style="color:var(--ok)">${esc(v)} postoji</b>` : `<b>${esc(v)} ne postoji kao export</b>`) + (near.length ? '<br>Slični: ' + near.map(esc).join(', ') : ''); };
+exp.onclick = () => {
+  const S = st(); const rows = [['case', 'element_no', 'file', 'line', 'element', 'manual_class', 'note']];
+  D.cases.forEach(c => c.elements.forEach(e => { const o = S[k(c.case, e.id)] || {}; rows.push([c.case, e.id, e.file, e.line, e.element, o.c || '', o.n || '']); }));
+  const csv = rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(',')).join('\n') + '\n';
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+  a.download = `ast_check_${rater.value || 'rater'}.csv`; a.click();
+};
+render();
+</script>
+</body>
+</html>
