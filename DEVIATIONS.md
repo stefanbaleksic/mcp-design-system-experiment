@@ -107,3 +107,8 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 - 8.1 (invented components) could not be estimated: the beta-binomial fit returns no standard error (NaN), because runs with an invented component are rare in every cell. The Holm correction of 8.2b is therefore over the dose-response test alone (unchanged p).
 - Addition 1 (not pre-specified, reported as such): for 8.1, the number of runs with at least one invented component, MCP vs no MCP, A1 and A2 pooled, with a two-sided Fisher exact test. No model.
 - Addition 2 (software check, not a new analysis): R warned that glmmTMB was built with TMB 1.9.19 and runs with TMB 1.9.27. The primary model is refitted with `lme4::glmer` (same formula, binomial, observation-level random effect). If the H1 log-odds estimate differs by more than 0.05, the paper reports both fits.
+
+## 2026-12-23 02:10 CET: results of the two additions
+- Addition 1: runs with at least one invented component: 6 of 426 (no MCP) and 4 of 428 (MCP); Fisher exact test odds ratio 0.66, p = 0.55.
+- Addition 2: `lme4::glmer` refit of the primary model gives the H1 contrast 0.688 (SE 0.272), against 0.688 (SE 0.273) with glmmTMB. The difference is below 0.05, so the paper reports the glmmTMB fit only.
+- Outputs: `results/analysis/` (results.txt, cell_means.csv, flow.csv, a3_descriptive.csv, observed_shares.csv, results.rds).

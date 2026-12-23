@@ -1,0 +1,9 @@
+"","runs","timeouts","build_ok","parse_ok","denom_pos","in_primary"
+"claude.mcp",216,0,216,216,212,212
+"codex.mcp",216,0,216,216,216,216
+"opencode.mcp",14,4,14,14,11,11
+"opencode-a4.mcp",72,4,72,72,72,72
+"claude.none",216,0,216,216,210,210
+"codex.none",216,0,216,216,216,216
+"opencode.none",22,5,22,22,15,15
+"opencode-a4.none",72,1,71,72,72,72

@@ -1,0 +1,316 @@
+$fallback
+[1] "binomial + OLRE"
+
+$n_primary
+[1] 854
+
+$usage_limit_runs
+[1] 14
+
+$h1
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.688 0.273 Inf     0.239       Inf   2.522  0.0058
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+P values are right-tailed 
+
+$h1_by_system
+system = carbon:
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.454 0.308 Inf    -0.150      1.06   1.473  0.1407
+
+system = hds:
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.922 0.352 Inf     0.233      1.61   2.621  0.0088
+
+Results are averaged over the levels of: agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+
+$h1_by_agent
+agent = claude:
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.857 0.305 Inf    0.2591      1.46   2.809  0.0050
+
+agent = codex:
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.519 0.303 Inf   -0.0756      1.11   1.711  0.0871
+
+Results are averaged over the levels of: system, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+
+$h2
+$h2$chisq
+[1] 14.16416
+
+$h2$df
+[1] 2
+
+$h2$p
+[1] 0.000840026
+
+
+$sensitivity
+$sensitivity$build_ok_only
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.688 0.273 Inf     0.239       Inf   2.522  0.0058
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+P values are right-tailed 
+
+$sensitivity$repeat1_only
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.952 0.423 Inf     0.257       Inf   2.254  0.0121
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+P values are right-tailed 
+
+
+$manipulation
+$manipulation$mcp_no_call
+        agent system I(mcp_calls == 0)
+1      claude carbon        0.82407407
+2       codex carbon        0.03703704
+3    opencode carbon        0.00000000
+4 opencode-a4 carbon        0.02777778
+5      claude    hds        0.07407407
+6       codex    hds        0.01851852
+7    opencode    hds        0.00000000
+8 opencode-a4    hds        0.00000000
+
+$manipulation$mcp_calls_median
+        agent system mcp_calls
+1      claude carbon         0
+2       codex carbon         2
+3    opencode carbon        15
+4 opencode-a4 carbon         6
+5      claude    hds         2
+6       codex    hds         2
+7    opencode    hds        13
+8 opencode-a4    hds         8
+
+$manipulation$none_with_calls
+[1] 0
+
+
+$cost
+        agent condition agent_seconds tokens_total
+1      claude      none         13.20      49469.5
+2       codex      none         37.85     162124.0
+3    opencode      none        604.55     728698.0
+4 opencode-a4      none        221.25     271693.5
+5      claude       mcp         12.40      54232.0
+6       codex       mcp         39.70     171912.5
+7    opencode       mcp        790.70     963189.5
+8 opencode-a4       mcp        188.20     185186.5
+
+$a3_descriptive
+  condition system share.n share.mean share.median
+1      none carbon      10  0.8578947    1.0000000
+2       mcp carbon       6  0.7587452    0.9070048
+3      none    hds       5  0.7984314    1.0000000
+4       mcp    hds       5  0.6000000    0.5000000
+
+$lpips
+$lpips$n
+[1] 853
+
+$lpips$contrast
+ contrast   estimate      SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none  0.00108 0.00404 Inf  -0.00684     0.009   0.267  0.7894
+
+Results are averaged over the levels of: system, agent, stratum 
+Confidence level used: 0.95 
+
+$lpips$by_system_agent
+system = carbon, agent = claude:
+ contrast   estimate      SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none -0.00702 0.00804 Inf  -0.02278   0.00874  -0.873  0.3829
+
+system = hds, agent = claude:
+ contrast   estimate      SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none  0.00207 0.00824 Inf  -0.01408   0.01822   0.251  0.8018
+
+system = carbon, agent = codex:
+ contrast   estimate      SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none  0.01154 0.00802 Inf  -0.00418   0.02726   1.439  0.1502
+
+system = hds, agent = codex:
+ contrast   estimate      SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none -0.00227 0.00802 Inf  -0.01800   0.01345  -0.284  0.7767
+
+Results are averaged over the levels of: stratum 
+Confidence level used: 0.95 
+
+
+$axe
+$axe$n
+[1] 864
+
+$axe$share
+  condition system  agent     clean
+1      none carbon claude 0.9537037
+2       mcp carbon claude 0.9629630
+3      none    hds claude 0.8981481
+4       mcp    hds claude 0.8888889
+5      none carbon  codex 0.9629630
+6       mcp carbon  codex 0.9629630
+7      none    hds  codex 0.9074074
+8       mcp    hds  codex 0.9166667
+
+$axe$contrast
+ contrast   odds.ratio   SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ mcp / none       1.57 1.21 Inf     0.344      7.15    1   0.582  0.5606
+
+Results are averaged over the levels of: system, agent, stratum 
+Confidence level used: 0.95 
+Intervals are back-transformed from the log odds ratio scale 
+Tests are performed on the log odds ratio scale 
+
+
+$secondary
+$secondary$invented
+$secondary$invented$n
+[1] 854
+
+$secondary$invented$n_left_out
+[1] 0
+
+$secondary$invented$fallback
+[1] "beta-binomial"
+
+$secondary$invented$contrast
+ contrast   estimate  SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none     18.8 NaN Inf       NaN       NaN     NaN      NA
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+
+$secondary$invented$p
+[1] NaN
+
+$secondary$invented$share_runs_with_invented
+  condition system  agent I(ds_invalid > 0)
+1      none carbon claude        0.00000000
+2       mcp carbon claude        0.01851852
+3      none    hds claude        0.02941176
+4       mcp    hds claude        0.00000000
+5      none carbon  codex        0.00000000
+6       mcp carbon  codex        0.00000000
+7      none    hds  codex        0.02777778
+8       mcp    hds  codex        0.01851852
+
+$secondary$invented$means
+system = carbon, agent = claude:
+ condition    prob  SE  df asymp.LCL asymp.UCL
+ none      0.00000 NaN Inf       NaN       NaN
+ mcp       0.00176 NaN Inf       NaN       NaN
+
+system = hds, agent = claude:
+ condition    prob  SE  df asymp.LCL asymp.UCL
+ none      0.00484 NaN Inf       NaN       NaN
+ mcp       0.00000 NaN Inf       NaN       NaN
+
+system = carbon, agent = codex:
+ condition    prob  SE  df asymp.LCL asymp.UCL
+ none      0.00000 NaN Inf       NaN       NaN
+ mcp       0.00000 NaN Inf       NaN       NaN
+
+system = hds, agent = codex:
+ condition    prob  SE  df asymp.LCL asymp.UCL
+ none      0.00360 NaN Inf       NaN       NaN
+ mcp       0.00218 NaN Inf       NaN       NaN
+
+Results are averaged over the levels of: stratum 
+Confidence level used: 0.95 
+Intervals are back-transformed from the logit scale 
+
+
+$secondary$dose_response
+$secondary$dose_response$n
+[1] 428
+
+$secondary$dose_response$fallback
+[1] "binomial + OLRE"
+
+$secondary$dose_response$slope
+[1] 0.191716
+
+$secondary$dose_response$se
+[1] 0.1598402
+
+$secondary$dose_response$ci
+[1] -0.121565  0.504997
+
+$secondary$dose_response$p
+[1] 0.2303636
+
+
+$secondary$holm
+     invented dose_response 
+          NaN     0.2303636 
+
+$secondary$used_server
+$secondary$used_server$n
+[1] 754
+
+$secondary$used_server$n_mcp_no_call
+[1] 100
+
+$secondary$used_server$contrast
+ contrast   estimate    SE  df asymp.LCL asymp.UCL z.ratio p.value
+ mcp - none    0.677 0.303 Inf    0.0836      1.27   2.236  0.0253
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.95 
+
+
+$secondary$equivalence
+$secondary$equivalence$ci90
+ contrast   estimate    SE  df asymp.LCL asymp.UCL
+ mcp - none    0.688 0.273 Inf     0.239      1.14
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Confidence level used: 0.9 
+
+$secondary$equivalence$tost
+ contrast   estimate    SE  df z.ratio p.value
+ mcp - none    0.688 0.273 Inf   1.422  0.9225
+
+Results are averaged over the levels of: system, agent, stratum 
+Results are given on the log odds ratio (not the response) scale. 
+Statistics are tests of equivalence with a threshold of 0.3 
+P values are left-tailed 
+
+$secondary$equivalence$inside
+[1] FALSE
+
+
+
+$element
+$element$n_elements
+[1] 5100
+
+$element$n_runs
+[1] 854
+
+$element$contrast
+ contrast   odds.ratio    SE  df asymp.LCL asymp.UCL null z.ratio p.value
+ mcp / none       1.81 0.379 Inf      1.21      2.73    1   2.855  0.0043
+
+Results are averaged over the levels of: system, agent, element_type, stratum 
+Confidence level used: 0.95 
+Intervals are back-transformed from the log odds ratio scale 
+Tests are performed on the log odds ratio scale 
+
+
