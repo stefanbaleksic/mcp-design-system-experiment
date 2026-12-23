@@ -95,3 +95,15 @@ Each change after the freeze (tag `protocol-v1.0`) is recorded here before the a
 
 ## 2026-12-20 12:35 CET: inkling-2-mini removed from the Mac (A5 pilot failed)
 - At the author's decision, after the failed A5 pilot: the model data was saved first in `pilot-a5/` (`ollama show --verbose` and Modelfile of `inkling-2-mini:26b-a5b-iq4_NL`, its registry manifest, `ollama list` with digests 7a228e6f7e55 and 4159fc10e69e), then both models were removed. The pilot runs and their records are not changed.
+
+## 2026-12-23 01:03 CET: A2 (Codex CLI) main runs finished
+- The A2 runs stopped on 22 Dec 2026 at 20:54 CET because the Codex credit balance was 0 (not a protocol outcome). Runs resumed at 00:31 CET on 23 Dec after the credit reset.
+- `preflight_main.sh` failed only on the Claude Code version (auto-updated to 2.1.354; pinned 2.1.325). No A1 run was made with the new version: A1 had finished (432 of 432). Codex 0.177.1 matched the pin, so only the A2 runs were started directly with `main_run.py --agents codex` (note in `runs/main_run.log`).
+- 432 of 432 runs, build passed in 432, 0 at the time limit. 14 attempts hit the usage limit; as protocol 2.0 says, they are not results and are counted in the run flow only.
+- Tables: `results/main_runs.csv` (1058 rows, SHA-256 598a2e7c0e37eb15…) and `results/main_runs_elements.csv` (SHA-256 de4ae6df6b427e5c…), from `postprocess.py --prefix S- --name main_runs`.
+
+## 2026-12-23 02:05 CET: main analysis run; two additions written before they are run
+- `mcp_paper_analysis.R` `run_all` ran unchanged on the two tables (R 4.5.3, glmmTMB, cloud environment). The primary model converged as binomial with an observation-level random effect (no fallback).
+- 8.1 (invented components) could not be estimated: the beta-binomial fit returns no standard error (NaN), because runs with an invented component are rare in every cell. The Holm correction of 8.2b is therefore over the dose-response test alone (unchanged p).
+- Addition 1 (not pre-specified, reported as such): for 8.1, the number of runs with at least one invented component, MCP vs no MCP, A1 and A2 pooled, with a two-sided Fisher exact test. No model.
+- Addition 2 (software check, not a new analysis): R warned that glmmTMB was built with TMB 1.9.19 and runs with TMB 1.9.27. The primary model is refitted with `lme4::glmer` (same formula, binomial, observation-level random effect). If the H1 log-odds estimate differs by more than 0.05, the paper reports both fits.
